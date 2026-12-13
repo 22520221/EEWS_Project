@@ -1,0 +1,103 @@
+=======================================================
+EEWS - OFFSET TEST STARTUP SUMMARY
+=======================================================
+
+[PASS] C01 - Main container isolation
+  4/4 main containers unchanged and running
+
+[PASS] C02 - Test container startup
+  3/3 test containers started and remained running
+
+[PASS] C03 - Test container state
+  3/3 test containers healthy; restart count zero
+
+[PASS] C04 - Main image isolation
+  3/3 main image IDs unchanged
+
+[PASS] C05 - Test image validation
+  3/3 test image IDs match the build evidence
+
+[PASS] C06 - Startup log validation
+  3/3 startup logs validated; DeprecationWarning count=6
+
+[PASS] C07 - Detector environment
+  detector: 10/10 environment values matched
+
+[PASS] C08 - Archiver environment
+  archiver: 6/6 environment values matched
+
+[PASS] C09 - DSS environment
+  dss: 5/5 environment values matched
+
+[PASS] C10 - Test storage isolation
+  Separate writable bind mounts verified
+
+[PASS] C11 - Consumer group isolation
+  11 -> 14 groups; exactly 3 added; none removed
+
+[PASS] C12 - Consumer group states
+  6/6 consumer groups Stable; one member per group
+
+[PASS] C13 - Partition assignment
+  9/9 test and 9/9 main assignments correct
+
+[PASS] C14 - Consumer host validation
+  6/6 Kafka consumer hosts match Docker container IPs
+
+[PASS] C15 - Test topic offsets
+  8/8 test partitions have earliest/latest offset zero
+
+[PASS] C16 - Initial test consumer offsets
+  9/9 uncommitted offsets; log end zero; consumer lag undefined
+
+[PASS] C17 - Main consumer offsets
+  9/9 main offsets unchanged; lag zero
+
+[PASS] C18 - Main storage integrity
+  8/8 SHA-256 unchanged; main bind mount unchanged
+
+[PASS] C19 - Main Compose configuration
+  Resolved main Compose configuration unchanged
+
+[PASS] C20 - Resource summary
+  CPU: 6.20% -> 8.88%; Memory: 1285.12 -> 1383.91 MiB; PIDS: 148 -> 172; Test memory: 96.77 MiB
+
+RESOURCE SUMMARY
+-------------------------------------------------------
+CPU before: 6.20%
+CPU after: 8.88%
+CPU difference: +2.68 percentage points
+Main CPU after: 6.24%
+Test CPU after: 2.64%
+
+Memory before: 1285.12 MiB
+Memory after: 1383.91 MiB
+Memory difference: +98.79 MiB
+Memory growth: 7.69%
+Main memory after: 1287.14 MiB
+Test memory after: 96.77 MiB
+
+PIDS before: 148
+PIDS after: 172
+PIDS difference: +24
+
+Resource values are idle point-in-time snapshots.
+They are not workload benchmark averages.
+
+LIMITATIONS
+-------------------------------------------------------
+Validation is based on saved snapshots.
+Main and test environments share Kafka and Docker.
+No fault recovery or exactly-once guarantee is established.
+No workload performance guarantee is established.
+Main archive_events and alerts offsets were not compared.
+No immediate pre-start restart-count snapshot is available.
+Bind mount checks do not establish storage durability.
+
+=======================================================
+FINAL VALIDATION
+=======================================================
+Total checks: 20
+Passed: 20
+Failed: 0
+Overall result: PASS

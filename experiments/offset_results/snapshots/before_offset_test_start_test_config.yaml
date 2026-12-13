@@ -1,0 +1,60 @@
+name: eews-offset-test
+services:
+  archiver:
+    restart: 'no'
+    environment:
+      AUTO_OFFSET_RESET: earliest
+      BOOTSTRAP_SERVERS: broker:19092
+      CONSUMER_GROUP: offset_test_archiver_group
+      INPUT_TOPIC: offset_test_seismic_raw
+      OUTPUT_TOPIC: offset_test_archive_events
+      STORAGE_DIR: /data/seismic
+    image: eews-archiver:offset-test
+    networks:
+      kafka_network: null
+    volumes:
+      - type: bind
+        source: C:\Users\dat09\$$HOME\Downloads\EEWS_BigData\experiments\offset_results\storage
+        target: /data/seismic
+        bind:
+          create_host_path: false
+    build:
+      context: C:\Users\dat09\$$HOME\Downloads\EEWS_BigData\services\archiver
+      dockerfile: Dockerfile
+  detector:
+    restart: 'no'
+    environment:
+      AUTO_OFFSET_RESET: earliest
+      BATCH_SIZE: "32"
+      BOOTSTRAP_SERVERS: broker:19092
+      CONSUMER_GROUP: offset_test_detector_group
+      INPUT_TOPIC: offset_test_seismic_raw
+      OUTPUT_TOPIC: offset_test_p_wave_results
+      POLL_TIMEOUT_MS: "100"
+      PROCESS_START_METHOD: spawn
+      PROCESS_WORKERS: "2"
+      PROCESSING_MODE: sequential
+    image: eews-detector:offset-test
+    networks:
+      kafka_network: null
+    build:
+      context: C:\Users\dat09\$$HOME\Downloads\EEWS_BigData\services\p_wave_detector
+      dockerfile: Dockerfile
+  dss:
+    restart: 'no'
+    environment:
+      AUTO_OFFSET_RESET: earliest
+      BOOTSTRAP_SERVERS: broker:19092
+      CONSUMER_GROUP: offset_test_dss_group
+      INPUT_TOPIC: offset_test_p_wave_results
+      OUTPUT_TOPIC: offset_test_alerts
+    image: eews-dss:offset-test
+    networks:
+      kafka_network: null
+    build:
+      context: C:\Users\dat09\$$HOME\Downloads\EEWS_BigData\services\dss
+      dockerfile: Dockerfile
+networks:
+  kafka_network:
+    name: kafka_default
+    external: true

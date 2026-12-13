@@ -1,0 +1,9 @@
+
+GROUP                      COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+offset_test_detector_group localhost:9092  (1)       range                Stable               1
+
+GROUP                      COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+offset_test_archiver_group localhost:9092  (1)       range                Stable               1
+
+GROUP                 COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+offset_test_dss_group localhost:9092  (1)       range                Stable               1

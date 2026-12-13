@@ -1,0 +1,21 @@
+﻿check_id,check_name,status,details
+C01,Main container isolation,PASS,4/4 main containers unchanged and running
+C02,Test container startup,PASS,3/3 test containers started and remained running
+C03,Test container state,PASS,3/3 test containers healthy; restart count zero
+C04,Main image isolation,PASS,3/3 main image IDs unchanged
+C05,Test image validation,PASS,3/3 test image IDs match the build evidence
+C06,Startup log validation,PASS,3/3 startup logs validated; DeprecationWarning count=6
+C07,Detector environment,PASS,detector: 10/10 environment values matched
+C08,Archiver environment,PASS,archiver: 6/6 environment values matched
+C09,DSS environment,PASS,dss: 5/5 environment values matched
+C10,Test storage isolation,PASS,Separate writable bind mounts verified
+C11,Consumer group isolation,PASS,11 -> 14 groups; exactly 3 added; none removed
+C12,Consumer group states,PASS,6/6 consumer groups Stable; one member per group
+C13,Partition assignment,PASS,9/9 test and 9/9 main assignments correct
+C14,Consumer host validation,PASS,6/6 Kafka consumer hosts match Docker container IPs
+C15,Test topic offsets,PASS,8/8 test partitions have earliest/latest offset zero
+C16,Initial test consumer offsets,PASS,9/9 uncommitted offsets; log end zero; consumer lag undefined
+C17,Main consumer offsets,PASS,9/9 main offsets unchanged; lag zero
+C18,Main storage integrity,PASS,8/8 SHA-256 unchanged; main bind mount unchanged
+C19,Main Compose configuration,PASS,Resolved main Compose configuration unchanged
+C20,Resource summary,PASS,CPU: 6.20% -> 8.88%; Memory: 1285.12 -> 1383.91 MiB; PIDS: 148 -> 172; Test memory: 96.77 MiB

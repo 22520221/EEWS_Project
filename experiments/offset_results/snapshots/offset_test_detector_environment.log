@@ -1,0 +1,10 @@
+broker:19092
+offset_test_seismic_raw
+offset_test_p_wave_results
+offset_test_detector_group
+earliest
+sequential
+2
+32
+100
+spawn

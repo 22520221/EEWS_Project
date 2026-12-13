@@ -1,0 +1,5 @@
+CONTAINER ID   NAME                       CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+78aeadc26380   eews-services-detector-1   2.18%     35.22MiB / 3.451GiB   1.00%     4.13MB / 4.09MB   0B / 0B          18
+337dae420d27   eews-services-dss-1        0.40%     24.82MiB / 3.451GiB   0.70%     4.1MB / 4.01MB    0B / 0B          3
+c853b4c92a55   eews-services-archiver-1   0.62%     24.95MiB / 3.451GiB   0.71%     4.15MB / 4.06MB   0B / 0B          3
+1701783e6de7   eews-kafka                 3.00%     1.172GiB / 3.451GiB   33.97%    12.2MB / 12.4MB   434MB / 8.53MB   124

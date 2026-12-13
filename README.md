@@ -631,3 +631,124 @@ Supporting snapshots and validation logs are stored in:
 - Fault recovery, duplicate prevention, and exactly-once processing have not yet been established.
 
 The next development stage is to start the test services and verify their runtime consumer groups, topic subscriptions, and storage configuration.
+
+## Offset Testing Environment – Runtime Validation
+
+### Objective
+
+Validate the isolated offset testing environment at runtime before conducting message loss, duplication, offset recovery, and consumer failure experiments.
+
+The testing environment uses dedicated Docker containers, Kafka topics, consumer groups, and storage directories while sharing the existing Kafka broker.
+
+### Start the Testing Environment
+
+Run the following commands from the project root after preparing the Kafka broker, test topics, Docker network, storage directory, and test images.
+
+```cmd
+docker compose -p eews-offset-test -f services\compose.offset-test.yaml up -d --no-build --pull never
+```
+
+Check container status:
+
+```cmd
+docker compose -p eews-offset-test -f services\compose.offset-test.yaml ps
+```
+
+### Runtime Validation Results
+
+Validation date: December 13, 2026.
+
+| Validation criterion | Result |
+|---|---|
+| Main container isolation | 4/4 PASS |
+| Test container startup | 3/3 PASS |
+| Test container restart count | 0 |
+| Main image integrity | 3/3 PASS |
+| Test image validation | 3/3 PASS |
+| Runtime environment variables | 21/21 PASS |
+| Separate writable storage mounts | PASS |
+| Consumer group isolation | 3 new groups, none removed |
+| Consumer group states | 6/6 Stable |
+| Test partition assignments | 9/9 PASS |
+| Main partition assignments | 9/9 PASS |
+| Consumer-to-container mapping | 6/6 PASS |
+| Initial test topic partitions | 8/8 empty |
+| Initial test consumer offsets | 9/9 uncommitted |
+| Main consumer offset integrity | 9/9 unchanged |
+| Main consumer lag | 0 |
+| Main storage SHA-256 integrity | 8/8 unchanged |
+| Main Compose configuration | Unchanged |
+
+Overall automated validation: **20/20 PASS**.
+
+### Initial Consumer Offset State
+
+All test topic partitions have earliest and latest offsets equal to zero.
+
+The three test consumer groups have the following initial state:
+
+| Field | Value |
+|---|---|
+| CURRENT-OFFSET | Not committed (-) |
+| LOG-END-OFFSET | 0 |
+| LAG | Undefined (-) |
+| AUTO_OFFSET_RESET | earliest |
+
+An undefined consumer lag is expected because the test groups have not committed any offsets.
+
+The earliest offset reset policy applies when no valid committed offset is available. It does not automatically reset existing committed offsets.
+
+### Resource Usage
+
+The following values were collected using Docker resource snapshots while the system was idle.
+
+| Metric | Before startup | After startup | Difference |
+|---|---:|---:|---:|
+| Running containers | 4 | 7 | +3 |
+| CPU usage | 6.20% | 8.88% | +2.68 percentage points |
+| Memory usage | 1285.12 MiB | 1383.91 MiB | +98.79 MiB |
+| PIDS | 148 | 172 | +24 |
+
+The three test containers consumed a combined 96.77 MiB of memory and 2.64% CPU at the final observation.
+
+### Validation Script
+
+Run the automated validation script:
+
+```cmd
+python experiments\summarize_offset_test_startup.py
+```
+
+The script validates recorded snapshots and startup logs without modifying Kafka topics, consumer offsets, Docker containers, or stored seismic data.
+
+Generated reports:
+
+- `experiments/offset_results/offset_test_startup_summary.csv`
+- `experiments/offset_results/offset_test_startup_summary.log`
+
+Supporting evidence:
+
+- `experiments/offset_results/snapshots/`
+- `experiments/offset_results/logs/`
+
+Expected validation result:
+
+```text
+Total checks: 20
+Passed: 20
+Failed: 0
+Overall result: PASS
+```
+
+### Limitations
+
+- Validation is based on recorded runtime snapshots rather than continuous monitoring.
+- The main and testing environments share the same Kafka broker and Docker resources.
+- Resource measurements are idle snapshots, not workload benchmark averages.
+- Six non-fatal serializer/deserializer deprecation warnings were observed.
+- Main archive_events and alerts topic offsets were not compared.
+- An immediate pre-start restart-count snapshot was not collected.
+- Writable bind mount validation does not establish storage durability.
+- Fault recovery, message completeness, duplicate prevention, and exactly-once processing have not yet been established.
+
+The isolated testing environment is ready for subsequent controlled offset and failure experiments.

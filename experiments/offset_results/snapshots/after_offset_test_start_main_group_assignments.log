@@ -1,0 +1,9 @@
+
+GROUP                     CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT   TARGET-EPOCH    TARGET-ASSIGNMENT   
+p_wave_detector_live_test kafka-python-3.0.13-6b6e3646-93b8-4479-841e-e61432b29c12 /172.18.0.5     kafka-python-3.0.13 3               -               seismic_raw:0,1,2    -               -                   
+
+GROUP           CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT   TARGET-EPOCH    TARGET-ASSIGNMENT   
+archiver_group  kafka-python-3.0.13-38f98d40-e645-458f-8df7-f8844f95d7ea /172.18.0.4     kafka-python-3.0.13 3               -               seismic_raw:0,1,2    -               -                   
+
+GROUP           CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT   TARGET-EPOCH    TARGET-ASSIGNMENT   
+dss_group       kafka-python-3.0.13-8c05812e-a24e-4ce5-bd66-f0513c804def /172.18.0.2     kafka-python-3.0.13 3               -               p_wave_results:0,1,2 -               -                   

@@ -1,0 +1,6 @@
+broker:19092
+offset_test_seismic_raw
+offset_test_archive_events
+offset_test_archiver_group
+earliest
+/data/seismic

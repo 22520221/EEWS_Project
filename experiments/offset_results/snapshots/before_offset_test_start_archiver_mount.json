@@ -1,0 +1,1 @@
+[{"Type":"bind","Source":"C:\\Users\\dat09\\$HOME\\Downloads\\EEWS_BigData\\experiments\\scaling_results\\docker_storage","Destination":"/data/seismic","Mode":"rw","RW":true,"Propagation":"rprivate"}]

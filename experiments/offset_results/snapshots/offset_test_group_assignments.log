@@ -1,0 +1,9 @@
+
+GROUP                      CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT            TARGET-EPOCH    TARGET-ASSIGNMENT   
+offset_test_detector_group kafka-python-3.0.13-b824999e-0f34-45f1-8d7b-2d78bf87df8c /172.18.0.7     kafka-python-3.0.13 3               -               offset_test_seismic_raw:0,1,2 -               -                   
+
+GROUP                      CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT            TARGET-EPOCH    TARGET-ASSIGNMENT   
+offset_test_archiver_group kafka-python-3.0.13-1dd1df15-a705-4948-82ba-14f505a1f553 /172.18.0.6     kafka-python-3.0.13 3               -               offset_test_seismic_raw:0,1,2 -               -                   
+
+GROUP                 CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT               TARGET-EPOCH    TARGET-ASSIGNMENT   
+offset_test_dss_group kafka-python-3.0.13-a1b604d5-fedc-4cd7-833e-c1175104d409 /172.18.0.8     kafka-python-3.0.13 3               -               offset_test_p_wave_results:0,1,2 -               -                   

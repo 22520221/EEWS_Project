@@ -1,0 +1,13 @@
+2026-12-13T05:03:07.075027885Z Dang khoi tao DSS...
+2026-12-13T05:03:07.075230029Z Bootstrap servers: broker:19092
+2026-12-13T05:03:07.075242614Z Input topic: offset_test_p_wave_results
+2026-12-13T05:03:07.075247373Z Output topic: offset_test_alerts
+2026-12-13T05:03:07.075250659Z Consumer group: offset_test_dss_group
+2026-12-13T05:03:07.075253765Z Auto offset reset: earliest
+2026-12-13T05:03:07.121159290Z /app/consumer.py:81: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+2026-12-13T05:03:07.121213195Z   consumer = KafkaConsumer(
+2026-12-13T05:03:07.122170431Z /app/consumer.py:152: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+2026-12-13T05:03:07.122201131Z   main()
+2026-12-13T05:03:07.132137797Z DSS da ket noi Kafka!
+2026-12-13T05:03:07.132206281Z Dang theo doi topic: offset_test_p_wave_results
+2026-12-13T05:03:07.132213896Z Topic dau ra: offset_test_alerts

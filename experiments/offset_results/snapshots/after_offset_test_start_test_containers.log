@@ -1,0 +1,4 @@
+NAME                          IMAGE                       COMMAND                SERVICE    CREATED          STATUS          PORTS
+eews-offset-test-archiver-1   eews-archiver:offset-test   "python consumer.py"   archiver   46 seconds ago   Up 45 seconds   
+eews-offset-test-detector-1   eews-detector:offset-test   "python consumer.py"   detector   46 seconds ago   Up 44 seconds   
+eews-offset-test-dss-1        eews-dss:offset-test        "python consumer.py"   dss        46 seconds ago   Up 44 seconds   

@@ -1,0 +1,8 @@
+CONTAINER ID   NAME                          CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O        PIDS
+49c8c2649d2a   eews-offset-test-archiver-1   0.58%     29.96MiB / 3.451GiB   0.85%     516kB / 527kB     7.16MB / 0B      3
+9e57c13a9423   eews-offset-test-detector-1   1.49%     39.63MiB / 3.451GiB   1.12%     516kB / 528kB     7.46MB / 0B      18
+5211fd7c10e5   eews-offset-test-dss-1        0.57%     27.18MiB / 3.451GiB   0.77%     516kB / 525kB     2.59MB / 0B      3
+78aeadc26380   eews-services-detector-1      1.85%     35.22MiB / 3.451GiB   1.00%     4.64MB / 4.62MB   0B / 0B          18
+337dae420d27   eews-services-dss-1           0.43%     24.8MiB / 3.451GiB    0.70%     4.62MB / 4.53MB   0B / 0B          3
+c853b4c92a55   eews-services-archiver-1      0.43%     24.94MiB / 3.451GiB   0.71%     4.66MB / 4.58MB   0B / 0B          3
+1701783e6de7   eews-kafka                    3.53%     1.174GiB / 3.451GiB   34.02%    15.3MB / 15.5MB   434MB / 10.3MB   124
