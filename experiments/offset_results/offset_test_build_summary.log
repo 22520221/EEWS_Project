@@ -1,0 +1,55 @@
+=================================================================
+EEWS - OFFSET TEST BUILD SUMMARY
+=================================================================
+
+Task: 2.3.9 - Separate Docker Compose environment
+
+[PASS] 01. Main Compose configuration
+    Main Compose configuration unchanged
+[PASS] 02. Main Docker images
+    3/3 main image IDs unchanged
+[PASS] 03. Test Docker images
+    3/3 test images created with separate tags
+[PASS] 04. Main containers
+    4/4 main containers unchanged and running
+[PASS] 05. Main storage mount
+    Main Archiver storage mount unchanged
+[PASS] 06. Detector image validation
+    Detector dependencies, source files and configuration validation passed
+[PASS] 07. Archiver image validation
+    Archiver dependencies, source files and configuration validation passed
+[PASS] 08. DSS image validation
+    DSS dependencies, source files and configuration validation passed
+[PASS] 09. Consumer group comparison
+    11/11 consumer groups unchanged
+[PASS] 10. No test consumer groups
+    No test consumer groups created
+[PASS] 11. Main partition offsets
+    9/9 main partition offsets unchanged; lag = 0
+[PASS] 12. Test partition offsets
+    8/8 test partition offsets remain zero
+[PASS] 13. No persistent test containers
+    No persistent test containers created
+[PASS] 14. Test Compose configuration
+    Test Compose isolation markers verified
+
+=================================================================
+FINAL RESULT
+=================================================================
+Total checks: 14
+Passed: 14
+Failed: 0
+Overall status: PASS
+
+LIMITATIONS:
+- Validation uses stored evidence only.
+- No live Kafka connection is performed.
+- Compose checks use text markers, not a YAML parser.
+- Image validation checks stored offline test logs.
+- Live test consumer groups are not verified.
+- Test storage runtime isolation is not verified.
+- Fault recovery and exactly-once are not established.
+- Shared Kafka broker is not resource-isolated.
+
+CSV: offset_test_build_summary.csv
+LOG: offset_test_build_summary.log

@@ -1,0 +1,5 @@
+Detector: PASS
+Kafka: 3.0.13
+NumPy: 2.5.5
+Source files: 4
+Configuration validation: PASS

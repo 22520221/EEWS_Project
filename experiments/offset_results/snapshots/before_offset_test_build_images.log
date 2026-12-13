@@ -1,0 +1,8 @@
+REPOSITORY      TAG         IMAGE ID                                                                  CREATED        SIZE
+eews-detector   2.0         sha256:7763d4edb86606d3919243b4b713fdc46affb612d9f7a37f072a55da3913749a   13 hours ago   271MB
+eews-dss        1.0         sha256:558a9dbd1786a0636ba6fba0239a2031f06a59c233dd7a3df9a8fd6048325e0d   25 hours ago   183MB
+eews-archiver   1.0         sha256:6f2ba93a480cf3fd4118b06420763c4c03f4fc153f935b63cdd484d60cdf4660   25 hours ago   183MB
+eews-detector   1.0         sha256:f526264736da27ae75c0ab23654e427bd4e116c18c0aaffc0c7ffdf6746fdf14   25 hours ago   271MB
+python          3.13-slim   sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7   2 weeks ago    178MB
+apache/kafka    4.4.0       sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f   2 months ago   705MB
+hello-world     latest      sha256:c567b231f65614688711a75f31518a064258a51d442117a3e771a3a8fdba78ef   8 months ago   25.9kB

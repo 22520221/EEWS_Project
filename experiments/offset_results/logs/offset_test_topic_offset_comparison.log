@@ -1,0 +1,5 @@
+Before partitions: 8
+After partitions: 8
+Same content: True
+All test partition offsets: 0
+Test topic offset comparison: PASS

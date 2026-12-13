@@ -1,0 +1,15 @@
+﻿check_id,check_name,status,details
+1,Main Compose configuration,PASS,Main Compose configuration unchanged
+2,Main Docker images,PASS,3/3 main image IDs unchanged
+3,Test Docker images,PASS,3/3 test images created with separate tags
+4,Main containers,PASS,4/4 main containers unchanged and running
+5,Main storage mount,PASS,Main Archiver storage mount unchanged
+6,Detector image validation,PASS,"Detector dependencies, source files and configuration validation passed"
+7,Archiver image validation,PASS,"Archiver dependencies, source files and configuration validation passed"
+8,DSS image validation,PASS,"DSS dependencies, source files and configuration validation passed"
+9,Consumer group comparison,PASS,11/11 consumer groups unchanged
+10,No test consumer groups,PASS,No test consumer groups created
+11,Main partition offsets,PASS,9/9 main partition offsets unchanged; lag = 0
+12,Test partition offsets,PASS,8/8 test partition offsets remain zero
+13,No persistent test containers,PASS,No persistent test containers created
+14,Test Compose configuration,PASS,Test Compose isolation markers verified

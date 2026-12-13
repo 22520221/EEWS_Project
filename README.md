@@ -534,3 +534,100 @@ Sau mỗi Task hoàn thành:
 
 Các thư mục dữ liệu Kafka, môi trường Python, dữ liệu lưu trữ địa chấn phát sinh và thông tin xác thực không được đưa vào Repository.
 
+## Separate Offset Testing Environment
+
+A separate Docker Compose environment is provided for testing Kafka consumer offsets, message completeness, duplicate processing, and recovery scenarios without modifying the main pipeline configuration.
+
+### Environment Configuration
+
+| Component | Main environment | Offset testing environment |
+|---|---|---|
+| Compose project | eews-services | eews-offset-test |
+| Compose file | services/compose.yaml | services/compose.offset-test.yaml |
+| Detector image | eews-detector:2.0 | eews-detector:offset-test |
+| Archiver image | eews-archiver:1.0 | eews-archiver:offset-test |
+| DSS image | eews-dss:1.0 | eews-dss:offset-test |
+| Storage | experiments/scaling_results/docker_storage | experiments/offset_results/storage |
+| Auto offset reset | latest | earliest |
+| Restart policy | unless-stopped | no |
+
+### Test Kafka Topics
+
+| Topic | Partitions |
+|---|---:|
+| offset_test_seismic_raw | 3 |
+| offset_test_p_wave_results | 3 |
+| offset_test_archive_events | 1 |
+| offset_test_alerts | 1 |
+
+### Test Consumer Groups
+
+- offset_test_detector_group
+- offset_test_archiver_group
+- offset_test_dss_group
+
+### Preparation and Build
+
+Run the following commands from the project root on Windows CMD.
+
+Create the test storage directory if it does not exist:
+
+`if not exist experiments\offset_results\storage mkdir experiments\offset_results\storage`
+
+Validate the test Compose configuration:
+
+`docker compose -p eews-offset-test -f services/compose.offset-test.yaml config --quiet`
+
+Build the test images:
+
+`docker compose -p eews-offset-test -f services/compose.offset-test.yaml build`
+
+The Kafka broker, external kafka_default network, and test topics must be prepared separately before starting the test services.
+
+### Build Validation Results
+
+The separate Docker Compose environment was successfully built and validated.
+
+| Metric | Result |
+|---|---|
+| Automated validation checks | 14/14 PASS |
+| Main image IDs unchanged | 3/3 |
+| Test images created | 3/3 |
+| Main containers unchanged | 4/4 |
+| Existing consumer groups unchanged | 11/11 |
+| Main partition offsets unchanged | 9/9 |
+| Main consumer lag | 0 |
+| Test partitions with zero log end offset | 8/8 |
+| New test consumer groups at validation time | 0 |
+| Persistent test containers at validation time | 0 |
+
+### Validation Evidence
+
+The automated summary script is located at:
+
+`experiments/summarize_offset_test_build.py`
+
+Run the script:
+
+`python experiments/summarize_offset_test_build.py`
+
+Generated reports:
+
+- experiments/offset_results/offset_test_build_summary.csv
+- experiments/offset_results/offset_test_build_summary.log
+
+Supporting snapshots and validation logs are stored in:
+
+- experiments/offset_results/snapshots/
+- experiments/offset_results/logs/
+
+### Current Limitations
+
+- Validation is based on stored snapshots and offline image checks.
+- The main and test environments share the same Kafka broker and Docker network.
+- Resource-level isolation is not provided.
+- Runtime test consumer group membership and storage isolation have not yet been verified.
+- The earliest offset reset policy applies when no valid committed offset exists; it does not automatically reset existing committed offsets.
+- Fault recovery, duplicate prevention, and exactly-once processing have not yet been established.
+
+The next development stage is to start the test services and verify their runtime consumer groups, topic subscriptions, and storage configuration.
