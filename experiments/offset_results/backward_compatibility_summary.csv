@@ -1,0 +1,15 @@
+﻿check,status,detail
+consumer_configuration_test.log,PASS,Tests: 8/8
+detector_batch_regression.log,PASS,Tests: 10/10
+archiver_consumer_regression.log,PASS,Tests: 12/12
+dss_consumer_regression.log,PASS,Tests: 16/16
+storage_writer_comparison.log,PASS,No differences expected
+compose_source_comparison.log,PASS,No differences expected
+compose_config_comparison.log,PASS,No differences expected
+Compose source unchanged,PASS,Binary comparison
+Resolved Compose unchanged,PASS,Initial and current snapshots
+Main container status,PASS,Containers: 4/4
+Main consumer group states,PASS,Groups: 3/3
+Main committed offsets,PASS,Records: 9/9; Total lag: 0
+Kafka topic list,PASS,Topics: 9/9
+Test topic offsets,PASS,Partitions: 8/8; Expected end offsets: 0

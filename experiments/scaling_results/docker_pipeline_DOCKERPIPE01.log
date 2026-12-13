@@ -1,0 +1,47 @@
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-1  |   consumer = KafkaConsumer(
+detector-1  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  |   main()
+detector-1  | P-Wave Detector da ket noi Kafka!
+detector-1  | Dang theo doi topic: seismic_raw
+detector-1  | Event: DOCKERPIPE01-000001 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: DOCKERPIPE01-000002 | Amplitude: 0.210823 | P-wave: True
+dss-1       | Dang khoi tao DSS...
+dss-1       | /app/consumer.py:23: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+dss-1       |   consumer = KafkaConsumer(
+dss-1       | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  | Event: DOCKERPIPE01-000004 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: DOCKERPIPE01-000003 | Amplitude: 0.610823 | P-wave: True
+detector-1  | Event: DOCKERPIPE01-000005 | Amplitude: 0.960823 | P-wave: True
+detector-1  | Event: DOCKERPIPE01-000006 | Amplitude: 0.072968 | P-wave: False
+dss-1       |   main()
+archiver-1  |   consumer = KafkaConsumer(
+dss-1       | DSS da ket noi Kafka!
+archiver-1  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+dss-1       | Dang theo doi topic: p_wave_results
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+dss-1       | Topic dau ra: alerts
+dss-1       | Event: DOCKERPIPE01-000001 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Dang theo doi topic: seismic_raw
+archiver-1  | Topic dau ra: archive_events
+archiver-1  | Archived: DOCKERPIPE01-000001 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+archiver-1  | Archived: DOCKERPIPE01-000002 | Station: STA004 | Amplitude: 0.210823
+dss-1       | Alert: ALERT-DOCKERPIPE01-000002 | Station: STA004 | Amplitude: 0.210823 | Level: LOW
+dss-1       | Alert: ALERT-DOCKERPIPE01-000004 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+archiver-1  | Archived: DOCKERPIPE01-000004 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+archiver-1  | Archived: DOCKERPIPE01-000003 | Station: STA003 | Amplitude: 0.610823
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+archiver-1  | Archived: DOCKERPIPE01-000005 | Station: STA003 | Amplitude: 0.960823
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+dss-1       | Alert: ALERT-DOCKERPIPE01-000003 | Station: STA003 | Amplitude: 0.610823 | Level: LOW
+dss-1       | Alert: ALERT-DOCKERPIPE01-000005 | Station: STA003 | Amplitude: 0.960823 | Level: HIGH
+archiver-1  | Archived: DOCKERPIPE01-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_0c8fe57dc0ad.jsonl
+dss-1       | Event: DOCKERPIPE01-000006 | Amplitude: 0.072968 | Decision: NORMAL

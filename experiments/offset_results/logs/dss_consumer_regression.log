@@ -1,0 +1,21 @@
+test_01_normal_decision (__main__.TestDSSConsumer.test_01_normal_decision) ... ok
+test_02_low_alert (__main__.TestDSSConsumer.test_02_low_alert) ... ok
+test_03_medium_alert (__main__.TestDSSConsumer.test_03_medium_alert) ... ok
+test_04_high_alert (__main__.TestDSSConsumer.test_04_high_alert) ... ok
+test_05_legacy_message (__main__.TestDSSConsumer.test_05_legacy_message) ... ok
+test_06_sta_lta_detection (__main__.TestDSSConsumer.test_06_sta_lta_detection) ... ok
+test_07_sta_lta_no_detection (__main__.TestDSSConsumer.test_07_sta_lta_no_detection) ... ok
+test_08_missing_required_field (__main__.TestDSSConsumer.test_08_missing_required_field) ... ok
+test_09_inconsistent_amplitude (__main__.TestDSSConsumer.test_09_inconsistent_amplitude) ... ok
+test_10_inconsistent_sta_lta (__main__.TestDSSConsumer.test_10_inconsistent_sta_lta) ... ok
+test_11_normal_consumer (__main__.TestDSSConsumer.test_11_normal_consumer) ... ok
+test_12_successful_alert (__main__.TestDSSConsumer.test_12_successful_alert) ... ok
+test_13_invalid_consumer_message (__main__.TestDSSConsumer.test_13_invalid_consumer_message) ... ok
+test_14_send_failure (__main__.TestDSSConsumer.test_14_send_failure) ... ok
+test_15_ack_failure (__main__.TestDSSConsumer.test_15_ack_failure) ... ok
+test_16_commit_failure (__main__.TestDSSConsumer.test_16_commit_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.015s
+
+OK

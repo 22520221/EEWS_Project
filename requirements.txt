@@ -1,0 +1,8 @@
+# Kafka communication
+kafka-python==3.0.13
+
+# Seismic signal processing
+numpy==2.5.5
+
+# Experiment visualization
+matplotlib==3.11.2

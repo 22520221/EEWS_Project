@@ -1,0 +1,300 @@
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+detector-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+detector-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+detector-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+detector-1  |     raise state['exception']  # pylint: disable=E0702
+detector-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+detector-1  |     state['value'] = await self._invoke(coro, *args)
+detector-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+detector-1  |     result = await result
+detector-1  |              ^^^^^^^^^^^^
+dss-1       |     result = await result
+dss-1       |              ^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       |     raise self.exception
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  |     raise self.exception
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+detector-1  |     future.success(await self._invoke(coro, *args))
+detector-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |     result = await coro(*args)
+dss-1       |     future.success(await self._invoke(coro, *args))
+dss-1       |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |              ^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+detector-1  |     raise Errors.KafkaTimeoutError(
+dss-1       |     result = await coro(*args)
+dss-1       |              ^^^^^^^^^^^^^^^^^
+detector-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+detector-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+dss-1       |     raise Errors.KafkaTimeoutError(
+detector-1  | ============================================================
+detector-1  | EEWS - P-WAVE DETECTOR
+dss-1       |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+dss-1       | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+dss-1       | Dang khoi tao DSS...
+detector-1  | ============================================================
+detector-1  | Bootstrap servers: broker:19092
+dss-1       | Traceback (most recent call last):
+dss-1       |   File "/app/consumer.py", line 94, in <module>
+detector-1  | Input topic: seismic_raw
+detector-1  | Output topic: p_wave_results
+detector-1  | Consumer group: p_wave_detector_live_test
+detector-1  | Processing mode: sequential
+dss-1       |     main()
+dss-1       |     ~~~~^^
+dss-1       |   File "/app/consumer.py", line 23, in main
+detector-1  | Process workers: 0
+dss-1       |     consumer = KafkaConsumer(
+dss-1       |         INPUT_TOPIC,
+dss-1       |     ...<6 lines>...
+dss-1       |         )
+dss-1       |     )
+detector-1  | Batch size: 32
+detector-1  | Poll timeout: 100 ms
+detector-1  | Start method: spawn
+detector-1  | ============================================================
+detector-1  | DETECTOR SESSION SUMMARY
+detector-1  | Total processed: 0
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+detector-1  | Total batches: 0
+detector-1  | Da dong P-Wave Detector.
+detector-1  | ============================================================
+detector-1  | Traceback (most recent call last):
+detector-1  |   File "/app/consumer.py", line 466, in <module>
+detector-1  |     main()
+detector-1  |     ~~~~^^
+detector-1  |   File "/app/consumer.py", line 344, in main
+detector-1  |     consumer = KafkaConsumer(
+detector-1  |         INPUT_TOPIC,
+detector-1  |     ...<7 lines>...
+dss-1       |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+dss-1       |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  |         )
+detector-1  |     )
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+detector-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+detector-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |     raise state['exception']  # pylint: disable=E0702
+dss-1       |     ^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+dss-1       |     state['value'] = await self._invoke(coro, *args)
+dss-1       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+detector-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+dss-1       |     result = await result
+dss-1       |              ^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       |     raise self.exception
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       |     future.success(await self._invoke(coro, *args))
+dss-1       |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |     raise state['exception']  # pylint: disable=E0702
+detector-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+detector-1  |     state['value'] = await self._invoke(coro, *args)
+detector-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+detector-1  |     result = await result
+detector-1  |              ^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  |     raise self.exception
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+detector-1  |     future.success(await self._invoke(coro, *args))
+detector-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |     result = await coro(*args)
+dss-1       |              ^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |     result = await coro(*args)
+detector-1  |              ^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+detector-1  |     raise Errors.KafkaTimeoutError(
+detector-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+dss-1       |     raise Errors.KafkaTimeoutError(
+detector-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+detector-1  | ============================================================
+dss-1       |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+dss-1       | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+detector-1  | EEWS - P-WAVE DETECTOR
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+dss-1       | Dang khoi tao DSS...
+dss-1       | Traceback (most recent call last):
+dss-1       |   File "/app/consumer.py", line 94, in <module>
+dss-1       |     main()
+detector-1  | ============================================================
+detector-1  | Bootstrap servers: broker:19092
+archiver-1  |     result = await result
+dss-1       |     ~~~~^^
+dss-1       |   File "/app/consumer.py", line 23, in main
+dss-1       |     consumer = KafkaConsumer(
+archiver-1  |              ^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+dss-1       |         INPUT_TOPIC,
+dss-1       |     ...<6 lines>...
+detector-1  | Input topic: seismic_raw
+detector-1  | Output topic: p_wave_results
+detector-1  | Consumer group: p_wave_detector_live_test
+detector-1  | Processing mode: sequential
+dss-1       |         )
+detector-1  | Process workers: 0
+detector-1  | Batch size: 32
+detector-1  | Poll timeout: 100 ms
+detector-1  | Start method: spawn
+dss-1       |     )
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+dss-1       |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  | /app/consumer.py:344: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-1  |   consumer = KafkaConsumer(
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+detector-1  | /app/consumer.py:466: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  |   main()
+detector-1  | P-Wave Detector da ket noi Kafka!
+archiver-1  |     raise Errors.KafkaTimeoutError(
+archiver-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | Traceback (most recent call last):
+detector-1  | Dang theo doi topic: seismic_raw
+archiver-1  |   File "/app/consumer.py", line 94, in <module>
+archiver-1  |     main()
+archiver-1  |     ~~~~^^
+archiver-1  |   File "/app/consumer.py", line 26, in main
+archiver-1  |     consumer = KafkaConsumer(
+archiver-1  |         INPUT_TOPIC,
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+dss-1       |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+archiver-1  |     ...<6 lines>...
+archiver-1  |         )
+archiver-1  |     )
+dss-1       |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       |     raise state['exception']  # pylint: disable=E0702
+dss-1       |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+archiver-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+dss-1       |     state['value'] = await self._invoke(coro, *args)
+dss-1       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+dss-1       |     result = await result
+archiver-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       |              ^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       |     raise self.exception
+archiver-1  |     raise state['exception']  # pylint: disable=E0702
+archiver-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+dss-1       |     future.success(await self._invoke(coro, *args))
+dss-1       |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-1  |     state['value'] = await self._invoke(coro, *args)
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |     result = await coro(*args)
+dss-1       |              ^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+dss-1       |     raise Errors.KafkaTimeoutError(
+dss-1       |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+dss-1       | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+dss-1       | Dang khoi tao DSS...
+dss-1       | /app/consumer.py:23: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+dss-1       |   consumer = KafkaConsumer(
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-1  |     result = await result
+archiver-1  |              ^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+dss-1       |   main()
+archiver-1  |     raise self.exception
+dss-1       | DSS da ket noi Kafka!
+dss-1       | Dang theo doi topic: p_wave_results
+dss-1       | Topic dau ra: alerts
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-1  |     raise Errors.KafkaTimeoutError(
+archiver-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | Traceback (most recent call last):
+archiver-1  |   File "/app/consumer.py", line 94, in <module>
+archiver-1  |     main()
+archiver-1  |     ~~~~^^
+archiver-1  |   File "/app/consumer.py", line 26, in main
+archiver-1  |     consumer = KafkaConsumer(
+archiver-1  |         INPUT_TOPIC,
+archiver-1  |     ...<6 lines>...
+archiver-1  |         )
+archiver-1  |     )
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+archiver-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+archiver-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+archiver-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-1  |     raise state['exception']  # pylint: disable=E0702
+archiver-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-1  |     state['value'] = await self._invoke(coro, *args)
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-1  |     result = await result
+archiver-1  |              ^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-1  |     raise Errors.KafkaTimeoutError(
+archiver-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: seismic_raw
+archiver-1  | Topic dau ra: archive_events

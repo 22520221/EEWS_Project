@@ -1,0 +1,7 @@
+﻿run_id,mode,workers,measurement_phase,cpu_percent,memory_mib,memory_percent,pids,measurement_type,source_file
+MPSEQ01,sequential,0,before_processing,1.54,41.55,1.18,18,snapshot,mp_sequential_idle_resources.log
+MPWORKER02,multiprocessing,2,before_processing,1.86,51.23,1.45,19,snapshot,mpworker02_idle_resources.log
+MPWORKER02,multiprocessing,2,after_processing,2.03,110.1,3.11,53,snapshot,mpworker02_after_processing_resources.log
+MPWORKER04,multiprocessing,4,before_processing,1.78,43.62,1.23,19,snapshot,mpworker04_idle_resources.log
+MPWORKER04,multiprocessing,4,after_processing,1.33,157.5,4.46,85,snapshot,mpworker04_after_processing_resources.log
+RESTORED,sequential,0,after_restore,1.88,40.45,1.14,18,snapshot,after_mp_restore_resources.log

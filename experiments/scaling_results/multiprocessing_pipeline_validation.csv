@@ -1,0 +1,13 @@
+﻿topic,run_id,expected_records,actual_records,unique_ids,missing_ids,duplicate_ids,unexpected_ids,invalid_records,status
+seismic_raw,MPSEQ01,30,30,30,0,0,0,0,PASS
+seismic_raw,MPWORKER02,30,30,30,0,0,0,0,PASS
+seismic_raw,MPWORKER04,30,30,30,0,0,0,0,PASS
+p_wave_results,MPSEQ01,30,30,30,0,0,0,0,PASS
+p_wave_results,MPWORKER02,30,30,30,0,0,0,0,PASS
+p_wave_results,MPWORKER04,30,30,30,0,0,0,0,PASS
+archive_events,MPSEQ01,30,30,30,0,0,0,0,PASS
+archive_events,MPWORKER02,30,30,30,0,0,0,0,PASS
+archive_events,MPWORKER04,30,30,30,0,0,0,0,PASS
+alerts,MPSEQ01,15,15,15,0,0,0,0,PASS
+alerts,MPWORKER02,15,15,15,0,0,0,0,PASS
+alerts,MPWORKER04,15,15,15,0,0,0,0,PASS

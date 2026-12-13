@@ -1,0 +1,32 @@
+Event: MPWORKER04-000001 | Amplitude: 0.810823 | P-wave: True
+Batch completed | Mode: multiprocessing | Workers: 4 | Records: 1 | Duration: 1300.494 ms | Offsets: P0=111299
+Event: MPWORKER04-000002 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000005 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000008 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000011 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000014 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000017 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000020 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000023 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000026 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000029 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000003 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000006 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000009 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000012 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000015 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000018 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000021 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000024 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000027 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000030 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000004 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000007 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000010 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000013 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000016 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000019 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000022 | Amplitude: 0.072968 | P-wave: False
+Event: MPWORKER04-000025 | Amplitude: 0.810823 | P-wave: True
+Event: MPWORKER04-000028 | Amplitude: 0.072968 | P-wave: False
+Batch completed | Mode: multiprocessing | Workers: 4 | Records: 29 | Duration: 81.926 ms | Offsets: P0=111308, P1=110775, P2=111217

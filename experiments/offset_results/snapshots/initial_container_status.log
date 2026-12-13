@@ -1,0 +1,4 @@
+/eews-kafka Status=running RestartCount=0 OOMKilled=false
+/eews-services-detector-1 Status=running RestartCount=3 OOMKilled=false
+/eews-services-archiver-1 Status=running RestartCount=3 OOMKilled=false
+/eews-services-dss-1 Status=running RestartCount=3 OOMKilled=false

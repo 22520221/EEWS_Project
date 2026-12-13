@@ -1,0 +1,13 @@
+test_01_default_configuration (__main__.TestConsumerConfiguration.test_01_default_configuration) ... ok
+test_02_offset_test_configuration (__main__.TestConsumerConfiguration.test_02_offset_test_configuration) ... ok
+test_03_invalid_offset_reset (__main__.TestConsumerConfiguration.test_03_invalid_offset_reset) ... ok
+test_04_same_input_output_topic (__main__.TestConsumerConfiguration.test_04_same_input_output_topic) ... ok
+test_05_empty_input_topic (__main__.TestConsumerConfiguration.test_05_empty_input_topic) ... ok
+test_06_empty_output_topic (__main__.TestConsumerConfiguration.test_06_empty_output_topic) ... ok
+test_07_empty_consumer_group (__main__.TestConsumerConfiguration.test_07_empty_consumer_group) ... ok
+test_08_none_offset_reset (__main__.TestConsumerConfiguration.test_08_none_offset_reset) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 13.385s
+
+OK

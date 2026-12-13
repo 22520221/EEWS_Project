@@ -1,0 +1,5 @@
+﻿timestamp,sample_duration_seconds,interval_since_previous_seconds,container,cpu_percent,memory_used_mib,memory_limit_mib,memory_percent
+2026-11-24T20:49:02.510+07:00,1.16,0.0,eews-kafka,2.14,665.9,3533.824,18.84
+2026-11-24T20:49:04.497+07:00,1.986,1.987,eews-kafka,1.75,665.4,3533.824,18.83
+2026-11-24T20:49:06.502+07:00,2.005,2.005,eews-kafka,2.14,666.8,3533.824,18.87
+2026-11-24T20:49:08.510+07:00,2.007,2.008,eews-kafka,1.82,666.8,3533.824,18.87

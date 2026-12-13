@@ -1,0 +1,5 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED        STATUS       PORTS                                         NAMES
+337dae420d27   eews-dss:1.0         "python consumer.py"     12 hours ago   Up 2 hours                                                 eews-services-dss-1
+e499120d2687   eews-detector:1.0    "python consumer.py"     12 hours ago   Up 2 hours                                                 eews-services-detector-1
+c853b4c92a55   eews-archiver:1.0    "python consumer.py"     12 hours ago   Up 2 hours                                                 eews-services-archiver-1
+1701783e6de7   apache/kafka:4.4.0   "/__cacert_entrypoin…"   5 weeks ago    Up 2 hours   0.0.0.0:9092->9092/tcp, [::]:9092->9092/tcp   eews-kafka

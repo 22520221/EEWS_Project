@@ -1,0 +1,277 @@
+detector-2  | Dang khoi tao P-Wave Detector...
+detector-2  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-2  |   consumer = KafkaConsumer(
+detector-2  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-2  |   main()
+detector-2  | P-Wave Detector da ket noi Kafka!
+detector-2  | Dang theo doi topic: seismic_raw
+detector-2  | Event: SCALEDET02-000001 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000002 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000005 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000008 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000011 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000014 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000017 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000020 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000023 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000026 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000029 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000004 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000007 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000010 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000013 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000016 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000019 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000022 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET02-000025 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET02-000028 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET03-000001 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET03-000004 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET03-000007 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET03-000010 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET03-000013 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET03-000016 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET03-000019 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET03-000022 | Amplitude: 0.072968 | P-wave: False
+detector-2  | Event: SCALEDET03-000025 | Amplitude: 0.810823 | P-wave: True
+detector-2  | Event: SCALEDET03-000028 | Amplitude: 0.072968 | P-wave: False
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: seismic_raw
+archiver-1  | Topic dau ra: archive_events
+archiver-1  | Archived: SCALEDET02-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+detector-3  | Dang khoi tao P-Wave Detector...
+detector-3  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-3  |   consumer = KafkaConsumer(
+detector-3  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-3  |   main()
+detector-3  | P-Wave Detector da ket noi Kafka!
+detector-3  | Dang theo doi topic: seismic_raw
+detector-3  | Event: SCALEDET03-000003 | Amplitude: 0.810823 | P-wave: True
+detector-3  | Event: SCALEDET03-000006 | Amplitude: 0.072968 | P-wave: False
+detector-3  | Event: SCALEDET03-000009 | Amplitude: 0.810823 | P-wave: True
+detector-3  | Event: SCALEDET03-000012 | Amplitude: 0.072968 | P-wave: False
+detector-3  | Event: SCALEDET03-000015 | Amplitude: 0.810823 | P-wave: True
+detector-3  | Event: SCALEDET03-000018 | Amplitude: 0.072968 | P-wave: False
+detector-3  | Event: SCALEDET03-000021 | Amplitude: 0.810823 | P-wave: True
+detector-3  | Event: SCALEDET03-000024 | Amplitude: 0.072968 | P-wave: False
+detector-3  | Event: SCALEDET03-000027 | Amplitude: 0.810823 | P-wave: True
+detector-3  | Event: SCALEDET03-000030 | Amplitude: 0.072968 | P-wave: False
+archiver-1  | Archived: SCALEDET02-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000005 | Station: STA003 | Amplitude: 0.810823
+dss-1       | Dang khoi tao DSS...
+dss-1       | /app/consumer.py:23: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       |   consumer = KafkaConsumer(
+dss-1       | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+dss-1       |   main()
+dss-1       | DSS da ket noi Kafka!
+archiver-1  | Archived: SCALEDET02-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Dang theo doi topic: p_wave_results
+dss-1       | Topic dau ra: alerts
+dss-1       | Alert: ALERT-SCALEDET02-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Archived: SCALEDET02-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET02-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000008 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000006 | Station: STA005 | Amplitude: 0.072968
+dss-1       | Alert: ALERT-SCALEDET02-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000009 | Station: STA002 | Amplitude: 0.810823
+dss-1       | Event: SCALEDET02-000012 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000006 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000018 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET02-000024 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000004 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000026 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Alert: ALERT-SCALEDET02-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Archived: SCALEDET02-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET02-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000030 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000007 | Station: STA001 | Amplitude: 0.810823
+dss-1       | Alert: ALERT-SCALEDET02-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000010 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET02-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Archived: SCALEDET02-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET03-000010 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000002 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET03-000004 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000008 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000022 | Station: STA004 | Amplitude: 0.072968
+dss-1       | Alert: ALERT-SCALEDET03-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Event: SCALEDET03-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000012 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000006 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Archived: SCALEDET02-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000001 | Station: STA001 | Amplitude: 0.810823
+dss-1       | Alert: ALERT-SCALEDET03-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000005 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       | Alert: ALERT-SCALEDET03-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000026 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Archived: SCALEDET03-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000003 | Station: STA003 | Amplitude: 0.810823
+dss-1       | Event: SCALEDET03-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000024 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-1  |   consumer = KafkaConsumer(
+detector-1  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  |   main()
+detector-1  | P-Wave Detector da ket noi Kafka!
+detector-1  | Dang theo doi topic: seismic_raw
+detector-1  | Event: SCALEDET02-000003 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000006 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000009 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000012 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000015 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000018 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000021 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000024 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000027 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000030 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000002 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000005 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000008 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000011 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000014 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000017 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000020 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000023 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000026 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000029 | Amplitude: 0.810823 | P-wave: True

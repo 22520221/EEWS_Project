@@ -1,0 +1,30 @@
+Alert: ALERT-MPWORKER04-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000014 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000026 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPWORKER04-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPWORKER04-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000004 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000010 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPWORKER04-000022 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPWORKER04-000002 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000008 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000020 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000006 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000012 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPWORKER04-000018 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000024 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000030 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000016 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPWORKER04-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPWORKER04-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPWORKER04-000028 | Amplitude: 0.072968 | Decision: NORMAL

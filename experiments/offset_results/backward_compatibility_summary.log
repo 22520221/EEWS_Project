@@ -1,0 +1,46 @@
+=================================================================
+EEWS - BACKWARD COMPATIBILITY SUMMARY
+=================================================================
+
+01. [PASS] consumer_configuration_test.log
+    Tests: 8/8
+02. [PASS] detector_batch_regression.log
+    Tests: 10/10
+03. [PASS] archiver_consumer_regression.log
+    Tests: 12/12
+04. [PASS] dss_consumer_regression.log
+    Tests: 16/16
+05. [PASS] storage_writer_comparison.log
+    No differences expected
+06. [PASS] compose_source_comparison.log
+    No differences expected
+07. [PASS] compose_config_comparison.log
+    No differences expected
+08. [PASS] Compose source unchanged
+    Binary comparison
+09. [PASS] Resolved Compose unchanged
+    Initial and current snapshots
+10. [PASS] Main container status
+    Containers: 4/4
+11. [PASS] Main consumer group states
+    Groups: 3/3
+12. [PASS] Main committed offsets
+    Records: 9/9; Total lag: 0
+13. [PASS] Kafka topic list
+    Topics: 9/9
+14. [PASS] Test topic offsets
+    Partitions: 8/8; Expected end offsets: 0
+
+=================================================================
+Total checks: 14
+Passed: 14
+Failed: 0
+Overall: PASS
+=================================================================
+
+LIMITATIONS
+- Unit test logs are stored evidence.
+- No live Kafka connection is performed.
+- Container IDs are not compared by this script.
+- New Docker images have not been tested.
+- Exactly-once delivery is not established.

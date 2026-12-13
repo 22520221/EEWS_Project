@@ -1,0 +1,10 @@
+﻿mode,workers,batch_size,repetition,total_messages,waveform_messages,amplitude_messages,startup_warmup_seconds,duration_seconds,throughput_msg_s,identical_results
+sequential,0,32,1,1000,800,200,0.002094,0.049647,20142.2,True
+sequential,0,32,2,1000,800,200,0.002094,0.067334,14851.29,True
+sequential,0,32,3,1000,800,200,0.002094,0.087405,11440.94,True
+multiprocessing,2,32,1,1000,800,200,0.579187,0.337691,2961.29,True
+multiprocessing,2,32,2,1000,800,200,0.579187,0.241997,4132.29,True
+multiprocessing,2,32,3,1000,800,200,0.579187,0.218631,4573.91,True
+multiprocessing,4,32,1,1000,800,200,0.309587,0.219381,4558.27,True
+multiprocessing,4,32,2,1000,800,200,0.309587,0.210147,4758.57,True
+multiprocessing,4,32,3,1000,800,200,0.309587,0.247951,4033.05,True

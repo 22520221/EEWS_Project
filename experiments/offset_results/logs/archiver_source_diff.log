@@ -1,0 +1,97 @@
+Comparing files EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\archiver_consumer.py and SERVICES\ARCHIVER\CONSUMER.PY
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\archiver_consumer.py
+   16:  
+   17:  INPUT_TOPIC = "seismic_raw"
+   18:  OUTPUT_TOPIC = "archive_events"
+   19:  
+   20:  CONSUMER_GROUP = "archiver_group"
+   21:  
+   22:  
+***** SERVICES\ARCHIVER\CONSUMER.PY
+   16:  
+   17:  INPUT_TOPIC = os.getenv(
+   18:      "INPUT_TOPIC",
+   19:      "seismic_raw"
+   20:  )
+   21:  
+   22:  OUTPUT_TOPIC = os.getenv(
+   23:      "OUTPUT_TOPIC",
+   24:      "archive_events"
+   25:  )
+   26:  
+   27:  CONSUMER_GROUP = os.getenv(
+   28:      "CONSUMER_GROUP",
+   29:      "archiver_group"
+   30:  )
+   31:  
+   32:  AUTO_OFFSET_RESET = os.getenv(
+   33:      "AUTO_OFFSET_RESET",
+   34:      "latest"
+   35:  )
+   36:  
+   37:  # ==========================================
+   38:  # VALIDATE CONFIGURATION
+   39:  # ==========================================
+   40:  
+   41:  def validate_config():
+   42:  
+   43:      if not INPUT_TOPIC.strip():
+   44:          raise ValueError(
+   45:              "INPUT_TOPIC khong duoc de trong"
+   46:          )
+   47:  
+   48:      if not OUTPUT_TOPIC.strip():
+   49:          raise ValueError(
+   50:              "OUTPUT_TOPIC khong duoc de trong"
+   51:          )
+   52:  
+   53:      if INPUT_TOPIC == OUTPUT_TOPIC:
+   54:          raise ValueError(
+   55:              "INPUT_TOPIC va OUTPUT_TOPIC "
+   56:              "khong duoc trung nhau"
+   57:          )
+   58:  
+   59:      if not CONSUMER_GROUP.strip():
+   60:          raise ValueError(
+   61:              "CONSUMER_GROUP khong duoc de trong"
+   62:          )
+   63:  
+   64:      if AUTO_OFFSET_RESET not in (
+   65:          "earliest",
+   66:          "latest",
+   67:          "none"
+   68:      ):
+   69:          raise ValueError(
+   70:              "AUTO_OFFSET_RESET khong hop le"
+   71:          )
+   72:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\archiver_consumer.py
+   23:  def main():
+   24:      print("Dang khoi tao Archiver...")
+   25:  
+***** SERVICES\ARCHIVER\CONSUMER.PY
+   73:  def main():
+   74:  
+   75:      validate_config()
+   76:  
+   77:      print("Dang khoi tao Archiver...")
+   78:      print("Bootstrap servers:", BOOTSTRAP_SERVERS)
+   79:      print("Input topic:", INPUT_TOPIC)
+   80:      print("Output topic:", OUTPUT_TOPIC)
+   81:      print("Consumer group:", CONSUMER_GROUP)
+   82:      print("Auto offset reset:", AUTO_OFFSET_RESET)
+   83:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\archiver_consumer.py
+   29:          group_id=CONSUMER_GROUP,
+   30:          auto_offset_reset="latest",
+   31:          enable_auto_commit=False,
+***** SERVICES\ARCHIVER\CONSUMER.PY
+   87:          group_id=CONSUMER_GROUP,
+   88:          auto_offset_reset=AUTO_OFFSET_RESET,
+   89:          enable_auto_commit=False,
+*****
+

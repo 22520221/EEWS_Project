@@ -1,0 +1,70 @@
+
+name: eews-services
+
+services:
+
+  detector:
+    build:
+      context: ./p_wave_detector
+      dockerfile: Dockerfile
+
+    image: eews-detector:2.0
+
+    restart: unless-stopped
+
+    environment:
+      BOOTSTRAP_SERVERS: "broker:19092"
+
+      PROCESSING_MODE: "${PROCESSING_MODE:-sequential}"
+
+      PROCESS_WORKERS: "${PROCESS_WORKERS:-2}"
+
+      BATCH_SIZE: "${BATCH_SIZE:-32}"
+
+      POLL_TIMEOUT_MS: "${POLL_TIMEOUT_MS:-100}"
+
+      PROCESS_START_METHOD: "${PROCESS_START_METHOD:-spawn}"
+
+    networks:
+      - kafka_network
+
+  archiver:
+    build:
+      context: ./archiver
+      dockerfile: Dockerfile
+
+    image: eews-archiver:1.0
+
+    restart: unless-stopped
+
+    environment:
+      BOOTSTRAP_SERVERS: "broker:19092"
+      STORAGE_DIR: "/data/seismic"
+
+    volumes:
+      - type: bind
+        source: ../experiments/scaling_results/docker_storage
+        target: /data/seismic
+
+    networks:
+      - kafka_network
+
+  dss:
+    build:
+      context: ./dss
+      dockerfile: Dockerfile
+
+    image: eews-dss:1.0
+
+    restart: unless-stopped
+
+    environment:
+      BOOTSTRAP_SERVERS: "broker:19092"
+
+    networks:
+      - kafka_network
+
+networks:
+  kafka_network:
+    external: true
+    name: kafka_default

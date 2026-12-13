@@ -1,0 +1,1082 @@
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: seismic_raw
+archiver-1  | Topic dau ra: archive_events
+archiver-1  | Archived: SCALEDET02-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000005 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET02-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000005 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDET03-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000005 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEDETDOWN01-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Da dong Archiver.
+archiver-1  | Traceback (most recent call last):
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 363, in ensure_coordinator_ready_async
+archiver-1  |     await self._manager.wait_for(future, timer.timeout_ms)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 430, in wait_for
+archiver-1  |     return await wrapper
+archiver-1  |            ^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 976, in _heartbeat_loop
+archiver-1  |     await self.lookup_coordinator()
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 127, in _refresh_loop
+archiver-1  |     await self.refresh_metadata()
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 155, in refresh_metadata
+archiver-1  |     await self._do_refresh_metadata(node_id)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 173, in _do_refresh_metadata
+archiver-1  |     response = await self._manager.send(request, node_id)
+archiver-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 834, in _send_group_coordinator_request
+archiver-1  |     response = await self._manager.send(request, node_id=node_id)
+archiver-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 233, in _connect
+archiver-1  |     transport = await self._build_transport(node, timeout_at=timeout_at)
+archiver-1  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 208, in _build_transport
+archiver-1  |     sock = await create_connection(self._net, node.host, node.port,
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |     ...<2 lines>...
+archiver-1  |                                    timeout_at=timeout_at)
+archiver-1  |                                    ^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 32, in create_connection
+archiver-1  |     raise exceptions[-1]
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 21, in create_connection
+archiver-1  |     sock = await socket_factory.connect(net, res, socket_options, timeout_at=timeout_at)
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 92, in connect
+archiver-1  |     return await self.sock_connect(net, sock, sockaddr, timeout_at=timeout_at)
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 117, in sock_connect
+archiver-1  |     raise Errors.KafkaConnectionError('{} {}'.format(ret, errstr))
+archiver-1  | kafka.errors.KafkaConnectionError: KafkaConnectionError: 111 ECONNREFUSED
+archiver-1  | 
+archiver-1  | During handling of the above exception, another exception occurred:
+archiver-1  | 
+archiver-1  | Traceback (most recent call last):
+archiver-1  |   File "/app/consumer.py", line 94, in <module>
+archiver-1  |     main()
+archiver-1  |     ~~~~^^
+archiver-1  |   File "/app/consumer.py", line 52, in main
+archiver-1  |     for record in consumer:
+archiver-1  |                   ^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 1358, in __next__
+archiver-1  |     return next(self._iterator)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 1329, in _message_generator_v2
+archiver-1  |     record_map = self.poll(timeout_ms=timeout_ms, update_offsets=False)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 827, in poll
+archiver-1  |     records = self._poll_once(timer, max_records, update_offsets=update_offsets)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 844, in _poll_once
+archiver-1  |     if not self._coordinator.poll(timeout_ms=timer.timeout_ms):
+archiver-1  |            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/consumer.py", line 403, in poll
+archiver-1  |     if not self.ensure_coordinator_ready(timeout_ms=timer.timeout_ms):
+archiver-1  |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 339, in ensure_coordinator_ready
+archiver-1  |     return self._net.run(self.ensure_coordinator_ready_async, timeout_ms)
+archiver-1  |            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-1  |     raise state['exception']  # pylint: disable=E0702
+archiver-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 976, in _heartbeat_loop
+archiver-1  |     await self.lookup_coordinator()
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-1  |     state['value'] = await self._invoke(coro, *args)
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 370, in ensure_coordinator_ready_async
+archiver-1  |     await self._manager.wait_for(metadata_update, timer.timeout_ms)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 430, in wait_for
+archiver-1  |     return await wrapper
+archiver-1  |            ^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 834, in _send_group_coordinator_request
+archiver-1  |     response = await self._manager.send(request, node_id=node_id)
+archiver-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 127, in _refresh_loop
+archiver-1  |     await self.refresh_metadata()
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 155, in refresh_metadata
+archiver-1  |     await self._do_refresh_metadata(node_id)
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 173, in _do_refresh_metadata
+archiver-1  |     response = await self._manager.send(request, node_id)
+archiver-1  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       | Dang khoi tao DSS...
+dss-1       | /app/consumer.py:23: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 233, in _connect
+archiver-1  |     transport = await self._build_transport(node, timeout_at=timeout_at)
+archiver-1  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  | Dang khoi tao Archiver...
+archiver-2  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 208, in _build_transport
+archiver-1  |     sock = await create_connection(self._net, node.host, node.port,
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   consumer = KafkaConsumer(
+archiver-2  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-2  |   main()
+dss-1       |   consumer = KafkaConsumer(
+dss-1       | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-2  | Archiver da ket noi Kafka!
+archiver-2  | Dang theo doi topic: seismic_raw
+archiver-2  | Topic dau ra: archive_events
+archiver-1  |     ...<2 lines>...
+dss-1       |   main()
+archiver-1  |                                    timeout_at=timeout_at)
+archiver-1  |                                    ^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  | Da dong Archiver.
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 32, in create_connection
+archiver-1  |     raise exceptions[-1]
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-1  |   consumer = KafkaConsumer(
+detector-1  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  |   main()
+detector-1  | P-Wave Detector da ket noi Kafka!
+detector-1  | Dang theo doi topic: seismic_raw
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 21, in create_connection
+archiver-1  |     sock = await socket_factory.connect(net, res, socket_options, timeout_at=timeout_at)
+archiver-2  | Traceback (most recent call last):
+dss-1       | DSS da ket noi Kafka!
+dss-1       | Dang theo doi topic: p_wave_results
+dss-1       | Topic dau ra: alerts
+dss-1       | Alert: ALERT-SCALEDET02-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 363, in ensure_coordinator_ready_async
+archiver-2  |     await self._manager.wait_for(future, timer.timeout_ms)
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 430, in wait_for
+detector-1  | Event: SCALEDET02-000003 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000006 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000009 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000012 | Amplitude: 0.072968 | P-wave: False
+archiver-2  |     return await wrapper
+archiver-2  |            ^^^^^^^^^^^^^
+dss-1       | Event: SCALEDET02-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000008 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+detector-1  | Event: SCALEDET02-000015 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000018 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET02-000021 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000024 | Amplitude: 0.072968 | P-wave: False
+dss-1       | Event: SCALEDET02-000012 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 976, in _heartbeat_loop
+dss-1       | Event: SCALEDET02-000006 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 92, in connect
+archiver-1  |     return await self.sock_connect(net, sock, sockaddr, timeout_at=timeout_at)
+archiver-2  |     await self.lookup_coordinator()
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  | Event: SCALEDET02-000027 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET02-000030 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000002 | Amplitude: 0.072968 | P-wave: False
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 127, in _refresh_loop
+archiver-2  |     await self.refresh_metadata()
+detector-1  | Event: SCALEDET03-000005 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000008 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000011 | Amplitude: 0.810823 | P-wave: True
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 155, in refresh_metadata
+archiver-2  |     await self._do_refresh_metadata(node_id)
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 173, in _do_refresh_metadata
+archiver-2  |     response = await self._manager.send(request, node_id)
+archiver-2  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 117, in sock_connect
+archiver-1  |     raise Errors.KafkaConnectionError('{} {}'.format(ret, errstr))
+archiver-1  | kafka.errors.KafkaConnectionError: KafkaConnectionError: 111 ECONNREFUSED
+archiver-1  | Dang khoi tao Archiver...
+detector-1  | Event: SCALEDET03-000014 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000017 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDET03-000020 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000023 | Amplitude: 0.810823 | P-wave: True
+dss-1       | Event: SCALEDET02-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000024 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000004 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000014 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-2  |     future.success(await self._invoke(coro, *args))
+archiver-2  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  | Traceback (most recent call last):
+archiver-1  |   File "/app/consumer.py", line 94, in <module>
+archiver-1  |     main()
+archiver-1  |     ~~~~^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-2  |     result = await coro(*args)
+archiver-2  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/app/consumer.py", line 26, in main
+archiver-1  |     consumer = KafkaConsumer(
+archiver-1  |         INPUT_TOPIC,
+detector-1  | Event: SCALEDET03-000026 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDET03-000029 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000001 | Amplitude: 0.810823 | P-wave: True
+dss-1       | Alert: ALERT-SCALEDET02-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  |     ...<6 lines>...
+detector-1  | Event: SCALEDETDOWN01-000002 | Amplitude: 0.072968 | P-wave: False
+archiver-1  |         )
+archiver-1  |     )
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       | Event: SCALEDET02-000026 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 834, in _send_group_coordinator_request
+detector-1  | Event: SCALEDETDOWN01-000005 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000008 | Amplitude: 0.072968 | P-wave: False
+dss-1       | Alert: ALERT-SCALEDET02-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET02-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET02-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000010 | Amplitude: 0.072968 | Decision: NORMAL
+detector-1  | Event: SCALEDETDOWN01-000003 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000006 | Amplitude: 0.072968 | P-wave: False
+archiver-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+archiver-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+archiver-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |     response = await self._manager.send(request, node_id=node_id)
+archiver-2  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       | Event: SCALEDET02-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET02-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET02-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-1  |     raise state['exception']  # pylint: disable=E0702
+detector-1  | Event: SCALEDETDOWN01-000009 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000004 | Amplitude: 0.072968 | P-wave: False
+dss-1       | Event: SCALEDET02-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-2  |     raise self.exception
+dss-1       | Alert: ALERT-SCALEDET03-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000010 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000004 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000008 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 233, in _connect
+archiver-2  |     transport = await self._build_transport(node, timeout_at=timeout_at)
+detector-1  | Event: SCALEDETDOWN01-000007 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000010 | Amplitude: 0.072968 | P-wave: False
+dss-1       | Alert: ALERT-SCALEDET03-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000012 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  |     state['value'] = await self._invoke(coro, *args)
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       | Alert: ALERT-SCALEDET03-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000006 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-1  |     result = await result
+archiver-1  |              ^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 208, in _build_transport
+archiver-2  |     sock = await create_connection(self._net, node.host, node.port,
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |     ...<2 lines>...
+archiver-2  |                                    timeout_at=timeout_at)
+archiver-2  |                                    ^^^^^^^^^^^^^^^^^^^^^^
+detector-1  | Event: SCALEDETDOWN01-000011 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000014 | Amplitude: 0.072968 | P-wave: False
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 32, in create_connection
+archiver-2  |     raise exceptions[-1]
+dss-1       | Alert: ALERT-SCALEDET03-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000020 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+dss-1       | Alert: ALERT-SCALEDET03-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDET03-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+detector-1  | Event: SCALEDETDOWN01-000017 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000020 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000023 | Amplitude: 0.810823 | P-wave: True
+dss-1       | Alert: ALERT-SCALEDET03-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000026 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 21, in create_connection
+archiver-2  |     sock = await socket_factory.connect(net, res, socket_options, timeout_at=timeout_at)
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 92, in connect
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-2  |     return await self.sock_connect(net, sock, sockaddr, timeout_at=timeout_at)
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  | Event: SCALEDETDOWN01-000012 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000015 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000018 | Amplitude: 0.072968 | P-wave: False
+dss-1       | Event: SCALEDET03-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDET03-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDET03-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDET03-000024 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 117, in sock_connect
+archiver-2  |     raise Errors.KafkaConnectionError('{} {}'.format(ret, errstr))
+archiver-2  | kafka.errors.KafkaConnectionError: KafkaConnectionError: 111 ECONNREFUSED
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000008 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000006 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  | 
+archiver-2  | During handling of the above exception, another exception occurred:
+archiver-1  |     raise Errors.KafkaTimeoutError(
+archiver-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-1  | Dang khoi tao Archiver...
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000004 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDETDOWN01-000010 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-1  | Traceback (most recent call last):
+archiver-1  |   File "/app/consumer.py", line 94, in <module>
+archiver-1  |     main()
+archiver-1  |     ~~~~^^
+archiver-2  | 
+archiver-2  | Traceback (most recent call last):
+dss-1       | Event: SCALEDETDOWN01-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/app/consumer.py", line 94, in <module>
+archiver-2  |     main()
+archiver-2  |     ~~~~^^
+archiver-2  |   File "/app/consumer.py", line 52, in main
+archiver-1  |   File "/app/consumer.py", line 26, in main
+archiver-1  |     consumer = KafkaConsumer(
+archiver-1  |         INPUT_TOPIC,
+archiver-1  |     ...<6 lines>...
+archiver-2  |     for record in consumer:
+archiver-2  |                   ^^^^^^^^
+archiver-1  |         )
+archiver-1  |     )
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+archiver-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 1358, in __next__
+archiver-2  |     return next(self._iterator)
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 1329, in _message_generator_v2
+detector-1  | Event: SCALEDETDOWN01-000021 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000024 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000013 | Amplitude: 0.810823 | P-wave: True
+archiver-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  | Event: SCALEDETDOWN01-000016 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000019 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000022 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000025 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000026 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000029 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000027 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEDETDOWN01-000030 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEDETDOWN01-000028 | Amplitude: 0.072968 | P-wave: False
+archiver-2  |     record_map = self.poll(timeout_ms=timeout_ms, update_offsets=False)
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 827, in poll
+archiver-2  |     records = self._poll_once(timer, max_records, update_offsets=update_offsets)
+archiver-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-1  |     raise state['exception']  # pylint: disable=E0702
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | Traceback (most recent call last):
+detector-1  |   File "/app/consumer.py", line 102, in <module>
+archiver-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-1  |     state['value'] = await self._invoke(coro, *args)
+archiver-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |     main()
+detector-1  |     ~~~~^^
+detector-1  |   File "/app/consumer.py", line 32, in main
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDETDOWN01-000012 | Amplitude: 0.072968 | Decision: NORMAL
+detector-1  |     consumer = KafkaConsumer(
+detector-1  |         INPUT_TOPIC,
+detector-1  |     ...<6 lines>...
+dss-1       | Event: SCALEDETDOWN01-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 844, in _poll_once
+archiver-2  |     if not self._coordinator.poll(timeout_ms=timer.timeout_ms):
+archiver-2  |            ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |         )
+detector-1  |     )
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+detector-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+dss-1       | Event: SCALEDETDOWN01-000024 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDETDOWN01-000022 | Amplitude: 0.072968 | Decision: NORMAL
+detector-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+detector-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000026 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/consumer.py", line 403, in poll
+archiver-2  |     if not self.ensure_coordinator_ready(timeout_ms=timer.timeout_ms):
+archiver-2  |            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-1  |     result = await result
+archiver-1  |              ^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  |     raise state['exception']  # pylint: disable=E0702
+detector-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 339, in ensure_coordinator_ready
+archiver-2  |     return self._net.run(self.ensure_coordinator_ready_async, timeout_ms)
+archiver-2  |            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+dss-1       | Alert: ALERT-SCALEDETDOWN01-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEDETDOWN01-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEDETDOWN01-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Dang khoi tao DSS...
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-2  |     raise state['exception']  # pylint: disable=E0702
+archiver-2  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 976, in _heartbeat_loop
+dss-1       | Traceback (most recent call last):
+dss-1       |   File "/app/consumer.py", line 94, in <module>
+dss-1       |     main()
+archiver-1  |     future.success(await self._invoke(coro, *args))
+archiver-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |     await self.lookup_coordinator()
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-1  |     result = await coro(*args)
+archiver-1  |              ^^^^^^^^^^^^^^^^^
+archiver-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-1  |     raise Errors.KafkaTimeoutError(
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+detector-1  |     state['value'] = await self._invoke(coro, *args)
+detector-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+dss-1       |     ~~~~^^
+dss-1       |   File "/app/consumer.py", line 23, in main
+dss-1       |     consumer = KafkaConsumer(
+dss-1       |         INPUT_TOPIC,
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+detector-1  |     result = await result
+detector-1  |              ^^^^^^^^^^^^
+dss-1       |     ...<6 lines>...
+dss-1       |         )
+dss-1       |     )
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-2  |     state['value'] = await self._invoke(coro, *args)
+archiver-2  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+dss-1       |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+dss-1       |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+dss-1       |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       |     raise state['exception']  # pylint: disable=E0702
+dss-1       |     ^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+dss-1       |     state['value'] = await self._invoke(coro, *args)
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  |     raise self.exception
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+dss-1       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+dss-1       |     result = await result
+dss-1       |              ^^^^^^^^^^^^
+detector-1  |     future.success(await self._invoke(coro, *args))
+detector-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-2  |     result = await coro(*args)
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |     result = await coro(*args)
+detector-1  |              ^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       |     raise self.exception
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+dss-1       |     future.success(await self._invoke(coro, *args))
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+detector-1  |     raise Errors.KafkaTimeoutError(
+detector-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: seismic_raw
+archiver-1  | Topic dau ra: archive_events
+archiver-2  |              ^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 370, in ensure_coordinator_ready_async
+archiver-2  |     await self._manager.wait_for(metadata_update, timer.timeout_ms)
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 430, in wait_for
+archiver-1  | Archived: SCALEARCH02-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+dss-1       |     result = await coro(*args)
+archiver-2  |     return await wrapper
+archiver-2  |            ^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-2  |     future.success(await self._invoke(coro, *args))
+dss-1       |              ^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+dss-1       |     raise Errors.KafkaTimeoutError(
+dss-1       |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-2  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-2  |     result = await coro(*args)
+dss-1       | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+dss-1       | Dang khoi tao DSS...
+dss-1       | Traceback (most recent call last):
+dss-1       |   File "/app/consumer.py", line 94, in <module>
+archiver-1  | Archived: SCALEARCH02-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEARCH02-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+detector-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | Traceback (most recent call last):
+archiver-2  |              ^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/coordinator/base.py", line 834, in _send_group_coordinator_request
+archiver-2  |     response = await self._manager.send(request, node_id=node_id)
+archiver-2  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+dss-1       |     main()
+dss-1       |     ~~~~^^
+dss-1       |   File "/app/consumer.py", line 23, in main
+detector-1  |   File "/app/consumer.py", line 102, in <module>
+detector-1  |     main()
+detector-1  |     ~~~~^^
+detector-1  |   File "/app/consumer.py", line 32, in main
+dss-1       |     consumer = KafkaConsumer(
+dss-1       |         INPUT_TOPIC,
+dss-1       |     ...<6 lines>...
+dss-1       |         )
+dss-1       |     )
+detector-1  |     consumer = KafkaConsumer(
+detector-1  |         INPUT_TOPIC,
+detector-1  |     ...<6 lines>...
+detector-1  |         )
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+dss-1       |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+dss-1       |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  | Archived: SCALEARCH02-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+detector-1  |     )
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+detector-1  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+detector-1  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+dss-1       |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+dss-1       |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+detector-1  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+detector-1  |     raise state['exception']  # pylint: disable=E0702
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 127, in _refresh_loop
+detector-1  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+detector-1  |     state['value'] = await self._invoke(coro, *args)
+detector-1  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-2  |     await self.refresh_metadata()
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 155, in refresh_metadata
+archiver-2  |     await self._do_refresh_metadata(node_id)
+archiver-1  | Archived: SCALEARCH02-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEARCH02-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/cluster.py", line 173, in _do_refresh_metadata
+archiver-2  |     response = await self._manager.send(request, node_id)
+archiver-2  |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEARCH02-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+detector-1  |     result = await result
+detector-1  |              ^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       |     raise state['exception']  # pylint: disable=E0702
+dss-1       |     ^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+detector-1  |     raise self.exception
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+detector-1  |     future.success(await self._invoke(coro, *args))
+detector-1  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+detector-1  |     result = await coro(*args)
+detector-1  |              ^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 233, in _connect
+archiver-2  |     transport = await self._build_transport(node, timeout_at=timeout_at)
+archiver-2  |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 208, in _build_transport
+archiver-2  |     sock = await create_connection(self._net, node.host, node.port,
+archiver-1  | Archived: SCALEARCH02-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEARCH02-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | Archived: SCALEARCH02-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+detector-1  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+detector-1  |     raise Errors.KafkaTimeoutError(
+detector-1  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+detector-1  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+detector-1  | Dang khoi tao P-Wave Detector...
+detector-1  | /app/consumer.py:32: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+detector-1  |   consumer = KafkaConsumer(
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |     ...<2 lines>...
+archiver-2  |                                    timeout_at=timeout_at)
+dss-1       |     state['value'] = await self._invoke(coro, *args)
+dss-1       |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |                                    ^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 32, in create_connection
+archiver-2  |     raise exceptions[-1]
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 21, in create_connection
+detector-1  | /app/consumer.py:102: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+detector-1  |   main()
+detector-1  | P-Wave Detector da ket noi Kafka!
+detector-1  | Dang theo doi topic: seismic_raw
+detector-1  | Event: SCALEARCH02-000001 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000004 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000007 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000010 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000013 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000016 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000019 | Amplitude: 0.810823 | P-wave: True
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+dss-1       |     result = await result
+dss-1       |              ^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       |     raise self.exception
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-2  |     sock = await socket_factory.connect(net, res, socket_options, timeout_at=timeout_at)
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 92, in connect
+archiver-2  |     return await self.sock_connect(net, sock, sockaddr, timeout_at=timeout_at)
+dss-1       |     future.success(await self._invoke(coro, *args))
+dss-1       |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/inet.py", line 117, in sock_connect
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+dss-1       |     result = await coro(*args)
+detector-1  | Event: SCALEARCH02-000022 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000025 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000028 | Amplitude: 0.072968 | P-wave: False
+dss-1       |              ^^^^^^^^^^^^^^^^^
+dss-1       |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+dss-1       |     raise Errors.KafkaTimeoutError(
+detector-1  | Event: SCALEARCH02-000003 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000006 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000009 | Amplitude: 0.810823 | P-wave: True
+archiver-2  |     raise Errors.KafkaConnectionError('{} {}'.format(ret, errstr))
+archiver-2  | kafka.errors.KafkaConnectionError: KafkaConnectionError: 111 ECONNREFUSED
+archiver-2  | Dang khoi tao Archiver...
+detector-1  | Event: SCALEARCH02-000012 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000015 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000018 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000021 | Amplitude: 0.810823 | P-wave: True
+dss-1       |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+dss-1       | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+dss-1       | Dang khoi tao DSS...
+detector-1  | Event: SCALEARCH02-000024 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000027 | Amplitude: 0.810823 | P-wave: True
+dss-1       | /app/consumer.py:23: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+dss-1       |   consumer = KafkaConsumer(
+detector-1  | Event: SCALEARCH02-000030 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000002 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000005 | Amplitude: 0.810823 | P-wave: True
+dss-1       | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+dss-1       |   main()
+dss-1       | DSS da ket noi Kafka!
+archiver-2  | Traceback (most recent call last):
+archiver-2  |   File "/app/consumer.py", line 94, in <module>
+archiver-2  |     main()
+detector-1  | Event: SCALEARCH02-000008 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000011 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000014 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000017 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000020 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000023 | Amplitude: 0.810823 | P-wave: True
+detector-1  | Event: SCALEARCH02-000026 | Amplitude: 0.072968 | P-wave: False
+detector-1  | Event: SCALEARCH02-000029 | Amplitude: 0.810823 | P-wave: True
+archiver-2  |     ~~~~^^
+archiver-2  |   File "/app/consumer.py", line 26, in main
+dss-1       | Dang theo doi topic: p_wave_results
+dss-1       | Topic dau ra: alerts
+archiver-2  |     consumer = KafkaConsumer(
+archiver-2  |         INPUT_TOPIC,
+archiver-2  |     ...<6 lines>...
+archiver-2  |         )
+archiver-2  |     )
+dss-1       | Alert: ALERT-SCALEARCH02-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000004 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+archiver-2  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+archiver-2  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-2  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+archiver-2  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+dss-1       | Alert: ALERT-SCALEARCH02-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000010 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |     raise state['exception']  # pylint: disable=E0702
+archiver-2  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+dss-1       | Alert: ALERT-SCALEARCH02-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000016 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |     state['value'] = await self._invoke(coro, *args)
+archiver-2  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-2  |     result = await result
+dss-1       | Alert: ALERT-SCALEARCH02-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEARCH02-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEARCH02-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000006 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000012 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |              ^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+dss-1       | Event: SCALEARCH02-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Event: SCALEARCH02-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-2  |     future.success(await self._invoke(coro, *args))
+dss-1       | Event: SCALEARCH02-000024 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000008 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | Alert: ALERT-SCALEARCH02-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Alert: ALERT-SCALEARCH02-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | Event: SCALEARCH02-000026 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-2  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-2  |     result = await coro(*args)
+archiver-2  |              ^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-2  |     raise Errors.KafkaTimeoutError(
+archiver-2  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-2  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-2  | Dang khoi tao Archiver...
+archiver-2  | Traceback (most recent call last):
+archiver-2  |   File "/app/consumer.py", line 94, in <module>
+archiver-2  |     main()
+archiver-2  |     ~~~~^^
+archiver-2  |   File "/app/consumer.py", line 26, in main
+archiver-2  |     consumer = KafkaConsumer(
+archiver-2  |         INPUT_TOPIC,
+archiver-2  |     ...<6 lines>...
+archiver-2  |         )
+archiver-2  |     )
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/consumer/group.py", line 432, in __init__
+archiver-2  |     self._manager.bootstrap(self.config['bootstrap_timeout_ms'])
+archiver-2  |     ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 181, in bootstrap
+archiver-2  |     self._net.run(self.bootstrap_async, timeout_ms, refresh)
+archiver-2  |     ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 332, in run
+archiver-2  |     raise state['exception']  # pylint: disable=E0702
+archiver-2  |     ^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 316, in waiter
+archiver-2  |     state['value'] = await self._invoke(coro, *args)
+archiver-2  |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 408, in _invoke
+archiver-2  |     result = await result
+archiver-2  |              ^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/future.py", line 165, in __await__
+archiver-2  |     raise self.exception
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 389, in wrapper
+archiver-2  |     future.success(await self._invoke(coro, *args))
+archiver-2  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/selector.py", line 402, in _invoke
+archiver-2  |     result = await coro(*args)
+archiver-2  |              ^^^^^^^^^^^^^^^^^
+archiver-2  |   File "/usr/local/lib/python3.13/site-packages/kafka/net/manager.py", line 168, in _do_bootstrap
+archiver-2  |     raise Errors.KafkaTimeoutError(
+archiver-2  |         'Unable to bootstrap from %s' % (self.cluster.config['bootstrap_servers'],))
+archiver-2  | kafka.errors.KafkaTimeoutError: KafkaTimeoutError: Unable to bootstrap from broker:19092
+archiver-2  | Dang khoi tao Archiver...
+archiver-2  | /app/consumer.py:26: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-2  |   consumer = KafkaConsumer(
+archiver-2  | /app/consumer.py:94: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-2  |   main()
+archiver-2  | Archiver da ket noi Kafka!
+archiver-2  | Dang theo doi topic: seismic_raw
+archiver-2  | Topic dau ra: archive_events
+archiver-2  | Archived: SCALEARCH02-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000005 | Station: STA003 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000011 | Station: STA005 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000014 | Station: STA005 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000017 | Station: STA002 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000023 | Station: STA004 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | Archived: SCALEARCH02-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-2  | Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl

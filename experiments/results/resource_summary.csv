@@ -1,0 +1,14 @@
+﻿run_id,workload,container,sample_count,cpu_avg_percent,cpu_min_percent,cpu_max_percent,memory_avg_mib,memory_min_mib,memory_max_mib,duration_seconds,expected_messages,success_messages,failed_messages,monitor_files
+6A86248F,W1,,0,,,,,,,59.955,1200,1200,0,
+EC56F03B,W1,eews-kafka,30,8.18,3.62,70.44,704.13,678.4,718.1,59.956,1200,1200,0,resource_monitor_20261124_205008.csv
+90FCE6A3,W1,eews-kafka,30,4.52,3.23,12.69,718.67,717.6,720.4,59.955,1200,1200,0,resource_monitor_20261124_205658.csv
+93263952,W1,eews-kafka,30,5.76,2.89,21.8,721.49,719.5,732.0,59.957,1200,1200,0,resource_monitor_20261124_210143.csv
+ADBAE865,W2,eews-kafka,30,20.66,5.99,204.12,726.35,721.2,744.7,60.001,6000,6000,0,resource_monitor_20261124_210457.csv
+13073A89,W2,eews-kafka,30,8.53,4.5,78.82,738.37,729.2,742.4,60.005,6000,6000,0,resource_monitor_20261124_211032.csv
+DEA2628A,W2,eews-kafka,30,6.13,4.8,10.11,742.6,741.5,750.3,60.003,6000,6000,0,resource_monitor_20261124_211339.csv
+0A0B8684,W3,eews-kafka,30,9.99,6.71,51.8,743.3,741.9,749.6,60.05,18000,18000,0,resource_monitor_20261124_211553.csv
+BC0AE809,W3,eews-kafka,29,31.09,6.59,489.81,747.56,742.9,766.5,60.02,18000,18000,0,resource_monitor_20261124_211749.csv
+CBB5126D,W3,eews-kafka,28,35.13,8.39,179.36,857.94,857.2,858.5,60.645,18000,18000,0,resource_monitor_20261124_213432.csv
+FB10371D,W4,eews-kafka,45,5.89,2.65,11.9,858.2,857.2,859.0,89.919,10200,10200,0,resource_monitor_20261124_214543.csv
+DE2C0408,W4,eews-kafka,45,4.81,2.32,12.04,859.41,857.8,861.2,89.922,10200,10200,0,resource_monitor_20261124_214935.csv
+C798941F,W4,eews-kafka,45,4.42,2.01,9.41,873.17,860.2,896.7,89.921,10200,10200,0,resource_monitor_20261124_215322.csv

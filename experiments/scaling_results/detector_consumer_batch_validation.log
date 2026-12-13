@@ -1,0 +1,36 @@
+test_01_successful_batch (__main__.TestDetectorConsumerBatch.test_01_successful_batch) ... ok
+test_02_empty_batch (__main__.TestDetectorConsumerBatch.test_02_empty_batch) ... ok
+test_03_computation_failure (__main__.TestDetectorConsumerBatch.test_03_computation_failure) ... ok
+test_04_missing_results (__main__.TestDetectorConsumerBatch.test_04_missing_results) ... ok
+test_05_wrong_event_order (__main__.TestDetectorConsumerBatch.test_05_wrong_event_order) ... ok
+test_06_send_failure (__main__.TestDetectorConsumerBatch.test_06_send_failure) ... ok
+test_07_ack_failure (__main__.TestDetectorConsumerBatch.test_07_ack_failure) ... ok
+test_08_commit_failure (__main__.TestDetectorConsumerBatch.test_08_commit_failure) ... ok
+test_09_multiprocessing_2_workers (__main__.TestDetectorConsumerBatch.test_09_multiprocessing_2_workers) ... ok
+test_10_multiprocessing_4_workers (__main__.TestDetectorConsumerBatch.test_10_multiprocessing_4_workers) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 5.847s
+
+OK
+Event: BATCHTEST-000001 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000002 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000003 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000004 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000005 | Amplitude: 0.8 | P-wave: True
+Event: BATCHTEST-000006 | Amplitude: 0.2 | P-wave: False
+Batch completed | Mode: sequential | Records: 6 | Duration: 0.942 ms | Offsets: P0=102, P1=202, P2=302
+Event: BATCHTEST-000001 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000002 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000003 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000004 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000005 | Amplitude: 0.8 | P-wave: True
+Event: BATCHTEST-000006 | Amplitude: 0.2 | P-wave: False
+Batch completed | Mode: sequential | Records: 6 | Duration: 2982.508 ms | Offsets: P0=102, P1=202, P2=302
+Event: BATCHTEST-000001 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000002 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000003 | Amplitude: 0.810823 | P-wave: True
+Event: BATCHTEST-000004 | Amplitude: 0.072968 | P-wave: False
+Event: BATCHTEST-000005 | Amplitude: 0.8 | P-wave: True
+Event: BATCHTEST-000006 | Amplitude: 0.2 | P-wave: False
+Batch completed | Mode: sequential | Records: 6 | Duration: 1147.432 ms | Offsets: P0=102, P1=202, P2=302

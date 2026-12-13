@@ -1,0 +1,69 @@
+{
+  "project": "EEWS_BigData",
+  "experiment_settings": {
+    "bootstrap_servers": "localhost:9092",
+    "input_topic": "seismic_raw",
+    "output_topic": "p_wave_results",
+    "measurement_interval_seconds": 1,
+    "warmup_seconds": 10,
+    "repeat_count": 3
+  },
+  "workloads": {
+    "W1": {
+      "name": "Low Load",
+      "message_rate": 20,
+      "duration_seconds": 60,
+      "expected_messages": 1200
+    },
+    "W2": {
+      "name": "Medium Load",
+      "message_rate": 100,
+      "duration_seconds": 60,
+      "expected_messages": 6000
+    },
+    "W3": {
+      "name": "High Load",
+      "message_rate": 300,
+      "duration_seconds": 60,
+      "expected_messages": 18000
+    },
+    "W4": {
+      "name": "Dynamic Load",
+      "duration_seconds": 90,
+      "stages": [
+        {
+          "duration_seconds": 30,
+          "message_rate": 20
+        },
+        {
+          "duration_seconds": 30,
+          "message_rate": 300
+        },
+        {
+          "duration_seconds": 30,
+          "message_rate": 20
+        }
+      ],
+      "expected_messages": 10200
+    }
+  },
+  "metrics": [
+    "throughput",
+    "latency",
+    "cpu_usage",
+    "memory_usage",
+    "message_loss_rate"
+  ],
+  "worker_configurations": {
+    "fixed_workers": [1, 2, 3],
+    "adaptive_workers": {
+      "min_workers": 1,
+      "max_workers": 3
+    }
+  },
+  "output": {
+    "results_directory": "experiments/results",
+    "logs_directory": "experiments/logs",
+    "format": "csv"
+  }
+}

@@ -1,0 +1,9 @@
+
+GROUP                     COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+p_wave_detector_live_test localhost:9092  (1)       range                Stable               1
+
+GROUP           COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+archiver_group  localhost:9092  (1)       range                Stable               1
+
+GROUP           COORDINATOR (ID)          ASSIGNMENT-STRATEGY  STATE                #MEMBERS
+dss_group       localhost:9092  (1)       range                Stable               1

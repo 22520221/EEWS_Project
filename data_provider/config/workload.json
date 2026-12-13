@@ -1,0 +1,41 @@
+{
+  "workloads": {
+    "W1": {
+      "name": "Low Load",
+      "duration_seconds": 60,
+      "message_rate": 20,
+      "total_messages": 1200
+    },
+    "W2": {
+      "name": "Medium Load",
+      "duration_seconds": 60,
+      "message_rate": 100,
+      "total_messages": 6000
+    },
+    "W3": {
+      "name": "High Load",
+      "duration_seconds": 60,
+      "message_rate": 300,
+      "total_messages": 18000
+    },
+    "W4": {
+      "name": "Dynamic Load",
+      "duration_seconds": 90,
+      "stages": [
+        {
+          "duration_seconds": 30,
+          "message_rate": 20
+        },
+        {
+          "duration_seconds": 30,
+          "message_rate": 300
+        },
+        {
+          "duration_seconds": 30,
+          "message_rate": 20
+        }
+      ],
+      "total_messages": 10200
+    }
+  }
+}

@@ -1,0 +1,48 @@
+C:\Users\dat09\$HOME\Downloads\EEWS_BigData\tests\test_detector_scaling.py:179: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  main()
+=================================================================
+EEWS - DETECTOR SCALING TEST
+=================================================================
+Run ID: MPWORKER02
+Expected messages: 30
+Event: MPWORKER02-000001 | Partition: 0 | Offset: 111288 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000002 | Partition: 1 | Offset: 110755 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000003 | Partition: 2 | Offset: 111197 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000004 | Partition: 0 | Offset: 111289 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000005 | Partition: 1 | Offset: 110756 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000006 | Partition: 2 | Offset: 111198 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000007 | Partition: 0 | Offset: 111290 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000008 | Partition: 1 | Offset: 110757 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000009 | Partition: 2 | Offset: 111199 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000010 | Partition: 0 | Offset: 111291 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000011 | Partition: 1 | Offset: 110758 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000012 | Partition: 2 | Offset: 111200 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000013 | Partition: 0 | Offset: 111292 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000014 | Partition: 1 | Offset: 110759 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000015 | Partition: 2 | Offset: 111201 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000016 | Partition: 0 | Offset: 111293 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000017 | Partition: 1 | Offset: 110760 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000018 | Partition: 2 | Offset: 111202 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000019 | Partition: 0 | Offset: 111294 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000020 | Partition: 1 | Offset: 110761 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000021 | Partition: 2 | Offset: 111203 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000022 | Partition: 0 | Offset: 111295 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000023 | Partition: 1 | Offset: 110762 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000024 | Partition: 2 | Offset: 111204 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000025 | Partition: 0 | Offset: 111296 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000026 | Partition: 1 | Offset: 110763 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000027 | Partition: 2 | Offset: 111205 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000028 | Partition: 0 | Offset: 111297 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPWORKER02-000029 | Partition: 1 | Offset: 110764 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPWORKER02-000030 | Partition: 2 | Offset: 111206 | Signal: noise | Amplitude: 0.072968 | Expected: False
+-----------------------------------------------------------------
+TEST SUMMARY
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Expected messages: 30
+Success messages: 30
+Unconfirmed messages: 0
+Partition 0: 10 messages
+Partition 1: 10 messages
+Partition 2: 10 messages
+=================================================================

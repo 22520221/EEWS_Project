@@ -1,0 +1,5 @@
+﻿workload,run_count,expected_messages_per_run,received_messages_avg,throughput_avg_msg_per_sec,throughput_stddev,latency_avg_ms,latency_stddev_ms,latency_p95_avg_ms,latency_p95_stddev_ms,message_loss_rate_avg_percent
+W1,3,1200,1200.0,20.06,0.0,19.29,1.04,26.17,0.4,0.0
+W2,3,6000,6000.0,100.22,0.04,15.13,2.95,22.41,1.55,0.0
+W3,3,18000,18000.0,300.51,0.38,50.58,61.3,247.53,384.8,0.0
+W4,3,10200,10200.0,113.6,0.01,17.97,7.51,33.51,18.01,0.0

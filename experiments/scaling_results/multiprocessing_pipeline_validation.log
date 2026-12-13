@@ -1,0 +1,168 @@
+=================================================================
+EEWS - MULTIPROCESSING PIPELINE VALIDATION
+=================================================================
+
+=================================================================
+READING TOPIC: seismic_raw
+=================================================================
+Partition 0 | Earliest: 111214 | Start: 111278 | End: 111308 | Latest: 111308
+Partition 1 | Earliest: 110676 | Start: 110745 | End: 110775 | Latest: 110775
+Partition 2 | Earliest: 111115 | Start: 111187 | End: 111217 | Latest: 111217
+Total records read: 90
+Matched records: 90
+-----------------------------------------------------------------
+Run ID: MPSEQ01
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER04
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+
+=================================================================
+READING TOPIC: p_wave_results
+=================================================================
+Partition 0 | Earliest: 2567 | Start: 2635 | End: 2679 | Latest: 2679
+Partition 1 | Earliest: 2550 | Start: 2629 | End: 2646 | Latest: 2646
+Partition 2 | Earliest: 2562 | Start: 2622 | End: 2651 | Latest: 2651
+Total records read: 90
+Matched records: 90
+-----------------------------------------------------------------
+Run ID: MPSEQ01
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER04
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+
+=================================================================
+READING TOPIC: archive_events
+=================================================================
+Partition 0 | Earliest: 0 | Start: 0 | End: 295 | Latest: 295
+Total records read: 295
+Matched records: 90
+-----------------------------------------------------------------
+Run ID: MPSEQ01
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER04
+Expected: 30
+Actual: 30
+Unique IDs: 30
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+
+=================================================================
+READING TOPIC: alerts
+=================================================================
+Partition 0 | Earliest: 0 | Start: 0 | End: 155 | Latest: 155
+Total records read: 155
+Matched records: 45
+-----------------------------------------------------------------
+Run ID: MPSEQ01
+Expected: 15
+Actual: 15
+Unique IDs: 15
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Expected: 15
+Actual: 15
+Unique IDs: 15
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER04
+Expected: 15
+Actual: 15
+Unique IDs: 15
+Missing IDs: []
+Duplicate IDs: {}
+Unexpected IDs: []
+Invalid records: []
+Status: PASS
+CSV file: experiments\scaling_results\multiprocessing_pipeline_validation.csv
+
+=================================================================
+FINAL VALIDATION SUMMARY
+=================================================================
+Configurations: 3
+Topics: 4
+Validation cases: 12
+Passed cases: 12
+Failed cases: 0
+Total expected records: 315
+Total actual records: 315
+Overall status: PASS

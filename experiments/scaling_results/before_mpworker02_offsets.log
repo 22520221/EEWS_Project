@@ -1,0 +1,15 @@
+
+GROUP                     TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+p_wave_detector_live_test seismic_raw     0          111288          111288          0               kafka-python-3.0.13-0e4369bb-4966-4aef-8d65-976a5bb7d9f7 /172.18.0.3     kafka-python-3.0.13
+p_wave_detector_live_test seismic_raw     1          110755          110755          0               kafka-python-3.0.13-0e4369bb-4966-4aef-8d65-976a5bb7d9f7 /172.18.0.3     kafka-python-3.0.13
+p_wave_detector_live_test seismic_raw     2          111197          111197          0               kafka-python-3.0.13-0e4369bb-4966-4aef-8d65-976a5bb7d9f7 /172.18.0.3     kafka-python-3.0.13
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+archiver_group  seismic_raw     0          111288          111288          0               kafka-python-3.0.13-db96780f-fbdf-45cb-a216-b5643199c6c1 /172.18.0.4     kafka-python-3.0.13
+archiver_group  seismic_raw     1          110755          110755          0               kafka-python-3.0.13-db96780f-fbdf-45cb-a216-b5643199c6c1 /172.18.0.4     kafka-python-3.0.13
+archiver_group  seismic_raw     2          111197          111197          0               kafka-python-3.0.13-db96780f-fbdf-45cb-a216-b5643199c6c1 /172.18.0.4     kafka-python-3.0.13
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+dss_group       p_wave_results  0          2649            2649            0               kafka-python-3.0.13-89a7e98b-5732-4ff6-8903-687200ad5325 /172.18.0.2     kafka-python-3.0.13
+dss_group       p_wave_results  1          2638            2638            0               kafka-python-3.0.13-89a7e98b-5732-4ff6-8903-687200ad5325 /172.18.0.2     kafka-python-3.0.13
+dss_group       p_wave_results  2          2629            2629            0               kafka-python-3.0.13-89a7e98b-5732-4ff6-8903-687200ad5325 /172.18.0.2     kafka-python-3.0.13

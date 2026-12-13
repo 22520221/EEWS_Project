@@ -1,0 +1,120 @@
+detector-1  | 2026-12-12T13:19:12.955528574Z Event: SCALEARCH03-000001 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:12.967921313Z Event: SCALEARCH03-000002 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.048571392Z Event: SCALEARCH03-000003 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.062689405Z Event: SCALEARCH03-000006 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.081292180Z Event: SCALEARCH03-000009 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.098101207Z Event: SCALEARCH03-000012 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.118612184Z Event: SCALEARCH03-000004 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.144683357Z Event: SCALEARCH03-000007 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.185542190Z Event: SCALEARCH03-000010 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.200576179Z Event: SCALEARCH03-000013 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.214665445Z Event: SCALEARCH03-000005 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.232422842Z Event: SCALEARCH03-000008 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.249891597Z Event: SCALEARCH03-000011 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.345933161Z Event: SCALEARCH03-000015 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.359541284Z Event: SCALEARCH03-000018 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.373411505Z Event: SCALEARCH03-000021 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.387851473Z Event: SCALEARCH03-000024 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.404307575Z Event: SCALEARCH03-000027 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.418562493Z Event: SCALEARCH03-000030 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.432807133Z Event: SCALEARCH03-000016 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.446445405Z Event: SCALEARCH03-000019 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.459137763Z Event: SCALEARCH03-000022 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.473057219Z Event: SCALEARCH03-000025 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.487022585Z Event: SCALEARCH03-000028 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.500129660Z Event: SCALEARCH03-000014 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.513856080Z Event: SCALEARCH03-000017 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.525554309Z Event: SCALEARCH03-000020 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.537759784Z Event: SCALEARCH03-000023 | Amplitude: 0.810823 | P-wave: True
+detector-1  | 2026-12-12T13:19:13.549086234Z Event: SCALEARCH03-000026 | Amplitude: 0.072968 | P-wave: False
+detector-1  | 2026-12-12T13:19:13.560153959Z Event: SCALEARCH03-000029 | Amplitude: 0.810823 | P-wave: True
+archiver-3  | 2026-12-12T13:19:12.976060170Z Archived: SCALEARCH03-000002 | Station: STA004 | Amplitude: 0.072968
+archiver-3  | 2026-12-12T13:19:12.976652680Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+dss-1       | 2026-12-12T13:19:12.975061957Z Alert: ALERT-SCALEARCH03-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:12.994018294Z Event: SCALEARCH03-000002 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.062148751Z Alert: ALERT-SCALEARCH03-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.085649774Z Event: SCALEARCH03-000006 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-3  | 2026-12-12T13:19:13.018741851Z Archived: SCALEARCH03-000005 | Station: STA003 | Amplitude: 0.810823
+dss-1       | 2026-12-12T13:19:13.122403961Z Alert: ALERT-SCALEARCH03-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.144670778Z Event: SCALEARCH03-000012 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.185131629Z Event: SCALEARCH03-000004 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-3  | 2026-12-12T13:19:13.018794113Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.034542038Z Archived: SCALEARCH03-000008 | Station: STA004 | Amplitude: 0.072968
+archiver-3  | 2026-12-12T13:19:13.034595172Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.055443409Z Archived: SCALEARCH03-000011 | Station: STA005 | Amplitude: 0.810823
+dss-1       | 2026-12-12T13:19:13.208712125Z Alert: ALERT-SCALEARCH03-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.259027566Z Alert: ALERT-SCALEARCH03-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-3  | 2026-12-12T13:19:13.055594303Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.092057445Z Archived: SCALEARCH03-000014 | Station: STA005 | Amplitude: 0.072968
+dss-1       | 2026-12-12T13:19:13.263078022Z Event: SCALEARCH03-000010 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-3  | 2026-12-12T13:19:13.092116511Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.170692611Z Archived: SCALEARCH03-000017 | Station: STA002 | Amplitude: 0.810823
+dss-1       | 2026-12-12T13:19:13.279604479Z Alert: ALERT-SCALEARCH03-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.300781244Z Event: SCALEARCH03-000008 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-3  | 2026-12-12T13:19:13.170752988Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.208776114Z Archived: SCALEARCH03-000020 | Station: STA005 | Amplitude: 0.072968
+archiver-3  | 2026-12-12T13:19:13.208848345Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.240283245Z Archived: SCALEARCH03-000023 | Station: STA004 | Amplitude: 0.810823
+dss-1       | 2026-12-12T13:19:13.311068989Z Alert: ALERT-SCALEARCH03-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.356721687Z Alert: ALERT-SCALEARCH03-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+archiver-3  | 2026-12-12T13:19:13.240360856Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.287222422Z Archived: SCALEARCH03-000026 | Station: STA004 | Amplitude: 0.072968
+archiver-3  | 2026-12-12T13:19:13.287269223Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+archiver-3  | 2026-12-12T13:19:13.303477475Z Archived: SCALEARCH03-000029 | Station: STA003 | Amplitude: 0.810823
+archiver-3  | 2026-12-12T13:19:13.303526120Z Saved to: /data/seismic/2026-12-12_1b986e970461.jsonl
+dss-1       | 2026-12-12T13:19:13.370649249Z Event: SCALEARCH03-000018 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.396367054Z Alert: ALERT-SCALEARCH03-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.411644033Z Event: SCALEARCH03-000024 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.425339982Z Alert: ALERT-SCALEARCH03-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.446476882Z Event: SCALEARCH03-000030 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.453290634Z Event: SCALEARCH03-000016 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.476591609Z Event: SCALEARCH03-000022 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.489889023Z Alert: ALERT-SCALEARCH03-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.513725280Z Alert: ALERT-SCALEARCH03-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.519852425Z Event: SCALEARCH03-000028 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.525610129Z Event: SCALEARCH03-000014 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.549441974Z Alert: ALERT-SCALEARCH03-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.554936639Z Event: SCALEARCH03-000020 | Amplitude: 0.072968 | Decision: NORMAL
+dss-1       | 2026-12-12T13:19:13.581197148Z Alert: ALERT-SCALEARCH03-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.592770334Z Alert: ALERT-SCALEARCH03-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+dss-1       | 2026-12-12T13:19:13.599646185Z Event: SCALEARCH03-000026 | Amplitude: 0.072968 | Decision: NORMAL
+archiver-1  | 2026-12-12T13:19:12.954964495Z Archived: SCALEARCH03-000003 | Station: STA003 | Amplitude: 0.810823
+archiver-1  | 2026-12-12T13:19:12.956034952Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:12.996601438Z Archived: SCALEARCH03-000006 | Station: STA005 | Amplitude: 0.072968
+archiver-1  | 2026-12-12T13:19:12.996655613Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.015634493Z Archived: SCALEARCH03-000009 | Station: STA002 | Amplitude: 0.810823
+archiver-1  | 2026-12-12T13:19:13.015691334Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.031524123Z Archived: SCALEARCH03-000012 | Station: STA002 | Amplitude: 0.072968
+archiver-1  | 2026-12-12T13:19:13.031583128Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.074928409Z Archived: SCALEARCH03-000015 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | 2026-12-12T13:19:13.074984659Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.104548762Z Archived: SCALEARCH03-000018 | Station: STA003 | Amplitude: 0.072968
+archiver-1  | 2026-12-12T13:19:13.104605542Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.182323556Z Archived: SCALEARCH03-000021 | Station: STA004 | Amplitude: 0.810823
+archiver-1  | 2026-12-12T13:19:13.182386048Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.215877017Z Archived: SCALEARCH03-000024 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | 2026-12-12T13:19:13.215924069Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.263089354Z Archived: SCALEARCH03-000027 | Station: STA001 | Amplitude: 0.810823
+archiver-1  | 2026-12-12T13:19:13.263121988Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-1  | 2026-12-12T13:19:13.285168031Z Archived: SCALEARCH03-000030 | Station: STA001 | Amplitude: 0.072968
+archiver-1  | 2026-12-12T13:19:13.285225763Z Saved to: /data/seismic/2026-12-12_c853b4c92a55.jsonl
+archiver-2  | 2026-12-12T13:19:12.955298140Z Archived: SCALEARCH03-000001 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | 2026-12-12T13:19:12.956053031Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:12.994077824Z Archived: SCALEARCH03-000004 | Station: STA001 | Amplitude: 0.072968
+archiver-2  | 2026-12-12T13:19:12.994134144Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.012394856Z Archived: SCALEARCH03-000007 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | 2026-12-12T13:19:13.012447870Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.028482460Z Archived: SCALEARCH03-000010 | Station: STA003 | Amplitude: 0.072968
+archiver-2  | 2026-12-12T13:19:13.028546665Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.079653966Z Archived: SCALEARCH03-000013 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | 2026-12-12T13:19:13.079711828Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.109076315Z Archived: SCALEARCH03-000016 | Station: STA005 | Amplitude: 0.072968
+archiver-2  | 2026-12-12T13:19:13.109131452Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.145661514Z Archived: SCALEARCH03-000019 | Station: STA004 | Amplitude: 0.810823
+archiver-2  | 2026-12-12T13:19:13.145762521Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.214833944Z Archived: SCALEARCH03-000022 | Station: STA004 | Amplitude: 0.072968
+archiver-2  | 2026-12-12T13:19:13.214872760Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.250992818Z Archived: SCALEARCH03-000025 | Station: STA001 | Amplitude: 0.810823
+archiver-2  | 2026-12-12T13:19:13.251064127Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl
+archiver-2  | 2026-12-12T13:19:13.289148963Z Archived: SCALEARCH03-000028 | Station: STA001 | Amplitude: 0.072968
+archiver-2  | 2026-12-12T13:19:13.289191466Z Saved to: /data/seismic/2026-12-12_068ede22a191.jsonl

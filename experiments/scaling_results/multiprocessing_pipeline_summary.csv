@@ -1,0 +1,4 @@
+﻿run_id,mode,workers,input_records,detector_results,p_wave_true,p_wave_false,archived_records,archive_confirmations,alert_records,medium_alerts,normal_decisions,batch_count,first_batch_records,first_batch_duration_ms,remaining_batch_records,remaining_batch_duration_ms,total_batch_duration_ms,mean_batch_duration_ms,first_batch_time_share_percent,validation_cases,validated_topic_records,missing_records,duplicate_records,unexpected_records,invalid_records,status
+MPSEQ01,sequential,0,30,30,15,15,30,30,15,15,15,3,1,104.158,29,108.833,212.991,70.997,48.9,4,105,0,0,0,0,PASS
+MPWORKER02,multiprocessing,2,30,30,15,15,30,30,15,15,15,2,1,1642.622,29,41.525,1684.147,842.074,97.53,4,105,0,0,0,0,PASS
+MPWORKER04,multiprocessing,4,30,30,15,15,30,30,15,15,15,2,1,1300.494,29,81.926,1382.42,691.21,94.07,4,105,0,0,0,0,PASS

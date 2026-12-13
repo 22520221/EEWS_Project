@@ -1,0 +1,88 @@
+=================================================================
+EEWS - MULTIPROCESSING FINAL SUMMARY
+=================================================================
+CSV saved: multiprocessing_benchmark_summary.csv
+CSV saved: multiprocessing_pipeline_summary.csv
+CSV saved: multiprocessing_resource_summary.csv
+
+=================================================================
+MULTIPROCESSING BENCHMARK SUMMARY
+=================================================================
+Mode: sequential | Workers: 0
+Mean duration: 68.129 ms
+Throughput: 14678.11 msg/s
+Speedup: 1.0
+Throughput change: 0.0%
+Identical runs: 3/3
+-----------------------------------------------------------------
+Mode: multiprocessing | Workers: 2
+Mean duration: 266.106 ms
+Throughput: 3757.9 msg/s
+Speedup: 0.256
+Throughput change: -74.4%
+Identical runs: 3/3
+-----------------------------------------------------------------
+Mode: multiprocessing | Workers: 4
+Mean duration: 225.826 ms
+Throughput: 4428.18 msg/s
+Speedup: 0.3017
+Throughput change: -69.83%
+Identical runs: 3/3
+-----------------------------------------------------------------
+
+=================================================================
+PIPELINE VALIDATION SUMMARY
+=================================================================
+Run ID: MPSEQ01
+Input records: 30
+Batch count: 3
+Total batch duration: 212.991 ms
+First batch duration: 104.158 ms
+Validated topic records: 105
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER02
+Input records: 30
+Batch count: 2
+Total batch duration: 1684.147 ms
+First batch duration: 1642.622 ms
+Validated topic records: 105
+Status: PASS
+-----------------------------------------------------------------
+Run ID: MPWORKER04
+Input records: 30
+Batch count: 2
+Total batch duration: 1382.42 ms
+First batch duration: 1300.494 ms
+Validated topic records: 105
+Status: PASS
+-----------------------------------------------------------------
+Total input records: 90
+Total validated topic records: 315
+Passed validation cases: 12
+
+=================================================================
+DETECTOR RESOURCE SNAPSHOTS
+=================================================================
+MPSEQ01 | before_processing | CPU: 1.54% | RAM: 41.55 MiB | PIDS: 18
+MPWORKER02 | before_processing | CPU: 1.86% | RAM: 51.23 MiB | PIDS: 19
+MPWORKER02 | after_processing | CPU: 2.03% | RAM: 110.1 MiB | PIDS: 53
+MPWORKER04 | before_processing | CPU: 1.78% | RAM: 43.62 MiB | PIDS: 19
+MPWORKER04 | after_processing | CPU: 1.33% | RAM: 157.5 MiB | PIDS: 85
+RESTORED | after_restore | CPU: 1.88% | RAM: 40.45 MiB | PIDS: 18
+MPWORKER02 RAM increase: 58.87 MiB (114.91%)
+MPWORKER04 RAM increase: 113.88 MiB (261.07%)
+
+=================================================================
+LIMITATIONS
+=================================================================
+Benchmark: 3 repetitions per configuration.
+Pipeline: 1 functional run per configuration.
+Batch durations are not end-to-end latency.
+Resource measurements are snapshots.
+Sequential post-processing snapshot unavailable.
+Exactly-once under failures is not established.
+Multiprocessing speedup is not guaranteed.
+
+Overall functional validation: PASS
+Summary generation: PASS

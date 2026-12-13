@@ -1,0 +1,97 @@
+Comparing files EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\dss_consumer.py and SERVICES\DSS\CONSUMER.PY
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\dss_consumer.py
+   13:  
+   14:  INPUT_TOPIC = "p_wave_results"
+   15:  OUTPUT_TOPIC = "alerts"
+   16:  
+   17:  CONSUMER_GROUP = "dss_group"
+   18:  
+   19:  
+***** SERVICES\DSS\CONSUMER.PY
+   13:  
+   14:  INPUT_TOPIC = os.getenv(
+   15:      "INPUT_TOPIC",
+   16:      "p_wave_results"
+   17:  )
+   18:  
+   19:  OUTPUT_TOPIC = os.getenv(
+   20:      "OUTPUT_TOPIC",
+   21:      "alerts"
+   22:  )
+   23:  
+   24:  CONSUMER_GROUP = os.getenv(
+   25:      "CONSUMER_GROUP",
+   26:      "dss_group"
+   27:  )
+   28:  
+   29:  AUTO_OFFSET_RESET = os.getenv(
+   30:      "AUTO_OFFSET_RESET",
+   31:      "latest"
+   32:  )
+   33:  
+   34:  # ==========================================
+   35:  # VALIDATE CONFIGURATION
+   36:  # ==========================================
+   37:  
+   38:  def validate_config():
+   39:  
+   40:      if not INPUT_TOPIC.strip():
+   41:          raise ValueError(
+   42:              "INPUT_TOPIC khong duoc de trong"
+   43:          )
+   44:  
+   45:      if not OUTPUT_TOPIC.strip():
+   46:          raise ValueError(
+   47:              "OUTPUT_TOPIC khong duoc de trong"
+   48:          )
+   49:  
+   50:      if INPUT_TOPIC == OUTPUT_TOPIC:
+   51:          raise ValueError(
+   52:              "INPUT_TOPIC va OUTPUT_TOPIC "
+   53:              "khong duoc trung nhau"
+   54:          )
+   55:  
+   56:      if not CONSUMER_GROUP.strip():
+   57:          raise ValueError(
+   58:              "CONSUMER_GROUP khong duoc de trong"
+   59:          )
+   60:  
+   61:      if AUTO_OFFSET_RESET not in (
+   62:          "earliest",
+   63:          "latest",
+   64:          "none"
+   65:      ):
+   66:          raise ValueError(
+   67:              "AUTO_OFFSET_RESET khong hop le"
+   68:          )
+   69:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\dss_consumer.py
+   20:  def main():
+   21:      print("Dang khoi tao DSS...")
+   22:  
+***** SERVICES\DSS\CONSUMER.PY
+   70:  def main():
+   71:  
+   72:      validate_config()
+   73:  
+   74:      print("Dang khoi tao DSS...")
+   75:      print("Bootstrap servers:", BOOTSTRAP_SERVERS)
+   76:      print("Input topic:", INPUT_TOPIC)
+   77:      print("Output topic:", OUTPUT_TOPIC)
+   78:      print("Consumer group:", CONSUMER_GROUP)
+   79:      print("Auto offset reset:", AUTO_OFFSET_RESET)
+   80:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\dss_consumer.py
+   26:          group_id=CONSUMER_GROUP,
+   27:          auto_offset_reset="latest",
+   28:          enable_auto_commit=False,
+***** SERVICES\DSS\CONSUMER.PY
+   84:          group_id=CONSUMER_GROUP,
+   85:          auto_offset_reset=AUTO_OFFSET_RESET,
+   86:          enable_auto_commit=False,
+*****
+

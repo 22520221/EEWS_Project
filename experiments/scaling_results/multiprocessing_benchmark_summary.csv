@@ -1,0 +1,4 @@
+﻿mode,workers,batch_size,repetitions,messages_per_run,total_message_executions,startup_warmup_ms,mean_duration_ms,min_duration_ms,max_duration_ms,std_duration_ms,throughput_msg_s,speedup,throughput_change_percent,identical_result_runs,status
+sequential,0,32,3,1000,3000,2.094,68.129,49.647,87.405,18.892,14678.11,1.0,0.0,3,PASS
+multiprocessing,2,32,3,1000,3000,579.187,266.106,218.631,337.691,63.085,3757.9,0.256,-74.4,3,PASS
+multiprocessing,4,32,3,1000,3000,309.587,225.826,210.147,247.951,19.709,4428.18,0.3017,-69.83,3,PASS

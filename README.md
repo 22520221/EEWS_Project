@@ -1,0 +1,536 @@
+\# EEWS Big Data – Earthquake Early Warning System
+
+
+
+\## 1. Giới thiệu
+
+
+
+EEWS Big Data là dự án mô phỏng hệ thống cảnh báo sớm động đất, ứng dụng Apache Kafka, kiến trúc xử lý dữ liệu hướng sự kiện bất đồng bộ, Docker và Python Multiprocessing.
+
+
+
+Dự án tập trung nghiên cứu khả năng xử lý dữ liệu địa chấn liên tục, mở rộng số lượng tiến trình xử lý, kiểm soát độ trễ và đảm bảo tính đầy đủ của dữ liệu trong quá trình vận hành.
+
+
+
+
+
+\## 2. Mục tiêu nghiên cứu
+
+
+
+\- Xây dựng kiến trúc Asynchronous Event-Driven Pipeline.
+
+\- Tách biệt các module xử lý thông qua Apache Kafka.
+
+\- Triển khai Multi-container Scaling cho P-Wave Detector và Archiver.
+
+\- Tích hợp Python Multiprocessing cho các tác vụ tính toán.
+
+\- Đánh giá hiệu năng thông qua Throughput, Latency, Consumer Lag, CPU và Memory.
+
+\- Kiểm soát Kafka Offset, khả năng phục hồi và tính đầy đủ của dữ liệu.
+
+\- So sánh hiệu quả giữa các cấu hình xử lý tuần tự và xử lý song song.
+
+
+
+\## 3. Công nghệ sử dụng
+
+
+
+| Công nghệ | Vai trò |
+
+|---|---|
+
+| Python 3.13 | Phát triển các module và chương trình thực nghiệm |
+
+| Apache Kafka 4.4.0 | Truyền tải dữ liệu hướng sự kiện |
+
+| Docker | Container hóa các thành phần hệ thống |
+
+| Docker Compose | Quản lý và triển khai Container |
+
+| kafka-python | Kafka Producer và Consumer |
+
+| NumPy | Xử lý tín hiệu địa chấn |
+
+| Python Multiprocessing | Xử lý tính toán song song |
+
+| Matplotlib | Trực quan hóa kết quả thực nghiệm |
+
+| unittest | Kiểm thử chức năng và hồi quy |
+
+| JSONL | Lưu trữ dữ liệu địa chấn |
+
+| CSV | Lưu trữ kết quả thực nghiệm |
+
+| Git và GitHub | Quản lý phiên bản mã nguồn |
+
+
+
+\## 4. Kiến trúc hệ thống
+
+
+
+Hệ thống bao gồm bốn module độc lập:
+
+
+
+\### 4.1. Data Provider
+
+
+
+\- Sinh dữ liệu địa chấn mô phỏng.
+
+\- Hỗ trợ dữ liệu biên độ và dữ liệu dạng sóng.
+
+\- Điều chỉnh tốc độ gửi dữ liệu theo các Workload W1–W4.
+
+\- Gửi dữ liệu vào Kafka Topic seismic\_raw.
+
+
+
+\### 4.2. P-Wave Detector
+
+
+
+\- Tiếp nhận dữ liệu từ seismic\_raw.
+
+\- Phát hiện tín hiệu P-wave bằng phương pháp Amplitude Threshold hoặc Classic STA/LTA.
+
+\- Hỗ trợ xử lý theo Batch.
+
+\- Hỗ trợ chế độ Sequential và Multiprocessing.
+
+\- Gửi kết quả vào p\_wave\_results.
+
+\- Hỗ trợ mở rộng số lượng Container thông qua Kafka Consumer Group.
+
+
+
+\### 4.3. Archiver
+
+
+
+\- Tiếp nhận dữ liệu địa chấn từ seismic\_raw.
+
+\- Kiểm tra và chuẩn hóa dữ liệu.
+
+\- Lưu trữ dữ liệu dưới định dạng JSONL.
+
+\- Gửi thông tin xác nhận lưu trữ vào archive\_events.
+
+\- Hỗ trợ nhiều Container xử lý song song.
+
+
+
+\### 4.4. Decision Support System (DSS)
+
+
+
+\- Tiếp nhận kết quả từ p\_wave\_results.
+
+\- Áp dụng cơ chế ra quyết định dựa trên luật.
+
+\- Phân loại kết quả thành NORMAL, LOW, MEDIUM và HIGH.
+
+\- Gửi sự kiện cảnh báo vào alerts khi phát hiện tín hiệu P-wave.
+
+
+
+\## 5. Kafka Topics
+
+
+
+| Topic | Partitions | Vai trò |
+
+|---|---:|---|
+
+| seismic\_raw | 3 | Dữ liệu địa chấn đầu vào |
+
+| p\_wave\_results | 3 | Kết quả phát hiện P-wave |
+
+| archive\_events | 1 | Xác nhận lưu trữ dữ liệu |
+
+| alerts | 1 | Sự kiện cảnh báo |
+
+
+
+P-Wave Detector và Archiver sử dụng Consumer Group độc lập để mỗi module có thể tiếp nhận đầy đủ dữ liệu đầu vào theo phạm vi đăng ký của mình.
+
+
+
+\## 6. Các kịch bản thực nghiệm
+
+
+
+| Workload | Tốc độ gửi | Thời gian | Số Message |
+
+|---|---|---:|---:|
+
+| W1 | 20 msg/s | 60 giây | 1.200 |
+
+| W2 | 100 msg/s | 60 giây | 6.000 |
+
+| W3 | 300 msg/s | 60 giây | 18.000 |
+
+| W4 | 20 → 300 → 20 msg/s | 90 giây | 10.200 |
+
+
+
+Các chỉ số đánh giá:
+
+
+
+\- Throughput.
+
+\- Average Latency.
+
+\- P95 Latency.
+
+\- Message Loss Rate.
+
+\- Duplicate Message Rate.
+
+\- Consumer Lag.
+
+\- CPU Usage.
+
+\- Memory Usage.
+
+\- Speedup.
+
+
+
+\## 7. Các kết quả đã đạt được
+
+
+
+\### 7.1. Baseline Kafka
+
+
+
+\- Hoàn thành thực nghiệm các Workload W1–W4.
+
+\- Thu thập và tổng hợp kết quả Throughput, Latency và tài nguyên.
+
+\- Xây dựng các biểu đồ phục vụ phân tích hiệu năng.
+
+
+
+\### 7.2. Asynchronous Event-Driven Pipeline
+
+
+
+\- Xây dựng các module xử lý độc lập.
+
+\- Chuẩn hóa cấu trúc dữ liệu JSON.
+
+\- Tích hợp Kafka Producer và Consumer.
+
+\- Kiểm thử luồng xử lý giữa các module.
+
+
+
+\### 7.3. Multi-container Scaling
+
+
+
+\- Container hóa Detector, Archiver và DSS.
+
+\- Kiểm thử mở rộng Detector và Archiver với nhiều Container.
+
+\- Kiểm tra phân phối dữ liệu giữa các Consumer.
+
+\- Kiểm tra kết quả xử lý trong các kịch bản mở rộng và thu hẹp Container.
+
+
+
+\### 7.4. Python Multiprocessing
+
+
+
+\- Tích hợp ProcessPoolExecutor.
+
+\- Hỗ trợ cấu hình số lượng Worker.
+
+\- Kiểm thử xử lý theo Batch.
+
+\- So sánh Sequential, Multiprocessing 2 Worker và Multiprocessing 4 Worker.
+
+
+
+Kết quả thực nghiệm ban đầu cho thấy Multiprocessing chưa cải thiện Throughput đối với khối lượng tính toán hiện tại do chi phí khởi tạo tiến trình, tuần tự hóa và truyền dữ liệu giữa các tiến trình.
+
+
+
+Chế độ Sequential được giữ làm cấu hình mặc định trong giai đoạn hiện tại.
+
+
+
+\### 7.5. Kafka Offset và tính tương thích ngược
+
+
+
+\- Cấu hình linh hoạt Input Topic, Output Topic và Consumer Group.
+
+\- Hỗ trợ cấu hình Auto Offset Reset.
+
+\- Duy trì cơ chế Manual Offset Commit.
+
+\- Hoàn thành 38 Unit Test hồi quy.
+
+\- Hoàn thành 24 trường hợp kiểm tra cấu hình.
+
+\- Hoàn thành 14 nhóm kiểm tra tổng hợp tính tương thích ngược.
+
+\- Xác nhận Committed Offset của hệ thống chính không thay đổi trong quá trình chuẩn bị kiểm thử.
+
+
+
+\## 8. Cấu trúc thư mục
+
+
+
+&#x20;   EEWS\_BigData/
+
+&#x20;   ├── data\_provider/
+
+&#x20;   │   ├── config/
+
+&#x20;   │   ├── producer.py
+
+&#x20;   │   └── signal\_generator.py
+
+&#x20;   ├── kafka/
+
+&#x20;   │   └── compose.yaml
+
+&#x20;   ├── services/
+
+&#x20;   │   ├── compose.yaml
+
+&#x20;   │   ├── p\_wave\_detector/
+
+&#x20;   │   ├── archiver/
+
+&#x20;   │   └── dss/
+
+&#x20;   ├── experiments/
+
+&#x20;   │   ├── results/
+
+&#x20;   │   ├── scaling\_results/
+
+&#x20;   │   ├── offset\_results/
+
+&#x20;   │   └── Experiment scripts
+
+&#x20;   ├── tests/
+
+&#x20;   ├── .gitignore
+
+&#x20;   ├── requirements.txt
+
+&#x20;   └── README.md
+
+
+
+\## 9. Cài đặt môi trường
+
+
+
+Yêu cầu:
+
+
+
+\- Python 3.13.
+
+\- Docker Desktop.
+
+\- Docker Compose.
+
+\- Git.
+
+
+
+Tạo môi trường Python trên Windows:
+
+
+
+&#x20;   python -m venv .venv
+
+&#x20;   .venv\\Scripts\\activate
+
+&#x20;   python -m pip install -r requirements.txt
+
+
+
+\## 10. Khởi chạy hệ thống
+
+
+
+Khởi động Kafka:
+
+
+
+&#x20;   docker compose -f kafka/compose.yaml up -d
+
+
+
+Kiểm tra Kafka:
+
+
+
+&#x20;   docker ps
+
+
+
+Các Kafka Topic cần được tạo theo cấu hình tại mục 5 trước khi triển khai các module xử lý.
+
+
+
+Khởi động các module:
+
+
+
+&#x20;   docker compose -f services/compose.yaml up -d --build
+
+
+
+Kiểm tra trạng thái:
+
+
+
+&#x20;   docker compose -f services/compose.yaml ps
+
+
+
+\## 11. Thực nghiệm
+
+
+
+Ví dụ chạy Workload W1 với dữ liệu biên độ:
+
+
+
+&#x20;   python data\_provider/producer.py --workload W1 --mode amplitude
+
+
+
+Ví dụ chạy Workload W1 với dữ liệu dạng sóng:
+
+
+
+&#x20;   python data\_provider/producer.py --workload W1 --mode waveform
+
+
+
+Kiểm thử cấu hình Consumer:
+
+
+
+&#x20;   python tests/test\_consumer\_configuration.py
+
+
+
+Tổng hợp kết quả Multiprocessing đã lưu:
+
+
+
+&#x20;   python experiments/summarize\_multiprocessing.py
+
+
+
+Tổng hợp minh chứng tính tương thích ngược:
+
+
+
+&#x20;   python experiments/summarize\_backward\_compatibility.py
+
+
+
+Các chương trình tổng hợp sử dụng kết quả thực nghiệm đã được lưu trước đó. Chúng không thay thế việc thực hiện lại toàn bộ thí nghiệm.
+
+
+
+\## 12. Tiến độ phát triển
+
+
+
+| Nội dung | Trạng thái |
+
+|---|---|
+
+| Kafka Infrastructure | Hoàn thành |
+
+| Baseline Experiments | Hoàn thành |
+
+| Asynchronous Event-Driven Pipeline | Hoàn thành kiểm thử chức năng |
+
+| Multi-container Scaling | Hoàn thành kiểm thử chức năng |
+
+| Python Multiprocessing | Hoàn thành kiểm thử chức năng |
+
+| Offset Management | Đang thực hiện |
+
+| Backward Compatibility Testing | Hoàn thành |
+
+| Isolated Offset Testing Environment | Đang phát triển |
+
+| Fault Injection | Chưa hoàn thành |
+
+| Failure Recovery Testing | Chưa hoàn thành |
+
+| Parallel Processing Performance Evaluation | Chưa hoàn thành |
+
+
+
+\## 13. Giới hạn hiện tại
+
+
+
+\- Dữ liệu địa chấn được sinh bằng mô phỏng.
+
+\- Kafka sử dụng một Broker, chưa có khả năng dự phòng đa Broker.
+
+\- Chưa chứng minh cơ chế Exactly-once Delivery.
+
+\- Chưa hoàn thành kiểm thử mất dữ liệu và trùng lặp dữ liệu khi xảy ra sự cố.
+
+\- Chưa chứng minh Multiprocessing mang lại Speedup trong điều kiện thực nghiệm hiện tại.
+
+\- Chưa xác nhận mục tiêu độ trễ End-to-End trong mọi kịch bản tải.
+
+\- Các kết quả kiểm thử chức năng không đồng nghĩa với khả năng vận hành trong hệ thống cảnh báo động đất thực tế.
+
+
+
+\## 14. Quản lý mã nguồn
+
+
+
+Dự án sử dụng Git và GitHub để quản lý phiên bản.
+
+
+
+Sau mỗi Task hoàn thành:
+
+
+
+1\. Kiểm thử chức năng.
+
+2\. Lưu minh chứng.
+
+3\. Kiểm tra thay đổi mã nguồn.
+
+4\. Commit với nội dung mô tả rõ ràng.
+
+5\. Push lên GitHub.
+
+
+
+Các thư mục dữ liệu Kafka, môi trường Python, dữ liệu lưu trữ địa chấn phát sinh và thông tin xác thực không được đưa vào Repository.
+

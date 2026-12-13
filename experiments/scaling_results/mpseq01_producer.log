@@ -1,0 +1,48 @@
+C:\Users\dat09\$HOME\Downloads\EEWS_BigData\tests\test_detector_scaling.py:179: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  main()
+=================================================================
+EEWS - DETECTOR SCALING TEST
+=================================================================
+Run ID: MPSEQ01
+Expected messages: 30
+Event: MPSEQ01-000001 | Partition: 0 | Offset: 111278 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000002 | Partition: 1 | Offset: 110745 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000003 | Partition: 2 | Offset: 111187 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000004 | Partition: 0 | Offset: 111279 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000005 | Partition: 1 | Offset: 110746 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000006 | Partition: 2 | Offset: 111188 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000007 | Partition: 0 | Offset: 111280 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000008 | Partition: 1 | Offset: 110747 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000009 | Partition: 2 | Offset: 111189 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000010 | Partition: 0 | Offset: 111281 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000011 | Partition: 1 | Offset: 110748 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000012 | Partition: 2 | Offset: 111190 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000013 | Partition: 0 | Offset: 111282 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000014 | Partition: 1 | Offset: 110749 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000015 | Partition: 2 | Offset: 111191 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000016 | Partition: 0 | Offset: 111283 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000017 | Partition: 1 | Offset: 110750 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000018 | Partition: 2 | Offset: 111192 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000019 | Partition: 0 | Offset: 111284 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000020 | Partition: 1 | Offset: 110751 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000021 | Partition: 2 | Offset: 111193 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000022 | Partition: 0 | Offset: 111285 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000023 | Partition: 1 | Offset: 110752 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000024 | Partition: 2 | Offset: 111194 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000025 | Partition: 0 | Offset: 111286 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000026 | Partition: 1 | Offset: 110753 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000027 | Partition: 2 | Offset: 111195 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000028 | Partition: 0 | Offset: 111287 | Signal: noise | Amplitude: 0.072968 | Expected: False
+Event: MPSEQ01-000029 | Partition: 1 | Offset: 110754 | Signal: p_wave | Amplitude: 0.810823 | Expected: True
+Event: MPSEQ01-000030 | Partition: 2 | Offset: 111196 | Signal: noise | Amplitude: 0.072968 | Expected: False
+-----------------------------------------------------------------
+TEST SUMMARY
+-----------------------------------------------------------------
+Run ID: MPSEQ01
+Expected messages: 30
+Success messages: 30
+Unconfirmed messages: 0
+Partition 0: 10 messages
+Partition 1: 10 messages
+Partition 2: 10 messages
+=================================================================

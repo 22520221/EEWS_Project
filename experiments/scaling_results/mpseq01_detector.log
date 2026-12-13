@@ -1,0 +1,33 @@
+Event: MPSEQ01-000001 | Amplitude: 0.810823 | P-wave: True
+Batch completed | Mode: sequential | Workers: 0 | Records: 1 | Duration: 104.158 ms | Offsets: P0=111279
+Event: MPSEQ01-000003 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000006 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000009 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000012 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000015 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000002 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000005 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000008 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000011 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000014 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000017 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000004 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000007 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000010 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000013 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000016 | Amplitude: 0.072968 | P-wave: False
+Batch completed | Mode: sequential | Workers: 0 | Records: 16 | Duration: 91.699 ms | Offsets: P0=111284, P1=110751, P2=111192
+Event: MPSEQ01-000018 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000021 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000024 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000027 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000030 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000020 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000023 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000026 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000029 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000019 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000022 | Amplitude: 0.072968 | P-wave: False
+Event: MPSEQ01-000025 | Amplitude: 0.810823 | P-wave: True
+Event: MPSEQ01-000028 | Amplitude: 0.072968 | P-wave: False
+Batch completed | Mode: sequential | Workers: 0 | Records: 13 | Duration: 17.134 ms | Offsets: P0=111288, P1=110755, P2=111197

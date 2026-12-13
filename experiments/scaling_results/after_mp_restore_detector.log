@@ -1,0 +1,18 @@
+============================================================
+EEWS - P-WAVE DETECTOR
+============================================================
+Bootstrap servers: broker:19092
+Input topic: seismic_raw
+Output topic: p_wave_results
+Consumer group: p_wave_detector_live_test
+Processing mode: sequential
+Process workers: 0
+Batch size: 32
+Poll timeout: 100 ms
+Start method: spawn
+/app/consumer.py:344: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+  consumer = KafkaConsumer(
+/app/consumer.py:466: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+  main()
+P-Wave Detector da ket noi Kafka!
+Dang theo doi topic: seismic_raw

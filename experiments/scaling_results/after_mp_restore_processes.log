@@ -1,0 +1,2 @@
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                39108               39084               3                   16:22               ?                   00:00:04            python consumer.py

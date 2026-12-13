@@ -1,0 +1,432 @@
+Comparing files EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py and SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   28:  
+   29:  INPUT_TOPIC = "seismic_raw"
+   30:  
+   31:  OUTPUT_TOPIC = "p_wave_results"
+   32:  
+   33:  CONSUMER_GROUP = "p_wave_detector_live_test"
+   34:  
+   35:  
+   36:  # ==========================================
+   37:  # PROCESSING CONFIGURATION
+   38:  # ==========================================
+   39:  
+   40:  PROCESSING_MODE = os.getenv(
+   41:      "PROCESSING_MODE",
+   42:      "sequential"
+   43:  )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   28:  
+   29:  INPUT_TOPIC = os.getenv(
+   30:      "INPUT_TOPIC",
+   31:      "seismic_raw"
+   32:  )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   44:  
+   45:  PROCESS_WORKERS = int(
+   46:      os.getenv("PROCESS_WORKERS", "2")
+   47:  )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   33:  
+   34:  OUTPUT_TOPIC = os.getenv(
+   35:      "OUTPUT_TOPIC",
+   36:      "p_wave_results"
+   37:  )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   48:  
+   49:  BATCH_SIZE = int(
+   50:      os.getenv("BATCH_SIZE", "32")
+   51:  )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   38:  
+   39:  CONSUMER_GROUP = os.getenv(
+   40:      "CONSUMER_GROUP",
+   41:      "p_wave_detector_live_test"
+   42:  )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   52:  
+   53:  POLL_TIMEOUT_MS = int(
+   54:      os.getenv("POLL_TIMEOUT_MS", "100")
+   55:  )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   43:  
+   44:  AUTO_OFFSET_RESET = os.getenv(
+   45:      "AUTO_OFFSET_RESET",
+   46:      "latest"
+   47:  )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   56:  
+   57:  PROCESS_START_METHOD = os.getenv(
+   58:      "PROCESS_START_METHOD",
+   59:      "spawn"
+   60:  )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   48:  
+   49:  # ==========================================
+   50:  # PROCESSING CONFIGURATION
+   51:  # ==========================================
+   52:  
+   53:  PROCESSING_MODE = os.getenv(
+   54:      "PROCESSING_MODE",
+   55:      "sequential"
+   56:  )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   61:  
+   62:  
+   63:  # ==========================================
+   64:  # GRACEFUL SHUTDOWN
+   65:  # ==========================================
+   66:  
+   67:  STOP_REQUESTED = False
+   68:  
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   57:  
+   58:  PROCESS_WORKERS = int(
+   59:      os.getenv("PROCESS_WORKERS", "2")
+   60:  )
+   61:  
+   62:  BATCH_SIZE = int(
+   63:      os.getenv("BATCH_SIZE", "32")
+   64:  )
+   65:  
+   66:  POLL_TIMEOUT_MS = int(
+   67:      os.getenv("POLL_TIMEOUT_MS", "100")
+   68:  )
+   69:  
+   70:  PROCESS_START_METHOD = os.getenv(
+   71:      "PROCESS_START_METHOD",
+   72:      "spawn"
+   73:  )
+   74:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   69:  
+   70:  def request_shutdown(signum, frame):
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+   75:  
+   76:  # ==========================================
+   77:  # GRACEFUL SHUTDOWN
+   78:  # ==========================================
+   79:  
+   80:  STOP_REQUESTED = False
+   81:  
+   82:  
+   83:  def request_shutdown(signum, frame):
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   87:  
+   88:      if PROCESSING_MODE not in (
+   89:          "sequential",
+   90:          "multiprocessing"
+   91:      ):
+   92:          raise ValueError(
+   93:              "Processing mode khong hop le"
+   94:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  100:  
+  101:      if not INPUT_TOPIC.strip():
+  102:          raise ValueError(
+  103:              "INPUT_TOPIC khong duoc de trong"
+  104:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+   95:  
+   96:      if PROCESS_WORKERS <= 0:
+   97:          raise ValueError(
+   98:              "PROCESS_WORKERS phai lon hon 0"
+   99:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  105:  
+  106:      if not OUTPUT_TOPIC.strip():
+  107:          raise ValueError(
+  108:              "OUTPUT_TOPIC khong duoc de trong"
+  109:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  100:  
+  101:      if BATCH_SIZE <= 0:
+  102:          raise ValueError(
+  103:              "BATCH_SIZE phai lon hon 0"
+  104:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  110:  
+  111:      if INPUT_TOPIC == OUTPUT_TOPIC:
+  112:          raise ValueError(
+  113:              "INPUT_TOPIC va OUTPUT_TOPIC "
+  114:              "khong duoc trung nhau"
+  115:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  105:  
+  106:      if POLL_TIMEOUT_MS <= 0:
+  107:          raise ValueError(
+  108:              "POLL_TIMEOUT_MS phai lon hon 0"
+  109:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  116:  
+  117:      if not CONSUMER_GROUP.strip():
+  118:          raise ValueError(
+  119:              "CONSUMER_GROUP khong duoc de trong"
+  120:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  110:  
+  111:      if (
+  112:          PROCESS_START_METHOD
+  113:          not in mp.get_all_start_methods()
+  114:      ):
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  121:  
+  122:      if AUTO_OFFSET_RESET not in (
+  123:          "earliest",
+  124:          "latest",
+  125:          "none"
+  126:      ):
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  115:          raise ValueError(
+  116:              "Process start method khong hop le"
+  117:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  127:          raise ValueError(
+  128:              "AUTO_OFFSET_RESET khong hop le"
+  129:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  118:  
+  119:  
+  120:  # ==========================================
+  121:  # CREATE COMMIT OFFSETS
+  122:  # ==========================================
+  123:  
+  124:  def build_commit_offsets(records):
+  125:  
+  126:      offsets = {}
+  127:  
+  128:      for record in records:
+  129:  
+  130:          partition = TopicPartition(
+  131:              record.topic,
+  132:              record.partition
+  133:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  130:  
+  131:      if PROCESSING_MODE not in (
+  132:          "sequential",
+  133:          "multiprocessing"
+  134:      ):
+  135:          raise ValueError(
+  136:              "Processing mode khong hop le"
+  137:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  134:  
+  135:          next_offset = record.offset + 1
+  136:  
+  137:          if (
+  138:              partition not in offsets
+  139:              or next_offset > offsets[partition].offset
+  140:          ):
+  141:  
+  142:              offsets[partition] = OffsetAndMetadata(
+  143:                  next_offset,
+  144:                  "",
+  145:                  -1
+  146:              )
+  147:  
+  148:      return offsets
+  149:  
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  138:  
+  139:      if PROCESS_WORKERS <= 0:
+  140:          raise ValueError(
+  141:              "PROCESS_WORKERS phai lon hon 0"
+  142:          )
+  143:  
+  144:      if BATCH_SIZE <= 0:
+  145:          raise ValueError(
+  146:              "BATCH_SIZE phai lon hon 0"
+  147:          )
+  148:  
+  149:      if POLL_TIMEOUT_MS <= 0:
+  150:          raise ValueError(
+  151:              "POLL_TIMEOUT_MS phai lon hon 0"
+  152:          )
+  153:  
+  154:      if (
+  155:          PROCESS_START_METHOD
+  156:          not in mp.get_all_start_methods()
+  157:      ):
+  158:          raise ValueError(
+  159:              "Process start method khong hop le"
+  160:          )
+  161:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  151:  # ==========================================
+  152:  # VALIDATE BATCH RESULTS
+  153:  # ==========================================
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  163:  # ==========================================
+  164:  # CREATE COMMIT OFFSETS
+  165:  # ==========================================
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  154:  
+  155:  def validate_batch_results(records, results):
+  156:  
+  157:      if len(records) != len(results):
+  158:  
+  159:          raise RuntimeError(
+  160:              "So luong ket qua khong khop batch"
+  161:          )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  166:  
+  167:  def build_commit_offsets(records):
+  168:  
+  169:      offsets = {}
+  170:  
+  171:      for record in records:
+  172:  
+  173:          partition = TopicPartition(
+  174:              record.topic,
+  175:              record.partition
+  176:          )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  162:  
+  163:      for record, result in zip(records, results):
+  164:  
+  165:          if not isinstance(result, dict):
+  166:  
+  167:              raise RuntimeError(
+  168:                  "Ket qua xu ly khong hop le"
+  169:              )
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  177:  
+  178:          next_offset = record.offset + 1
+  179:  
+  180:          if (
+  181:              partition not in offsets
+  182:              or next_offset > offsets[partition].offset
+  183:          ):
+  184:  
+  185:              offsets[partition] = OffsetAndMetadata(
+  186:                  next_offset,
+  187:                  "",
+  188:                  -1
+  189:              )
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  170:  
+  171:          expected_id = record.value.get("event_id")
+  172:  
+  173:          actual_id = result.get("event_id")
+  174:  
+  175:          if not expected_id or expected_id != actual_id:
+  176:  
+  177:              raise RuntimeError(
+  178:                  f"Event ID khong khop: "
+  179:                  f"{expected_id} != {actual_id}"
+  180:              )
+  181:  
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  190:  
+  191:      return offsets
+  192:  
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  183:  # ==========================================
+  184:  # PROCESS KAFKA BATCH
+  185:  # ==========================================
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  194:  # ==========================================
+  195:  # VALIDATE BATCH RESULTS
+  196:  # ==========================================
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  186:  
+  187:  def process_kafka_batch(
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  197:  
+  198:  def validate_batch_results(records, results):
+  199:  
+  200:      if len(records) != len(results):
+  201:  
+  202:          raise RuntimeError(
+  203:              "So luong ket qua khong khop batch"
+  204:          )
+  205:  
+  206:      for record, result in zip(records, results):
+  207:  
+  208:          if not isinstance(result, dict):
+  209:  
+  210:              raise RuntimeError(
+  211:                  "Ket qua xu ly khong hop le"
+  212:              )
+  213:  
+  214:          expected_id = record.value.get("event_id")
+  215:  
+  216:          actual_id = result.get("event_id")
+  217:  
+  218:          if not expected_id or expected_id != actual_id:
+  219:  
+  220:              raise RuntimeError(
+  221:                  f"Event ID khong khop: "
+  222:                  f"{expected_id} != {actual_id}"
+  223:              )
+  224:  
+  225:  
+  226:  # ==========================================
+  227:  # PROCESS KAFKA BATCH
+  228:  # ==========================================
+  229:  
+  230:  def process_kafka_batch(
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  317:  
+  318:      print("Processing mode:", PROCESSING_MODE)
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  360:  
+  361:      print("Auto offset reset:", AUTO_OFFSET_RESET)
+  362:  
+  363:      print("Processing mode:", PROCESSING_MODE)
+*****
+
+***** EXPERIMENTS\OFFSET_RESULTS\SOURCE_BASELINE\detector_consumer.py
+  346:              group_id=CONSUMER_GROUP,
+  347:              auto_offset_reset="latest",
+  348:              enable_auto_commit=False,
+***** SERVICES\P_WAVE_DETECTOR\CONSUMER.PY
+  391:              group_id=CONSUMER_GROUP,
+  392:              auto_offset_reset=AUTO_OFFSET_RESET,
+  393:              enable_auto_commit=False,
+*****
+

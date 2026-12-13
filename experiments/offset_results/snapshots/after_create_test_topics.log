@@ -1,0 +1,9 @@
+__consumer_offsets
+alerts
+archive_events
+offset_test_alerts
+offset_test_archive_events
+offset_test_p_wave_results
+offset_test_seismic_raw
+p_wave_results
+seismic_raw

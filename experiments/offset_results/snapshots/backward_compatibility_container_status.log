@@ -1,0 +1,4 @@
+/eews-kafka | ID=1701783e6de7a4e071a6d988c12b590d3b36b344c4f748fbab78332c928ee6ec | Status=running | RestartCount=0 | OOMKilled=false
+/eews-services-detector-1 | ID=78aeadc2638040fd9567afd0908b5d7a181a06a6ebc908154738ede9f9a307c7 | Status=running | RestartCount=3 | OOMKilled=false
+/eews-services-archiver-1 | ID=c853b4c92a5503200f0d34540258fee2b6feef83e4eda5b3a0354b5c8011d5d7 | Status=running | RestartCount=3 | OOMKilled=false
+/eews-services-dss-1 | ID=337dae420d274eb0d60d232a03b1651f2f232f2983c75ad32a49acdb269d89b4 | Status=running | RestartCount=3 | OOMKilled=false

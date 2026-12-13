@@ -1,0 +1,30 @@
+Alert: ALERT-MPSEQ01-000001 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000003 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000009 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000015 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000008 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000013 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000011 | Station: STA005 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000014 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000017 | Station: STA002 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000007 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000010 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000006 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000012 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000002 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000005 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000004 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000016 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000023 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Alert: ALERT-MPSEQ01-000029 | Station: STA003 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000018 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000021 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000024 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000027 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000030 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000020 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000019 | Station: STA004 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000022 | Amplitude: 0.072968 | Decision: NORMAL
+Alert: ALERT-MPSEQ01-000025 | Station: STA001 | Amplitude: 0.810823 | Level: MEDIUM
+Event: MPSEQ01-000026 | Amplitude: 0.072968 | Decision: NORMAL
+Event: MPSEQ01-000028 | Amplitude: 0.072968 | Decision: NORMAL

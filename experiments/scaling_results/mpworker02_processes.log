@@ -1,0 +1,5 @@
+UID                 PID                 PPID                C                   STIME               TTY                 TIME                CMD
+root                24164               24140               2                   15:44               ?                   00:00:10            python consumer.py
+root                24203               24164               0                   15:44               ?                   00:00:00            /usr/local/bin/python -B -c from multiprocessing.resource_tracker import main;main(7)
+root                25479               24164               0                   15:46               ?                   00:00:02            /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=8, pipe_handle=21) --multiprocessing-fork
+root                25497               24164               0                   15:46               ?                   00:00:01            /usr/local/bin/python -B -c from multiprocessing.spawn import spawn_main; spawn_main(tracker_fd=8, pipe_handle=23) --multiprocessing-fork
