@@ -33,6 +33,7 @@ htmlcov/
 /experiments/scaling_results/docker_storage/
 /experiments/offset_results/storage/
 *.jsonl
+/experiments/offset_results/runs/*/actual/
 
 # ==========================================
 # Temporary backup files
