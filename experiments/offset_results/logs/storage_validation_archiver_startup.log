@@ -1,0 +1,13 @@
+2026-12-14T03:42:38.200655070Z Dang khoi tao Archiver...
+2026-12-14T03:42:38.201030597Z Bootstrap servers: broker:19092
+2026-12-14T03:42:38.201039815Z Input topic: offset_test_seismic_raw
+2026-12-14T03:42:38.201045055Z Output topic: offset_test_archive_events
+2026-12-14T03:42:38.201048412Z Consumer group: offset_test_archiver_group
+2026-12-14T03:42:38.201051989Z Auto offset reset: earliest
+2026-12-14T03:42:38.228174606Z /app/consumer.py:84: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+2026-12-14T03:42:38.228206038Z   consumer = KafkaConsumer(
+2026-12-14T03:42:38.228791220Z /app/consumer.py:152: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+2026-12-14T03:42:38.228814816Z   main()
+2026-12-14T03:42:38.248237725Z Archiver da ket noi Kafka!
+2026-12-14T03:42:38.248264678Z Dang theo doi topic: offset_test_seismic_raw
+2026-12-14T03:42:38.248269628Z Topic dau ra: offset_test_archive_events

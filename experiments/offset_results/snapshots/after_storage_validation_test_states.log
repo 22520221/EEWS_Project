@@ -1,0 +1,3 @@
+/eews-offset-test-detector-1 Status=running Running=true OOMKilled=false RestartCount=0 Error= StartedAt=2026-12-14T03:42:29.135365807Z
+/eews-offset-test-archiver-1 Status=running Running=true OOMKilled=false RestartCount=0 Error= StartedAt=2026-12-14T03:42:29.556755024Z
+/eews-offset-test-dss-1 Status=running Running=true OOMKilled=false RestartCount=0 Error= StartedAt=2026-12-14T03:42:28.405988617Z

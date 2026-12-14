@@ -752,3 +752,87 @@ Overall result: PASS
 - Fault recovery, message completeness, duplicate prevention, and exactly-once processing have not yet been established.
 
 The isolated testing environment is ready for subsequent controlled offset and failure experiments.
+
+## Storage Validation Environment – Baseline Verification
+
+### Objective
+
+Reuse the isolated offset testing environment and verify its readiness before developing storage validation tools for message completeness, duplication detection, and failure recovery experiments.
+
+### Storage Configuration
+
+| Component | Configuration |
+|---|---|
+| Main storage | `experiments/scaling_results/docker_storage` |
+| Test storage | `experiments/offset_results/storage` |
+| Container storage directory | `/data/seismic` |
+| Storage format | JSON Lines (JSONL) |
+| File naming convention | `YYYY-MM-DD_WORKER_ID.jsonl` |
+| Supported event types | Amplitude and waveform events |
+| Test restart policy | `no` |
+
+### Environment Restoration
+
+On December 14, 2026, all three offset testing containers were found stopped with exit code 255. The exact cause was not established.
+
+The existing containers were restarted without rebuilding images or recreating containers:
+
+```cmd
+docker compose -p eews-offset-test -f services/compose.offset-test.yaml start
+```
+
+### Validation Results
+
+| Validation criterion | Result | Status |
+|---|---|---|
+| Test containers restored | 3/3 | PASS |
+| Existing container IDs preserved | 7/7 | PASS |
+| Kafka startup connections | 3/3 | PASS |
+| Stable test consumer groups | 3/3 | PASS |
+| Consumer group members | One per group | PASS |
+| Group-partition assignments | 9/9 | PASS |
+| Consumer-to-container mapping | 3/3 | PASS |
+| Test topic latest offsets | 8/8 unchanged and zero | PASS |
+| Test consumer committed offsets | 9/9 uncommitted | PASS |
+| Test storage directory | Empty | PASS |
+| Main storage SHA-256 comparison | 8/8 unchanged | PASS |
+| Evidence files | 17/17 | PASS |
+
+The main storage contained eight files with a total size of 2,996,965 bytes. SHA-256 snapshots collected before and after environment restoration were identical.
+
+### Evidence
+
+The verification produced 17 evidence files:
+
+- Three pre-restoration snapshots.
+- Eleven post-restoration snapshots.
+- Three service startup logs.
+
+Evidence directories:
+
+- `experiments/offset_results/snapshots/`
+- `experiments/offset_results/logs/`
+
+Snapshot filenames use the `before_storage_validation_` and `after_storage_validation_` prefixes. Startup logs use the `storage_validation_` prefix.
+
+### Storage Implementation Review
+
+The existing Archiver supports single-event and batch-event JSONL storage. Separate worker filenames allow multiple Archiver instances to write to independent files.
+
+The current implementation does not provide explicit event deduplication, fsync-based durability guarantees, or automatic recovery of partially written JSONL records.
+
+These limitations will be investigated in subsequent offset and failure recovery experiments.
+
+### Limitations
+
+This verification establishes environment readiness and storage integrity at the observed checkpoints only.
+
+No test messages were produced, no consumer offsets were reset, and no application source code was modified.
+
+The restoration does not demonstrate message recovery, exactly-once processing, storage durability under failure, or performance improvement.
+
+The main and testing environments continue to share the same Kafka broker and Docker network.
+
+### Conclusion
+
+The isolated storage environment is ready for the development and testing of storage validation tools.

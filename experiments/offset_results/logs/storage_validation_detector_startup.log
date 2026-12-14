@@ -1,0 +1,19 @@
+2026-12-14T03:42:32.422228261Z ============================================================
+2026-12-14T03:42:32.422740959Z EEWS - P-WAVE DETECTOR
+2026-12-14T03:42:32.422753854Z ============================================================
+2026-12-14T03:42:32.422758573Z Bootstrap servers: broker:19092
+2026-12-14T03:42:32.422763092Z Input topic: offset_test_seismic_raw
+2026-12-14T03:42:32.422767140Z Output topic: offset_test_p_wave_results
+2026-12-14T03:42:32.422771369Z Consumer group: offset_test_detector_group
+2026-12-14T03:42:32.422775176Z Auto offset reset: earliest
+2026-12-14T03:42:32.422778493Z Processing mode: sequential
+2026-12-14T03:42:32.422781699Z Process workers: 0
+2026-12-14T03:42:32.422785005Z Batch size: 32
+2026-12-14T03:42:32.422789174Z Poll timeout: 100 ms
+2026-12-14T03:42:32.422792420Z Start method: spawn
+2026-12-14T03:42:33.165797220Z /app/consumer.py:388: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+2026-12-14T03:42:33.165885203Z   consumer = KafkaConsumer(
+2026-12-14T03:42:33.166750480Z /app/consumer.py:510: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+2026-12-14T03:42:33.166778205Z   main()
+2026-12-14T03:42:33.387716616Z P-Wave Detector da ket noi Kafka!
+2026-12-14T03:42:33.387781393Z Dang theo doi topic: offset_test_seismic_raw
