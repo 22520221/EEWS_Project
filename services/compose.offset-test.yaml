@@ -45,7 +45,7 @@ services:
       CONSUMER_GROUP: "offset_test_archiver_group"
       AUTO_OFFSET_RESET: "earliest"
 
-      STORAGE_DIR: "/data/seismic"
+      ENABLE_DEDUPLICATION: "${OFFSET_TEST_ENABLE_DEDUPLICATION:-0}"
 
       ENABLE_OFFSET_TEST_FAULTS: "1"
       FAULT_MODE: "${OFFSET_TEST_FAULT_MODE:-none}"

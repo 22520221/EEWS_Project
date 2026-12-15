@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "source": "storage_events",
+  "run_id": "0EF0FA16",
+  "validation_scope": "identity_and_schema_only",
+  "expected_records": 30,
+  "actual_records": 30,
+  "unique_event_ids": 30,
+  "matched_event_ids": 30,
+  "missing_event_ids": 0,
+  "duplicate_event_ids": 0,
+  "duplicate_records": 0,
+  "unexpected_event_ids": 0,
+  "invalid_records": 0,
+  "records_without_event_id": 0,
+  "schema_valid_expected_event_ids": 30,
+  "completeness_percent": 100.0,
+  "message_loss_percent": 0.0,
+  "schema_valid_completeness_percent": 100.0,
+  "payload_mismatch_records": null,
+  "valid_expected_event_ids": null,
+  "valid_completeness_percent": null,
+  "scan_complete": true,
+  "identity_schema_status": "PASS",
+  "details": {
+    "missing_ids": [],
+    "duplicate_ids": {},
+    "unexpected_ids": [],
+    "invalid_event_id_counts": {}
+  },
+  "diagnostics": {
+    "unattributed_invalid_records": 0,
+    "excluded_other_run_records": 91,
+    "file_error_count": 0,
+    "error_rule_counts": {},
+    "file_error_rule_counts": {}
+  }
+}
