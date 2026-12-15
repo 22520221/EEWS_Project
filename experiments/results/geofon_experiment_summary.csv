@@ -1,0 +1,4 @@
+run_id,mode,input_records,detector_results,archived_records,alerts,normal_decisions,sampling_rate_hz,waveform_samples,producer_throughput_msg_s,kafka_ack_avg_ms,missing_records,duplicate_records,status
+3171CB13,legacy_replay,33,33,33,13,20,20,6600,10.25,,0,0,PASS
+708AEAAE,publisher_replay,33,33,33,13,20,20,6600,92.61,9.6738,0,0,PASS
+AB49AFCA,live,10,10,10,3,7,20,2000,0.1063,149.1708,0,0,PASS

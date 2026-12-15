@@ -1,0 +1,13 @@
+validation_case,status
+raw_messages,PASS
+detector_results,PASS
+archive_confirmations,PASS
+stored_records,PASS
+alerts,PASS
+event_id_consistency,PASS
+alert_id_consistency,PASS
+detector_metadata_consistency,PASS
+archived_payload_consistency,PASS
+archive_confirmation_consistency,PASS
+alert_metadata_consistency,PASS
+waveform_sample_balance,PASS
