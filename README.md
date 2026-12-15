@@ -1198,3 +1198,122 @@ Multiprocessing remains available as an optional processing mode for future expe
 - experiments/scaling_results/multiprocessing_pipeline_summary.csv
 - experiments/scaling_results/multiprocessing_pipeline_validation.csv
 - experiments/scaling_results/multiprocessing_resource_summary.csv
+
+## Final Research Evaluation
+
+### Solution 1: Asynchronous Event-Driven Pipeline
+
+The proposed architecture successfully decouples the Data Provider, P-wave Detector, Archiver, and Decision Support System through Apache Kafka topics.
+
+The implemented pipeline supports waveform ingestion, STA/LTA-based P-wave detection, persistent JSONL storage, and simulated earthquake alerts.
+
+Manual offset commits, fault injection, storage deduplication, and consumer group rebalancing were implemented and evaluated.
+
+| Scenario | Input Events | Stored Records | Duplicate Records | Missing Events |
+|---|---:|---:|---:|---:|
+| Normal Operation | 30 | 30 | 0 | 0 |
+| Failure Before Commit | 30 | 31 | 1 | 0 |
+| Failure After Commit | 30 | 30 | 0 | 0 |
+| Failure Before Commit with Deduplication | 30 | 30 | 0 | 0 |
+| Restart and Rebalance | 30 | 30 | 0 | 0 |
+
+The results demonstrate successful recovery under the evaluated failure scenarios. Storage deduplication eliminates duplicate stored records in the tested replay scenario, but does not guarantee exactly-once processing across the entire pipeline.
+
+### Solution 2: Multi-container Scaling and Multiprocessing
+
+Horizontal scaling and configurable multiprocessing were successfully implemented.
+
+Kafka consumer groups distributed partitions across multiple Detector and Archiver replicas. All evaluated scaling configurations eventually reached zero consumer lag.
+
+However, increasing the number of replicas did not improve observed throughput or latency under the tested conditions.
+
+Multiprocessing also preserved the expected detection results but introduced additional processing overhead and memory consumption.
+
+| Research Objective | Evaluation |
+|---|---|
+| Asynchronous Module Communication | Achieved |
+| Independent Service Deployment | Achieved |
+| Fault Recovery | Achieved in Tested Scenarios |
+| Storage Deduplication | Achieved in Tested Scenario |
+| Multi-container Scaling | Achieved |
+| Multiprocessing Integration | Achieved |
+| Improved Throughput | Not Demonstrated |
+| Reduced Latency | Not Demonstrated |
+| Reduced Resource Consumption | Not Demonstrated |
+| Alert Latency Target of 2–3 Seconds | Not Established |
+
+### Recommended Configuration
+
+Based on the available experimental results, the recommended configuration is:
+
+- One Kafka broker.
+- One P-wave Detector replica.
+- One Archiver replica.
+- One DSS replica.
+- Sequential processing mode.
+- Three partitions for seismic_raw and p_wave_results.
+- Manual offset commits.
+- Configurable multiprocessing and storage deduplication.
+
+The recommended configuration reflects the tested environment rather than a universally optimal architecture.
+
+### Research Limitations
+
+- Experiments use synthetic seismic waveform data rather than real-world seismic station streams.
+- The Kafka deployment uses a single broker and does not establish broker-level fault tolerance.
+- Each official scaling configuration was evaluated using one run.
+- Actual producer throughput was significantly below the configured target input rate.
+- Scenario S2 encountered six producer failures.
+- Scaling experiments do not isolate the individual effects of Detector and Archiver replication.
+- Multiprocessing experiments use limited workload sizes and resource snapshots.
+- The measured output latency does not represent final end-to-end alert latency.
+- Exactly-once processing across Kafka topics and persistent storage is not guaranteed.
+- The current storage deduplication implementation requires further evaluation under concurrent workloads.
+
+### Experimental Figures
+
+#### Multi-container Scaling Throughput
+
+![Scaling Throughput](experiments/scaling_results/figures/01_scaling_throughput.png)
+
+#### Multi-container Scaling Latency
+
+![Scaling Latency](experiments/scaling_results/figures/02_scaling_latency.png)
+
+#### Multi-container Scaling CPU Usage
+
+![Scaling CPU](experiments/scaling_results/figures/03_scaling_cpu.png)
+
+#### Multi-container Scaling Memory Usage
+
+![Scaling Memory](experiments/scaling_results/figures/04_scaling_memory.png)
+
+#### Multiprocessing Throughput
+
+![Multiprocessing Throughput](experiments/scaling_results/figures/05_multiprocessing_throughput.png)
+
+#### Multiprocessing Batch Duration
+
+![Multiprocessing Batch Duration](experiments/scaling_results/figures/06_multiprocessing_batch_duration.png)
+
+### Reproduce Experimental Figures
+
+Run the following command from the project root:
+
+`python experiments/plot_final_results.py`
+
+The generated figures are stored in:
+
+`experiments/scaling_results/figures/`
+
+### Final Conclusion
+
+This project successfully implements an asynchronous earthquake early warning research pipeline using Apache Kafka, containerized services, configurable parallel processing, and persistent waveform storage.
+
+The experimental results demonstrate functional correctness, modularity, and recovery capabilities under the evaluated scenarios.
+
+Although horizontal scaling and multiprocessing were successfully integrated, the expected performance improvements were not demonstrated in the current experimental environment.
+
+The findings highlight the importance of workload characteristics, producer capacity, process initialization overhead, communication costs, and resource availability when designing distributed real-time processing systems.
+
+Future work should focus on improving producer capacity, evaluating sustained high-load workloads, reducing multiprocessing overhead, optimizing storage deduplication, and validating end-to-end alert latency using real seismic data.
