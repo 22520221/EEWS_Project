@@ -1,0 +1,5 @@
+
+GROUP                      TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+offset_test_archiver_group offset_test_seismic_raw 0          50              50              0               kafka-python-3.0.13-0d799be3-f44c-477c-91e2-1e19db0ff687 /172.18.0.9     kafka-python-3.0.13
+offset_test_archiver_group offset_test_seismic_raw 1          50              50              0               kafka-python-3.0.13-0d799be3-f44c-477c-91e2-1e19db0ff687 /172.18.0.9     kafka-python-3.0.13
+offset_test_archiver_group offset_test_seismic_raw 2          50              50              0               kafka-python-3.0.13-4d2dffa4-ba55-4c75-a7ad-03b49bbe63f4 /172.18.0.6     kafka-python-3.0.13

@@ -1,0 +1,160 @@
+{
+    "schema_version": "1.0",
+    "identity": {
+        "scenario_id": "RESTART-REBALANCE",
+        "test_id": "RESTART-REBALANCE-001",
+        "run_id": "1832AFE4"
+    },
+    "validation": {
+        "status": "NOT_RUN",
+        "started_at": null,
+        "finished_at": null,
+        "validator_version": null,
+        "error": null
+    },
+    "criteria": {
+        "require_complete_events": true,
+        "allow_duplicate_events": false,
+        "allow_unexpected_events": false,
+        "allow_invalid_records": false,
+        "require_payload_match": true,
+        "minimum_completeness_percent": 100.0
+    },
+    "sources": {
+        "seismic_raw": {
+            "status": "NOT_RUN",
+            "expected_records": null,
+            "actual_records": null,
+            "unique_event_ids": null,
+            "matched_event_ids": null,
+            "missing_event_ids": null,
+            "duplicate_event_ids": null,
+            "duplicate_records": null,
+            "unexpected_event_ids": null,
+            "invalid_records": null,
+            "payload_mismatch_records": null,
+            "valid_expected_event_ids": null,
+            "completeness_percent": null,
+            "valid_completeness_percent": null,
+            "message_loss_percent": null,
+            "details": {
+                "missing_ids": [],
+                "duplicate_ids": {},
+                "unexpected_ids": [],
+                "invalid_record_details": [],
+                "payload_mismatch_details": []
+            }
+        },
+        "p_wave_results": {
+            "status": "NOT_RUN",
+            "expected_records": null,
+            "actual_records": null,
+            "unique_event_ids": null,
+            "matched_event_ids": null,
+            "missing_event_ids": null,
+            "duplicate_event_ids": null,
+            "duplicate_records": null,
+            "unexpected_event_ids": null,
+            "invalid_records": null,
+            "payload_mismatch_records": null,
+            "valid_expected_event_ids": null,
+            "completeness_percent": null,
+            "valid_completeness_percent": null,
+            "message_loss_percent": null,
+            "details": {
+                "missing_ids": [],
+                "duplicate_ids": {},
+                "unexpected_ids": [],
+                "invalid_record_details": [],
+                "payload_mismatch_details": []
+            }
+        },
+        "storage_events": {
+            "status": "NOT_RUN",
+            "expected_records": null,
+            "actual_records": null,
+            "unique_event_ids": null,
+            "matched_event_ids": null,
+            "missing_event_ids": null,
+            "duplicate_event_ids": null,
+            "duplicate_records": null,
+            "unexpected_event_ids": null,
+            "invalid_records": null,
+            "payload_mismatch_records": null,
+            "valid_expected_event_ids": null,
+            "completeness_percent": null,
+            "valid_completeness_percent": null,
+            "message_loss_percent": null,
+            "details": {
+                "missing_ids": [],
+                "duplicate_ids": {},
+                "unexpected_ids": [],
+                "invalid_record_details": [],
+                "payload_mismatch_details": []
+            }
+        },
+        "archive_events": {
+            "status": "NOT_RUN",
+            "expected_records": null,
+            "actual_records": null,
+            "unique_event_ids": null,
+            "matched_event_ids": null,
+            "missing_event_ids": null,
+            "duplicate_event_ids": null,
+            "duplicate_records": null,
+            "unexpected_event_ids": null,
+            "invalid_records": null,
+            "payload_mismatch_records": null,
+            "valid_expected_event_ids": null,
+            "completeness_percent": null,
+            "valid_completeness_percent": null,
+            "message_loss_percent": null,
+            "details": {
+                "missing_ids": [],
+                "duplicate_ids": {},
+                "unexpected_ids": [],
+                "invalid_record_details": [],
+                "payload_mismatch_details": []
+            }
+        },
+        "alerts": {
+            "status": "NOT_RUN",
+            "expected_records": null,
+            "actual_records": null,
+            "unique_event_ids": null,
+            "matched_event_ids": null,
+            "missing_event_ids": null,
+            "duplicate_event_ids": null,
+            "duplicate_records": null,
+            "unexpected_event_ids": null,
+            "invalid_records": null,
+            "payload_mismatch_records": null,
+            "valid_expected_event_ids": null,
+            "completeness_percent": null,
+            "valid_completeness_percent": null,
+            "message_loss_percent": null,
+            "details": {
+                "missing_ids": [],
+                "duplicate_ids": {},
+                "unexpected_ids": [],
+                "invalid_record_details": [],
+                "payload_mismatch_details": []
+            }
+        }
+    },
+    "evidence": {
+        "manifest_file": "manifest.json",
+        "expected_events_file": "expected/events.csv",
+        "expected_payloads_file": "expected/events.jsonl",
+        "actual_directory": "actual",
+        "snapshots_directory": "snapshots",
+        "summary_file": "reports/summary.csv",
+        "validation_log": "reports/validation.log"
+    },
+    "diagnostics": {
+        "unattributed_invalid_records": null,
+        "excluded_other_run_records": null,
+        "warnings": [],
+        "errors": []
+    }
+}

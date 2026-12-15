@@ -1,0 +1,4 @@
+
+GROUP                      CONSUMER-ID                                              HOST            CLIENT-ID           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT          TARGET-EPOCH    TARGET-ASSIGNMENT   
+offset_test_archiver_group kafka-python-3.0.13-4d2dffa4-ba55-4c75-a7ad-03b49bbe63f4 /172.18.0.6     kafka-python-3.0.13 1               -               offset_test_seismic_raw:2   -               -                   
+offset_test_archiver_group kafka-python-3.0.13-10d3bc9c-d872-490e-a235-aeb4b98d5982 /172.18.0.9     kafka-python-3.0.13 2               -               offset_test_seismic_raw:0,1 -               -                   
