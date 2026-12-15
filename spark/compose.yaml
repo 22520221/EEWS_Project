@@ -1,0 +1,45 @@
+
+name: eews-spark
+
+services:
+  spark-master:
+    image: apache/spark:3.5.5-scala2.12-java17-python3-ubuntu
+    hostname: spark-master
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.master.Master
+      - --host
+      - spark-master
+      - --port
+      - "7077"
+      - --webui-port
+      - "8080"
+    environment:
+      SPARK_DAEMON_MEMORY: 256m
+    ports:
+      - "127.0.0.1:18080:8080"
+    volumes:
+      - ./jobs:/opt/spark/jobs
+    networks:
+      - kafka_default
+
+  spark-worker:
+    image: apache/spark:3.5.5-scala2.12-java17-python3-ubuntu
+    command:
+      - /opt/spark/bin/spark-class
+      - org.apache.spark.deploy.worker.Worker
+      - --cores
+      - "1"
+      - --memory
+      - 512m
+      - spark://spark-master:7077
+    environment:
+      SPARK_DAEMON_MEMORY: 256m
+    depends_on:
+      - spark-master
+    networks:
+      - kafka_default
+
+networks:
+  kafka_default:
+    external: true
