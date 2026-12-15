@@ -1,0 +1,23 @@
+
+{
+  "workloads": {
+    "DS-W1": {
+      "station_count": 100,
+      "duration_seconds": 60,
+      "message_rate": 20,
+      "total_messages": 1200
+    },
+    "DS-W2": {
+      "station_count": 500,
+      "duration_seconds": 60,
+      "message_rate": 100,
+      "total_messages": 6000
+    },
+    "DS-W3": {
+      "station_count": 1000,
+      "duration_seconds": 60,
+      "message_rate": 300,
+      "total_messages": 18000
+    }
+  }
+}
