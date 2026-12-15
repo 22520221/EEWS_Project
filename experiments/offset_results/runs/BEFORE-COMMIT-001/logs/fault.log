@@ -1,0 +1,21 @@
+archiver-1  | Fault mode: before_commit
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | Bootstrap servers: broker:19092
+archiver-1  | Input topic: offset_test_seismic_raw
+archiver-1  | Output topic: offset_test_archive_events
+archiver-1  | Consumer group: offset_test_archiver_group
+archiver-1  | Auto offset reset: earliest
+archiver-1  | /app/consumer.py:158: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:230: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: offset_test_seismic_raw
+archiver-1  | Topic dau ra: offset_test_archive_events
+archiver-1  | Archived: AE06F5BD-000001 | Station: STA001 | Amplitude: 0.785709
+archiver-1  | Saved to: /data/seismic/2026-12-15_4dacb8b43d32.jsonl
+archiver-1  | Archived: AE06F5BD-000002 | Station: STA004 | Amplitude: 0.0703
+archiver-1  | Saved to: /data/seismic/2026-12-15_4dacb8b43d32.jsonl
+archiver-1  | Archived: AE06F5BD-000003 | Station: STA003 | Amplitude: 0.808131
+archiver-1  | Saved to: /data/seismic/2026-12-15_4dacb8b43d32.jsonl
+archiver-1  | FAULT_INJECTED | Stage: before_commit | Run ID: AE06F5BD | Event ID: AE06F5BD-000004 | Exit code: 99

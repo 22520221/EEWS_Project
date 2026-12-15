@@ -1,0 +1,104 @@
+{
+    "schema_version": "1.0",
+    "identity": {
+        "scenario_id": "BEFORE-COMMIT",
+        "test_id": "BEFORE-COMMIT-001",
+        "run_id": "AE06F5BD"
+    },
+    "description": "Archiver failure after storage and confirmation but before offset commit",
+    "execution": {
+        "status": "COMPLETED",
+        "created_at": "2026-12-15T03:14:51.075711+00:00",
+        "started_at": null,
+        "finished_at": null,
+        "git_commit": null,
+        "error": null
+    },
+    "workload": {
+        "message_count": 30,
+        "messages_per_second": 20,
+        "data_mode": "waveform",
+        "seed": 42,
+        "sampling_rate": 100,
+        "window_seconds": 10,
+        "partition_strategy": "round_robin"
+    },
+    "kafka": {
+        "bootstrap_servers": "localhost:9092",
+        "container_bootstrap_servers": "broker:19092",
+        "topics": {
+            "seismic_raw": "offset_test_seismic_raw",
+            "p_wave_results": "offset_test_p_wave_results",
+            "archive_events": "offset_test_archive_events",
+            "alerts": "offset_test_alerts"
+        },
+        "partitions": {
+            "seismic_raw": 3,
+            "p_wave_results": 3,
+            "archive_events": 1,
+            "alerts": 1
+        },
+        "consumer_groups": {
+            "detector": "offset_test_detector_group",
+            "archiver": "offset_test_archiver_group",
+            "dss": "offset_test_dss_group"
+        },
+        "auto_offset_reset": "earliest",
+        "enable_auto_commit": false
+    },
+    "processing": {
+        "compose_project": "eews-offset-test",
+        "compose_file": "services/compose.offset-test.yaml",
+        "detector_replicas": 1,
+        "archiver_replicas": 1,
+        "dss_replicas": 1,
+        "processing_mode": "sequential",
+        "process_workers": 0,
+        "batch_size": 32,
+        "poll_timeout_ms": 100,
+        "process_start_method": "spawn"
+    },
+    "failure_injection": {
+        "enabled": true,
+        "target_service": "archiver",
+        "failure_point": "before_commit",
+        "trigger_sequence": 4,
+        "trigger_event_id": "AE06F5BD-000004",
+        "failure_action": "process_exit_99",
+        "recovery_action": "recreate_with_fault_disabled"
+    },
+    "storage": {
+        "live_directory": "experiments/offset_results/storage",
+        "container_directory": "/data/seismic",
+        "format": "jsonl",
+        "preserve_existing_files": true
+    },
+    "expected_results": {
+        "seismic_raw_events": 30,
+        "p_wave_results": 30,
+        "archived_events": 30,
+        "archive_confirmations": 30,
+        "alerts": 15,
+        "expected_events_file": "expected/events.csv",
+        "expected_payloads_file": "expected/events.jsonl"
+    },
+    "validation": {
+        "status": "PARTIAL_PASS",
+        "require_complete_events": true,
+        "allow_duplicate_events": false,
+        "allow_unexpected_events": false,
+        "allow_invalid_records": false,
+        "require_payload_match": true,
+        "minimum_completeness_percent": 100.0
+    },
+    "evidence": {
+        "expected_directory": "expected",
+        "actual_directory": "actual",
+        "snapshots_directory": "snapshots",
+        "logs_directory": "logs",
+        "reports_directory": "reports",
+        "summary_file": "reports/summary.csv",
+        "validation_file": "reports/validation.json",
+        "validation_log": "reports/validation.log"
+    }
+}

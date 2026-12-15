@@ -1,0 +1,68 @@
+archiver-1  | Fault mode: none
+archiver-1  | Dang khoi tao Archiver...
+archiver-1  | Bootstrap servers: broker:19092
+archiver-1  | Input topic: offset_test_seismic_raw
+archiver-1  | Output topic: offset_test_archive_events
+archiver-1  | Consumer group: offset_test_archiver_group
+archiver-1  | Auto offset reset: earliest
+archiver-1  | /app/consumer.py:158: DeprecationWarning: value_deserializer does not implement kafka.serializer.Deserializer
+archiver-1  |   consumer = KafkaConsumer(
+archiver-1  | /app/consumer.py:230: DeprecationWarning: value_serializer does not implement kafka.serializer.Serializer
+archiver-1  |   main()
+archiver-1  | Archiver da ket noi Kafka!
+archiver-1  | Dang theo doi topic: offset_test_seismic_raw
+archiver-1  | Topic dau ra: offset_test_archive_events
+archiver-1  | Archived: AE06F5BD-000006 | Station: STA005 | Amplitude: 0.077008
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000009 | Station: STA002 | Amplitude: 0.802702
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000012 | Station: STA002 | Amplitude: 0.070363
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000015 | Station: STA001 | Amplitude: 0.804247
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000018 | Station: STA003 | Amplitude: 0.062728
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000021 | Station: STA004 | Amplitude: 0.810372
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000024 | Station: STA001 | Amplitude: 0.068129
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000027 | Station: STA001 | Amplitude: 0.816049
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000030 | Station: STA001 | Amplitude: 0.070222
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000004 | Station: STA001 | Amplitude: 0.065891
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000007 | Station: STA001 | Amplitude: 0.810177
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000010 | Station: STA003 | Amplitude: 0.066224
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000013 | Station: STA001 | Amplitude: 0.783818
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000016 | Station: STA005 | Amplitude: 0.069351
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000019 | Station: STA004 | Amplitude: 0.80016
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000022 | Station: STA004 | Amplitude: 0.07791
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000025 | Station: STA001 | Amplitude: 0.831883
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000028 | Station: STA001 | Amplitude: 0.05834
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000005 | Station: STA003 | Amplitude: 0.785031
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000008 | Station: STA004 | Amplitude: 0.071531
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000011 | Station: STA005 | Amplitude: 0.795125
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000014 | Station: STA005 | Amplitude: 0.065336
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000017 | Station: STA002 | Amplitude: 0.81771
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000020 | Station: STA005 | Amplitude: 0.061727
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000023 | Station: STA004 | Amplitude: 0.805455
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000026 | Station: STA004 | Amplitude: 0.063309
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
+archiver-1  | Archived: AE06F5BD-000029 | Station: STA003 | Amplitude: 0.804553
+archiver-1  | Saved to: /data/seismic/2026-12-15_b01d54286901.jsonl
