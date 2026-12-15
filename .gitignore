@@ -83,3 +83,13 @@ build/
 dist/
 
 /experiments/offset_results/statistics/
+
+# GEOFON collected data
+data_provider/data/geofon/
+
+# Generated test reports
+data_provider/tests/reports/
+
+# Python cache
+__pycache__/
+*.pyc
