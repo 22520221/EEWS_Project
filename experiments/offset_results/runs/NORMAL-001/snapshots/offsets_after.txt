@@ -1,0 +1,15 @@
+
+GROUP                      TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+offset_test_archiver_group offset_test_seismic_raw 0          10              10              0               kafka-python-3.0.13-88e66770-ff10-4ff5-b3a2-4d1fcd544dfc /172.18.0.8     kafka-python-3.0.13
+offset_test_archiver_group offset_test_seismic_raw 1          10              10              0               kafka-python-3.0.13-88e66770-ff10-4ff5-b3a2-4d1fcd544dfc /172.18.0.8     kafka-python-3.0.13
+offset_test_archiver_group offset_test_seismic_raw 2          10              10              0               kafka-python-3.0.13-88e66770-ff10-4ff5-b3a2-4d1fcd544dfc /172.18.0.8     kafka-python-3.0.13
+
+GROUP                      TOPIC                   PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+offset_test_detector_group offset_test_seismic_raw 0          10              10              0               kafka-python-3.0.13-f9e0b7cb-0daa-43f3-8bec-783ed49d67ca /172.18.0.6     kafka-python-3.0.13
+offset_test_detector_group offset_test_seismic_raw 1          10              10              0               kafka-python-3.0.13-f9e0b7cb-0daa-43f3-8bec-783ed49d67ca /172.18.0.6     kafka-python-3.0.13
+offset_test_detector_group offset_test_seismic_raw 2          10              10              0               kafka-python-3.0.13-f9e0b7cb-0daa-43f3-8bec-783ed49d67ca /172.18.0.6     kafka-python-3.0.13
+
+GROUP                 TOPIC                      PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                              HOST            CLIENT-ID
+offset_test_dss_group offset_test_p_wave_results 0          11              11              0               kafka-python-3.0.13-c4e3b1b2-e638-43a2-89ca-5194441b04a5 /172.18.0.7     kafka-python-3.0.13
+offset_test_dss_group offset_test_p_wave_results 1          10              10              0               kafka-python-3.0.13-c4e3b1b2-e638-43a2-89ca-5194441b04a5 /172.18.0.7     kafka-python-3.0.13
+offset_test_dss_group offset_test_p_wave_results 2          9               9               0               kafka-python-3.0.13-c4e3b1b2-e638-43a2-89ca-5194441b04a5 /172.18.0.7     kafka-python-3.0.13

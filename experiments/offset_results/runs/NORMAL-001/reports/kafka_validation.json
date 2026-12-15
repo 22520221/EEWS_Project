@@ -1,0 +1,58 @@
+{
+  "test_id": "NORMAL-001",
+  "expected_records": 30,
+  "expected_positive_signals": 15,
+  "raw_records": 30,
+  "detector_records": 30,
+  "archive_confirmations": 30,
+  "alert_records": 15,
+  "checks": [
+    {
+      "check": "Raw identity",
+      "status": "PASS"
+    },
+    {
+      "check": "Detector identity",
+      "status": "PASS"
+    },
+    {
+      "check": "Archive identity",
+      "status": "PASS"
+    },
+    {
+      "check": "Alerts identity",
+      "status": "PASS"
+    },
+    {
+      "check": "Raw payload hash",
+      "status": "PASS"
+    },
+    {
+      "check": "Detector shared payload",
+      "status": "PASS"
+    },
+    {
+      "check": "Archive shared payload",
+      "status": "PASS"
+    },
+    {
+      "check": "Alerts shared payload",
+      "status": "PASS"
+    },
+    {
+      "check": "P-wave detection against synthetic labels",
+      "status": "PASS"
+    },
+    {
+      "check": "Archive confirmation status",
+      "status": "PASS"
+    },
+    {
+      "check": "Alert validity",
+      "status": "PASS"
+    }
+  ],
+  "passed": 11,
+  "total_checks": 11,
+  "status": "PASS"
+}
