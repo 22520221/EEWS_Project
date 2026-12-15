@@ -81,3 +81,5 @@ desktop.ini
 # ==========================================
 build/
 dist/
+
+/experiments/offset_results/statistics/

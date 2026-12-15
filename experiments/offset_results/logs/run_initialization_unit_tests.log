@@ -1,0 +1,21 @@
+test_01_directory_structure (test_init_offset_test_run.TestOffsetRunInitialization.test_01_directory_structure) ... ok
+test_02_identity_consistency (test_init_offset_test_run.TestOffsetRunInitialization.test_02_identity_consistency) ... ok
+test_03_initial_status (test_init_offset_test_run.TestOffsetRunInitialization.test_03_initial_status) ... ok
+test_04_csv_headers (test_init_offset_test_run.TestOffsetRunInitialization.test_04_csv_headers) ... ok
+test_05_independent_validation_sources (test_init_offset_test_run.TestOffsetRunInitialization.test_05_independent_validation_sources) ... ok
+test_06_sequential_runs (test_init_offset_test_run.TestOffsetRunInitialization.test_06_sequential_runs) ... ok
+test_07_preserve_existing_evidence (test_init_offset_test_run.TestOffsetRunInitialization.test_07_preserve_existing_evidence) ... ok
+test_08_prevent_overwrite (test_init_offset_test_run.TestOffsetRunInitialization.test_08_prevent_overwrite) ... ok
+test_09_invalid_scenario_ids (test_init_offset_test_run.TestOffsetRunInitialization.test_09_invalid_scenario_ids) ... ok
+test_10_test_id_limit (test_init_offset_test_run.TestOffsetRunInitialization.test_10_test_id_limit) ... ok
+test_11_duplicate_existing_run_ids (test_init_offset_test_run.TestOffsetRunInitialization.test_11_duplicate_existing_run_ids) ... ok
+test_12_retry_run_id_collision (test_init_offset_test_run.TestOffsetRunInitialization.test_12_retry_run_id_collision) ... ok
+test_13_missing_template (test_init_offset_test_run.TestOffsetRunInitialization.test_13_missing_template) ... ok
+test_14_invalid_json_template (test_init_offset_test_run.TestOffsetRunInitialization.test_14_invalid_json_template) ... ok
+test_15_invalid_csv_template (test_init_offset_test_run.TestOffsetRunInitialization.test_15_invalid_csv_template) ... ok
+test_16_cleanup_after_write_failure (test_init_offset_test_run.TestOffsetRunInitialization.test_16_cleanup_after_write_failure) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.789s
+
+OK

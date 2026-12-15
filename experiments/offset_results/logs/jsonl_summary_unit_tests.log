@@ -1,0 +1,25 @@
+test_changed_storage_file (test_summarize_jsonl_validation.TestSummaryValidation.test_changed_storage_file) ... ok
+test_duplicate_snapshot_path (test_summarize_jsonl_validation.TestSummaryValidation.test_duplicate_snapshot_path) ... ok
+test_duplicate_unit_test (test_summarize_jsonl_validation.TestSummaryValidation.test_duplicate_unit_test) ... ok
+test_failed_unit_test_log (test_summarize_jsonl_validation.TestSummaryValidation.test_failed_unit_test_log) ... ok
+test_invalid_historical_inventory (test_summarize_jsonl_validation.TestSummaryValidation.test_invalid_historical_inventory) ... ok
+test_invalid_snapshot_hash (test_summarize_jsonl_validation.TestSummaryValidation.test_invalid_snapshot_hash) ... ok
+test_invalid_test_groups (test_summarize_jsonl_validation.TestSummaryValidation.test_invalid_test_groups) ... ok
+test_missing_implementation_files (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_implementation_files) ... ok
+test_missing_snapshot (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_snapshot) ... ok
+test_missing_specification_section (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_specification_section) ... ok
+test_missing_storage_file (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_storage_file) ... ok
+test_missing_unit_test (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_unit_test) ... ok
+test_missing_unit_test_log (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_unit_test_log) ... ok
+test_missing_validation_rule (test_summarize_jsonl_validation.TestSummaryValidation.test_missing_validation_rule) ... ok
+test_modified_snapshot (test_summarize_jsonl_validation.TestSummaryValidation.test_modified_snapshot) ... ok
+test_nonempty_test_storage (test_summarize_jsonl_validation.TestSummaryValidation.test_nonempty_test_storage) ... ok
+test_overall_fail (test_summarize_jsonl_validation.TestSummaryValidation.test_overall_fail) ... ok
+test_overall_pass (test_summarize_jsonl_validation.TestSummaryValidation.test_overall_pass) ... ok
+test_unexpected_storage_file (test_summarize_jsonl_validation.TestSummaryValidation.test_unexpected_storage_file) ... ok
+test_valid_unit_test_log (test_summarize_jsonl_validation.TestSummaryValidation.test_valid_unit_test_log) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.233s
+
+OK

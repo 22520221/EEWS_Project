@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "source": "storage_events",
+  "run_id": "A7F29C10",
+  "validation_scope": "identity_and_schema_only",
+  "expected_records": 5,
+  "actual_records": 6,
+  "unique_event_ids": 5,
+  "matched_event_ids": 4,
+  "missing_event_ids": 1,
+  "duplicate_event_ids": 1,
+  "duplicate_records": 1,
+  "unexpected_event_ids": 1,
+  "invalid_records": 1,
+  "records_without_event_id": 0,
+  "schema_valid_expected_event_ids": 3,
+  "completeness_percent": 80.0,
+  "message_loss_percent": 20.0,
+  "schema_valid_completeness_percent": 60.0,
+  "payload_mismatch_records": null,
+  "valid_expected_event_ids": null,
+  "valid_completeness_percent": null,
+  "scan_complete": true,
+  "identity_schema_status": "FAIL",
+  "details": {
+    "missing_ids": [
+      "A7F29C10-000003"
+    ],
+    "duplicate_ids": {
+      "A7F29C10-000002": 2
+    },
+    "unexpected_ids": [
+      "A7F29C10-000006"
+    ],
+    "invalid_event_id_counts": {
+      "A7F29C10-000004": 1
+    }
+  },
+  "diagnostics": {
+    "unattributed_invalid_records": 0,
+    "excluded_other_run_records": 1,
+    "file_error_count": 0,
+    "error_rule_counts": {
+      "N01": 1
+    },
+    "file_error_rule_counts": {}
+  }
+}

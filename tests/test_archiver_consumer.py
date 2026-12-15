@@ -18,9 +18,11 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 
 ARCHIVER_DIR = ROOT_DIR / "services" / "archiver"
 
+sys.path.insert(0, str(ROOT_DIR))
 sys.path.insert(0, str(ARCHIVER_DIR))
 
-import consumer as archiver_consumer
+from services.archiver import consumer as archiver_consumer
+
 import storage_writer
 
 from archiver import (

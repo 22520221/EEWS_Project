@@ -16,9 +16,10 @@ ROOT_DIR = Path(__file__).resolve().parents[1]
 
 DSS_DIR = ROOT_DIR / "services" / "dss"
 
+sys.path.insert(0, str(ROOT_DIR))
 sys.path.insert(0, str(DSS_DIR))
 
-import consumer as dss_consumer
+from services.dss import consumer as dss_consumer
 
 from decision import make_decision
 

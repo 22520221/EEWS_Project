@@ -1,0 +1,13 @@
+check_id,check_name,status,details
+C01,Unit Test Log,PASS,Log size: 14021 bytes
+C02,Unit Test Count,PASS,Passed tests: 120; Unique tests: 120; Expected: 120
+C03,Unit Test Groups,PASS,TestArchiveSchema=12; TestFileDiscovery=8; TestFixtures=6; TestJSONLReader=12; TestJSONParser=12; TestNumericValidation=12; TestRecordDiagnostics=12; TestRecordIdentity=16; TestStorageValidation=16; TestWaveformValidation=14
+C04,Validation Specification,PASS,Main sections: 18; Expected: 18
+C05,Validation Rules,PASS,Rules: 38; Expected: 38; Missing: []; Unexpected: []
+C06,Snapshot Inventory,PASS,Snapshots: 7; Expected: 7
+C07,Snapshot Consistency,PASS,Matching snapshots: 7/7
+C08,Protected File Inventory,PASS,Protected files: 8; JSONL: 5; TXT: 3
+C09,Current Main Storage,PASS,Files: 8; Missing: []; Unexpected: []; Changed: []
+C10,Historical JSONL Inventory,PASS,JSONL files: 5; Lines: 277; Bytes: 2996883
+C11,Test Storage Preservation,PASS,Test storage files: 0
+C12,Required Implementation Files,PASS,Required files: 2; Missing or empty: []

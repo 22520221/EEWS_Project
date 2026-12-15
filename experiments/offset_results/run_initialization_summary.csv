@@ -1,0 +1,11 @@
+check_id,check_name,status,details
+C01,Unit tests,PASS,16/16 unit tests passed
+C02,Run structure,PASS,"2 runs, 5 directories and 4 files each"
+C03,Unique identities,PASS,2 unique Test IDs and Run IDs
+C04,Manifest consistency,PASS,2 manifests match initialization configuration
+C05,Validation reports,PASS,"2 reports, 5 sources each, NOT_RUN"
+C06,CSV templates,PASS,"16 and 19 columns, no data rows"
+C07,Previous run preservation,PASS,"4 files, snapshots identical"
+C08,Main storage preservation,PASS,"8 files, snapshots identical"
+C09,Test storage preservation,PASS,"0 files, snapshots identical"
+C10,Git ignore rules,PASS,3 ignored and 4 non-ignored paths

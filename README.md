@@ -1,8 +1,8 @@
-\# EEWS Big Data – Earthquake Early Warning System
+# EEWS Big Data – Earthquake Early Warning System
 
 
 
-\## 1. Giới thiệu
+## 1. Giới thiệu
 
 
 
@@ -16,27 +16,27 @@ Dự án tập trung nghiên cứu khả năng xử lý dữ liệu địa chấ
 
 
 
-\## 2. Mục tiêu nghiên cứu
+## 2. Mục tiêu nghiên cứu
 
 
 
-\- Xây dựng kiến trúc Asynchronous Event-Driven Pipeline.
+- Xây dựng kiến trúc Asynchronous Event-Driven Pipeline.
 
-\- Tách biệt các module xử lý thông qua Apache Kafka.
+- Tách biệt các module xử lý thông qua Apache Kafka.
 
-\- Triển khai Multi-container Scaling cho P-Wave Detector và Archiver.
+- Triển khai Multi-container Scaling cho P-Wave Detector và Archiver.
 
-\- Tích hợp Python Multiprocessing cho các tác vụ tính toán.
+- Tích hợp Python Multiprocessing cho các tác vụ tính toán.
 
-\- Đánh giá hiệu năng thông qua Throughput, Latency, Consumer Lag, CPU và Memory.
+- Đánh giá hiệu năng thông qua Throughput, Latency, Consumer Lag, CPU và Memory.
 
-\- Kiểm soát Kafka Offset, khả năng phục hồi và tính đầy đủ của dữ liệu.
+- Kiểm soát Kafka Offset, khả năng phục hồi và tính đầy đủ của dữ liệu.
 
-\- So sánh hiệu quả giữa các cấu hình xử lý tuần tự và xử lý song song.
+- So sánh hiệu quả giữa các cấu hình xử lý tuần tự và xử lý song song.
 
 
 
-\## 3. Công nghệ sử dụng
+## 3. Công nghệ sử dụng
 
 
 
@@ -70,7 +70,7 @@ Dự án tập trung nghiên cứu khả năng xử lý dữ liệu địa chấ
 
 
 
-\## 4. Kiến trúc hệ thống
+## 4. Kiến trúc hệ thống
 
 
 
@@ -78,69 +78,69 @@ Hệ thống bao gồm bốn module độc lập:
 
 
 
-\### 4.1. Data Provider
+### 4.1. Data Provider
 
 
 
-\- Sinh dữ liệu địa chấn mô phỏng.
+- Sinh dữ liệu địa chấn mô phỏng.
 
-\- Hỗ trợ dữ liệu biên độ và dữ liệu dạng sóng.
+- Hỗ trợ dữ liệu biên độ và dữ liệu dạng sóng.
 
-\- Điều chỉnh tốc độ gửi dữ liệu theo các Workload W1–W4.
+- Điều chỉnh tốc độ gửi dữ liệu theo các Workload W1–W4.
 
-\- Gửi dữ liệu vào Kafka Topic seismic\_raw.
-
-
-
-\### 4.2. P-Wave Detector
+- Gửi dữ liệu vào Kafka Topic seismic_raw.
 
 
 
-\- Tiếp nhận dữ liệu từ seismic\_raw.
-
-\- Phát hiện tín hiệu P-wave bằng phương pháp Amplitude Threshold hoặc Classic STA/LTA.
-
-\- Hỗ trợ xử lý theo Batch.
-
-\- Hỗ trợ chế độ Sequential và Multiprocessing.
-
-\- Gửi kết quả vào p\_wave\_results.
-
-\- Hỗ trợ mở rộng số lượng Container thông qua Kafka Consumer Group.
+### 4.2. P-Wave Detector
 
 
 
-\### 4.3. Archiver
+- Tiếp nhận dữ liệu từ seismic_raw.
+
+- Phát hiện tín hiệu P-wave bằng phương pháp Amplitude Threshold hoặc Classic STA/LTA.
+
+- Hỗ trợ xử lý theo Batch.
+
+- Hỗ trợ chế độ Sequential và Multiprocessing.
+
+- Gửi kết quả vào p_wave_results.
+
+- Hỗ trợ mở rộng số lượng Container thông qua Kafka Consumer Group.
 
 
 
-\- Tiếp nhận dữ liệu địa chấn từ seismic\_raw.
-
-\- Kiểm tra và chuẩn hóa dữ liệu.
-
-\- Lưu trữ dữ liệu dưới định dạng JSONL.
-
-\- Gửi thông tin xác nhận lưu trữ vào archive\_events.
-
-\- Hỗ trợ nhiều Container xử lý song song.
+### 4.3. Archiver
 
 
 
-\### 4.4. Decision Support System (DSS)
+- Tiếp nhận dữ liệu địa chấn từ seismic_raw.
+
+- Kiểm tra và chuẩn hóa dữ liệu.
+
+- Lưu trữ dữ liệu dưới định dạng JSONL.
+
+- Gửi thông tin xác nhận lưu trữ vào archive_events.
+
+- Hỗ trợ nhiều Container xử lý song song.
 
 
 
-\- Tiếp nhận kết quả từ p\_wave\_results.
-
-\- Áp dụng cơ chế ra quyết định dựa trên luật.
-
-\- Phân loại kết quả thành NORMAL, LOW, MEDIUM và HIGH.
-
-\- Gửi sự kiện cảnh báo vào alerts khi phát hiện tín hiệu P-wave.
+### 4.4. Decision Support System (DSS)
 
 
 
-\## 5. Kafka Topics
+- Tiếp nhận kết quả từ p_wave_results.
+
+- Áp dụng cơ chế ra quyết định dựa trên luật.
+
+- Phân loại kết quả thành NORMAL, LOW, MEDIUM và HIGH.
+
+- Gửi sự kiện cảnh báo vào alerts khi phát hiện tín hiệu P-wave.
+
+
+
+## 5. Kafka Topics
 
 
 
@@ -148,11 +148,11 @@ Hệ thống bao gồm bốn module độc lập:
 
 |---|---:|---|
 
-| seismic\_raw | 3 | Dữ liệu địa chấn đầu vào |
+| seismic_raw | 3 | Dữ liệu địa chấn đầu vào |
 
-| p\_wave\_results | 3 | Kết quả phát hiện P-wave |
+| p_wave_results | 3 | Kết quả phát hiện P-wave |
 
-| archive\_events | 1 | Xác nhận lưu trữ dữ liệu |
+| archive_events | 1 | Xác nhận lưu trữ dữ liệu |
 
 | alerts | 1 | Sự kiện cảnh báo |
 
@@ -162,7 +162,7 @@ P-Wave Detector và Archiver sử dụng Consumer Group độc lập để mỗi
 
 
 
-\## 6. Các kịch bản thực nghiệm
+## 6. Các kịch bản thực nghiệm
 
 
 
@@ -184,81 +184,81 @@ Các chỉ số đánh giá:
 
 
 
-\- Throughput.
+- Throughput.
 
-\- Average Latency.
+- Average Latency.
 
-\- P95 Latency.
+- P95 Latency.
 
-\- Message Loss Rate.
+- Message Loss Rate.
 
-\- Duplicate Message Rate.
+- Duplicate Message Rate.
 
-\- Consumer Lag.
+- Consumer Lag.
 
-\- CPU Usage.
+- CPU Usage.
 
-\- Memory Usage.
+- Memory Usage.
 
-\- Speedup.
-
-
-
-\## 7. Các kết quả đã đạt được
+- Speedup.
 
 
 
-\### 7.1. Baseline Kafka
+## 7. Các kết quả đã đạt được
 
 
 
-\- Hoàn thành thực nghiệm các Workload W1–W4.
-
-\- Thu thập và tổng hợp kết quả Throughput, Latency và tài nguyên.
-
-\- Xây dựng các biểu đồ phục vụ phân tích hiệu năng.
+### 7.1. Baseline Kafka
 
 
 
-\### 7.2. Asynchronous Event-Driven Pipeline
+- Hoàn thành thực nghiệm các Workload W1–W4.
+
+- Thu thập và tổng hợp kết quả Throughput, Latency và tài nguyên.
+
+- Xây dựng các biểu đồ phục vụ phân tích hiệu năng.
 
 
 
-\- Xây dựng các module xử lý độc lập.
-
-\- Chuẩn hóa cấu trúc dữ liệu JSON.
-
-\- Tích hợp Kafka Producer và Consumer.
-
-\- Kiểm thử luồng xử lý giữa các module.
+### 7.2. Asynchronous Event-Driven Pipeline
 
 
 
-\### 7.3. Multi-container Scaling
+- Xây dựng các module xử lý độc lập.
+
+- Chuẩn hóa cấu trúc dữ liệu JSON.
+
+- Tích hợp Kafka Producer và Consumer.
+
+- Kiểm thử luồng xử lý giữa các module.
 
 
 
-\- Container hóa Detector, Archiver và DSS.
-
-\- Kiểm thử mở rộng Detector và Archiver với nhiều Container.
-
-\- Kiểm tra phân phối dữ liệu giữa các Consumer.
-
-\- Kiểm tra kết quả xử lý trong các kịch bản mở rộng và thu hẹp Container.
+### 7.3. Multi-container Scaling
 
 
 
-\### 7.4. Python Multiprocessing
+- Container hóa Detector, Archiver và DSS.
+
+- Kiểm thử mở rộng Detector và Archiver với nhiều Container.
+
+- Kiểm tra phân phối dữ liệu giữa các Consumer.
+
+- Kiểm tra kết quả xử lý trong các kịch bản mở rộng và thu hẹp Container.
 
 
 
-\- Tích hợp ProcessPoolExecutor.
+### 7.4. Python Multiprocessing
 
-\- Hỗ trợ cấu hình số lượng Worker.
 
-\- Kiểm thử xử lý theo Batch.
 
-\- So sánh Sequential, Multiprocessing 2 Worker và Multiprocessing 4 Worker.
+- Tích hợp ProcessPoolExecutor.
+
+- Hỗ trợ cấu hình số lượng Worker.
+
+- Kiểm thử xử lý theo Batch.
+
+- So sánh Sequential, Multiprocessing 2 Worker và Multiprocessing 4 Worker.
 
 
 
@@ -270,75 +270,75 @@ Chế độ Sequential được giữ làm cấu hình mặc định trong giai 
 
 
 
-\### 7.5. Kafka Offset và tính tương thích ngược
+### 7.5. Kafka Offset và tính tương thích ngược
 
 
 
-\- Cấu hình linh hoạt Input Topic, Output Topic và Consumer Group.
+- Cấu hình linh hoạt Input Topic, Output Topic và Consumer Group.
 
-\- Hỗ trợ cấu hình Auto Offset Reset.
+- Hỗ trợ cấu hình Auto Offset Reset.
 
-\- Duy trì cơ chế Manual Offset Commit.
+- Duy trì cơ chế Manual Offset Commit.
 
-\- Hoàn thành 38 Unit Test hồi quy.
+- Hoàn thành 38 Unit Test hồi quy.
 
-\- Hoàn thành 24 trường hợp kiểm tra cấu hình.
+- Hoàn thành 24 trường hợp kiểm tra cấu hình.
 
-\- Hoàn thành 14 nhóm kiểm tra tổng hợp tính tương thích ngược.
+- Hoàn thành 14 nhóm kiểm tra tổng hợp tính tương thích ngược.
 
-\- Xác nhận Committed Offset của hệ thống chính không thay đổi trong quá trình chuẩn bị kiểm thử.
-
-
-
-\## 8. Cấu trúc thư mục
+- Xác nhận Committed Offset của hệ thống chính không thay đổi trong quá trình chuẩn bị kiểm thử.
 
 
 
-&#x20;   EEWS\_BigData/
-
-&#x20;   ├── data\_provider/
-
-&#x20;   │   ├── config/
-
-&#x20;   │   ├── producer.py
-
-&#x20;   │   └── signal\_generator.py
-
-&#x20;   ├── kafka/
-
-&#x20;   │   └── compose.yaml
-
-&#x20;   ├── services/
-
-&#x20;   │   ├── compose.yaml
-
-&#x20;   │   ├── p\_wave\_detector/
-
-&#x20;   │   ├── archiver/
-
-&#x20;   │   └── dss/
-
-&#x20;   ├── experiments/
-
-&#x20;   │   ├── results/
-
-&#x20;   │   ├── scaling\_results/
-
-&#x20;   │   ├── offset\_results/
-
-&#x20;   │   └── Experiment scripts
-
-&#x20;   ├── tests/
-
-&#x20;   ├── .gitignore
-
-&#x20;   ├── requirements.txt
-
-&#x20;   └── README.md
+## 8. Cấu trúc thư mục
 
 
 
-\## 9. Cài đặt môi trường
+    EEWS_BigData/
+
+    ├── data_provider/
+
+    │   ├── config/
+
+    │   ├── producer.py
+
+    │   └── signal_generator.py
+
+    ├── kafka/
+
+    │   └── compose.yaml
+
+    ├── services/
+
+    │   ├── compose.yaml
+
+    │   ├── p_wave_detector/
+
+    │   ├── archiver/
+
+    │   └── dss/
+
+    ├── experiments/
+
+    │   ├── results/
+
+    │   ├── scaling_results/
+
+    │   ├── offset_results/
+
+    │   └── Experiment scripts
+
+    ├── tests/
+
+    ├── .gitignore
+
+    ├── requirements.txt
+
+    └── README.md
+
+
+
+## 9. Cài đặt môi trường
 
 
 
@@ -346,13 +346,13 @@ Yêu cầu:
 
 
 
-\- Python 3.13.
+- Python 3.13.
 
-\- Docker Desktop.
+- Docker Desktop.
 
-\- Docker Compose.
+- Docker Compose.
 
-\- Git.
+- Git.
 
 
 
@@ -360,15 +360,15 @@ Tạo môi trường Python trên Windows:
 
 
 
-&#x20;   python -m venv .venv
+    python -m venv .venv
 
-&#x20;   .venv\\Scripts\\activate
+    .venv\Scripts\activate
 
-&#x20;   python -m pip install -r requirements.txt
+    python -m pip install -r requirements.txt
 
 
 
-\## 10. Khởi chạy hệ thống
+## 10. Khởi chạy hệ thống
 
 
 
@@ -376,7 +376,7 @@ Khởi động Kafka:
 
 
 
-&#x20;   docker compose -f kafka/compose.yaml up -d
+    docker compose -f kafka/compose.yaml up -d
 
 
 
@@ -384,7 +384,7 @@ Kiểm tra Kafka:
 
 
 
-&#x20;   docker ps
+    docker ps
 
 
 
@@ -396,7 +396,7 @@ Khởi động các module:
 
 
 
-&#x20;   docker compose -f services/compose.yaml up -d --build
+    docker compose -f services/compose.yaml up -d --build
 
 
 
@@ -404,11 +404,11 @@ Kiểm tra trạng thái:
 
 
 
-&#x20;   docker compose -f services/compose.yaml ps
+    docker compose -f services/compose.yaml ps
 
 
 
-\## 11. Thực nghiệm
+## 11. Thực nghiệm
 
 
 
@@ -416,7 +416,7 @@ Ví dụ chạy Workload W1 với dữ liệu biên độ:
 
 
 
-&#x20;   python data\_provider/producer.py --workload W1 --mode amplitude
+    python data_provider/producer.py --workload W1 --mode amplitude
 
 
 
@@ -424,7 +424,7 @@ Ví dụ chạy Workload W1 với dữ liệu dạng sóng:
 
 
 
-&#x20;   python data\_provider/producer.py --workload W1 --mode waveform
+    python data_provider/producer.py --workload W1 --mode waveform
 
 
 
@@ -432,7 +432,7 @@ Kiểm thử cấu hình Consumer:
 
 
 
-&#x20;   python tests/test\_consumer\_configuration.py
+    python tests/test_consumer_configuration.py
 
 
 
@@ -440,7 +440,7 @@ Tổng hợp kết quả Multiprocessing đã lưu:
 
 
 
-&#x20;   python experiments/summarize\_multiprocessing.py
+    python experiments/summarize_multiprocessing.py
 
 
 
@@ -448,7 +448,7 @@ Tổng hợp minh chứng tính tương thích ngược:
 
 
 
-&#x20;   python experiments/summarize\_backward\_compatibility.py
+    python experiments/summarize_backward_compatibility.py
 
 
 
@@ -456,7 +456,7 @@ Các chương trình tổng hợp sử dụng kết quả thực nghiệm đã �
 
 
 
-\## 12. Tiến độ phát triển
+## 12. Tiến độ phát triển
 
 
 
@@ -488,27 +488,27 @@ Các chương trình tổng hợp sử dụng kết quả thực nghiệm đã �
 
 
 
-\## 13. Giới hạn hiện tại
+## 13. Giới hạn hiện tại
 
 
 
-\- Dữ liệu địa chấn được sinh bằng mô phỏng.
+- Dữ liệu địa chấn được sinh bằng mô phỏng.
 
-\- Kafka sử dụng một Broker, chưa có khả năng dự phòng đa Broker.
+- Kafka sử dụng một Broker, chưa có khả năng dự phòng đa Broker.
 
-\- Chưa chứng minh cơ chế Exactly-once Delivery.
+- Chưa chứng minh cơ chế Exactly-once Delivery.
 
-\- Chưa hoàn thành kiểm thử mất dữ liệu và trùng lặp dữ liệu khi xảy ra sự cố.
+- Chưa hoàn thành kiểm thử mất dữ liệu và trùng lặp dữ liệu khi xảy ra sự cố.
 
-\- Chưa chứng minh Multiprocessing mang lại Speedup trong điều kiện thực nghiệm hiện tại.
+- Chưa chứng minh Multiprocessing mang lại Speedup trong điều kiện thực nghiệm hiện tại.
 
-\- Chưa xác nhận mục tiêu độ trễ End-to-End trong mọi kịch bản tải.
+- Chưa xác nhận mục tiêu độ trễ End-to-End trong mọi kịch bản tải.
 
-\- Các kết quả kiểm thử chức năng không đồng nghĩa với khả năng vận hành trong hệ thống cảnh báo động đất thực tế.
+- Các kết quả kiểm thử chức năng không đồng nghĩa với khả năng vận hành trong hệ thống cảnh báo động đất thực tế.
 
 
 
-\## 14. Quản lý mã nguồn
+## 14. Quản lý mã nguồn
 
 
 
@@ -836,3 +836,193 @@ The main and testing environments continue to share the same Kafka broker and Do
 ### Conclusion
 
 The isolated storage environment is ready for the development and testing of storage validation tools.
+
+## Experiment Evidence Structure and Run Initialization
+
+The isolated offset testing environment uses a standardized
+per-experiment evidence structure to support reproducible
+data completeness and recovery experiments.
+
+Each experiment is identified by a Scenario ID, Test ID,
+and Run ID.
+
+The evidence structure separates expected events, actual records,
+runtime snapshots, execution logs, and validation reports.
+
+### Experiment Documentation
+
+| Component | Location |
+|---|---|
+| Evidence structure | experiments/offset_results/runs/README.md |
+| Identifier conventions | experiments/offset_results/runs/IDENTIFIERS.md |
+| Manifest specification | experiments/offset_results/runs/MANIFEST.md |
+| Expected events specification | experiments/offset_results/runs/EXPECTED_EVENTS.md |
+| Validation report specification | experiments/offset_results/runs/VALIDATION_REPORT.md |
+| Experiment templates | experiments/offset_results/runs/templates/ |
+
+### Initialization Utilities
+
+| Utility | Purpose |
+|---|---|
+| experiments/init_offset_test_run.py | Initialize a new experiment directory |
+| tests/test_init_offset_test_run.py | Verify initializer functionality |
+| experiments/summarize_run_initialization.py | Summarize recorded initialization evidence |
+
+Example initialization command:
+
+```cmd
+python experiments\init_offset_test_run.py --scenario NORMAL
+```
+
+Run the initializer unit tests:
+
+```cmd
+python -m unittest discover -s tests -p "test_init_offset_test_run.py" -v
+```
+
+### Verification Results
+
+| Verification item | Result |
+|---|---|
+| Initializer unit tests | 16/16 PASS |
+| Integration test groups | 10/10 PASS |
+| Evidence summary checks | 10/10 PASS |
+| Initialized experiment directories | 2 |
+| Directories per experiment | 5 |
+| Files per experiment | 4 |
+| Expected events CSV columns | 16 |
+| Validation summary CSV columns | 19 |
+| Validation sources | 5 |
+| Main storage files preserved | 8/8 |
+| Previous run files preserved | 4/4 |
+| SHA-256 snapshot comparisons | 3/3 PASS |
+| Git ignore path checks | 7/7 PASS |
+
+The recorded initialization verification used the following
+experiment identities:
+
+| Test ID | Run ID |
+|---|---|
+| INIT-CHECK-001 | 8AEC2EBB |
+| INIT-CHECK-002 | D70F70BD |
+
+The verification summary is available at:
+
+`experiments/offset_results/run_initialization_summary.csv`
+
+The unit test log is available at:
+
+`experiments/offset_results/logs/run_initialization_unit_tests.log`
+
+### Verification Scope
+
+This implementation establishes the experiment evidence structure
+and automated directory initialization.
+
+No seismic messages were generated or sent to Kafka during
+initialization verification.
+
+The main storage and isolated test storage contents were unchanged
+at the recorded snapshot comparison points.
+
+No changes to the pipeline services or Kafka configuration were
+required.
+
+The initializer does not implement JSONL record validation,
+message completeness measurement, deduplication, failure recovery,
+or exactly-once processing guarantees.
+
+The INIT-CHECK experiments remain in CREATED and NOT_RUN states
+because no pipeline execution was performed.
+
+## JSONL Storage Validation
+
+### Objective
+
+Provide an independent and read-only validation
+utility for archived seismic JSONL records.
+
+The utility supports storage verification without
+modifying the existing Kafka processing pipeline.
+
+### Implementation
+
+The storage validator is implemented in:
+
+`experiments/validate_offset_storage.py`
+
+The validation specification is available at:
+
+`experiments/offset_results/runs/JSONL_VALIDATION.md`
+
+The implementation includes:
+
+- Recursive JSONL file discovery.
+- Streaming line-by-line reading.
+- UTF-8 and JSON validation.
+- Archive schema validation.
+- Event identity validation.
+- Numeric and waveform validation.
+- Record classification and diagnostics.
+
+### Usage
+
+Discover JSONL files in the isolated test storage:
+
+    python experiments/validate_offset_storage.py
+
+Discover JSONL files in the historical storage:
+
+    python experiments/validate_offset_storage.py --storage-dir experiments/scaling_results/docker_storage
+
+The current command-line interface performs file
+discovery. Record-level validation functions are
+available through the Python module.
+
+### Automated Testing
+
+Run the storage validation unit tests:
+
+    python -m unittest discover -s tests -p test_offset_storage_validation.py -v
+
+Run the evidence summary unit tests:
+
+    python -m unittest discover -s tests -p test_summarize_jsonl_validation.py -v
+
+### Verification Results
+
+| Verification | Result |
+| --- | --- |
+| Storage validation unit tests | 120/120 PASS |
+| Evidence summary unit tests | 20/20 PASS |
+| Run initialization regression tests | 16/16 PASS |
+| Combined unit tests | 156/156 PASS |
+| Evidence summary criteria | 12/12 PASS |
+| Matching SHA-256 snapshots | 7/7 |
+| Protected main storage files | 8/8 unchanged |
+| Isolated test storage files | 0 |
+
+### Evidence Summary
+
+Generate the verification summary:
+
+    python experiments/summarize_jsonl_validation.py
+
+The generated CSV file is:
+
+`experiments/offset_results/jsonl_validation_summary.csv`
+
+### Current Limitations
+
+The validator checks record structure, identity,
+numeric fields, and waveform consistency.
+
+Event completeness, duplicate detection, and
+payload integrity comparison require additional
+implementation.
+
+The current evidence summary is tied to the
+historical verification baseline.
+
+These results do not establish exactly-once
+processing, crash recovery, or storage durability.
