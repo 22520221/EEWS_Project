@@ -93,3 +93,5 @@ data_provider/tests/reports/
 # Python cache
 __pycache__/
 *.pyc
+
+experiments/distributed_results/storage/

@@ -1,0 +1,16 @@
+﻿run_id,check,status
+419CFE5F,input_count,PASS
+419CFE5F,input_event_ids,PASS
+419CFE5F,spark_count,PASS
+419CFE5F,spark_event_ids,PASS
+419CFE5F,detector_count,PASS
+419CFE5F,detector_event_ids,PASS
+419CFE5F,archive_count,PASS
+419CFE5F,archive_event_ids,PASS
+419CFE5F,stored_count,PASS
+419CFE5F,stored_event_ids,PASS
+419CFE5F,no_duplicates,PASS
+419CFE5F,detection_consistency,PASS
+419CFE5F,alert_consistency,PASS
+419CFE5F,archive_status,PASS
+419CFE5F,metadata_consistency,PASS
