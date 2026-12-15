@@ -47,6 +47,11 @@ services:
 
       STORAGE_DIR: "/data/seismic"
 
+      ENABLE_OFFSET_TEST_FAULTS: "1"
+      FAULT_MODE: "${OFFSET_TEST_FAULT_MODE:-none}"
+      FAULT_RUN_ID: "${OFFSET_TEST_FAULT_RUN_ID:-}"
+      FAULT_SEQUENCE: "${OFFSET_TEST_FAULT_SEQUENCE:-0}"
+
     volumes:
       - type: bind
         source: ../experiments/offset_results/storage

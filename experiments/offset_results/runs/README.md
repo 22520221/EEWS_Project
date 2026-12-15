@@ -396,3 +396,43 @@ The main storage remains unchanged:
 - Historical JSONL bytes: 2996883.
 
 The isolated Kafka test storage remains empty.
+
+## Fault Injection
+
+Fault injection is implemented in the Archiver
+consumer for controlled offset recovery experiments.
+
+Supported modes:
+
+- none: normal processing.
+- before_commit: terminate after storage and Kafka
+  confirmation, but before committing the offset.
+- after_commit: terminate after committing the offset.
+
+Configuration:
+
+- ENABLE_OFFSET_TEST_FAULTS
+- FAULT_MODE
+- FAULT_RUN_ID
+- FAULT_SEQUENCE
+
+Fault injection is disabled by default and restricted
+by configuration to the isolated offset test pipeline.
+
+The selected process terminates with exit code 99.
+
+Verification results:
+
+- Existing Archiver unit tests: 12/12 PASS.
+- Fault disabled: PASS, exit code 0.
+- Before commit: PASS, exit code 99.
+- After commit: PASS, exit code 99.
+- Non-target events and stages: PASS, exit code 0.
+
+The offset-test Archiver Docker image was built
+successfully.
+
+These tests verify fault activation and process
+termination only. Actual Kafka offset recovery,
+message loss and duplication will be evaluated
+in subsequent pipeline experiments.

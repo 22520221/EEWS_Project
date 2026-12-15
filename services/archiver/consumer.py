@@ -35,6 +35,77 @@ AUTO_OFFSET_RESET = os.getenv(
 )
 
 # ==========================================
+# FAULT INJECTION CONFIGURATION
+# ==========================================
+
+FAULT_MODE = os.getenv("FAULT_MODE", "none")
+FAULT_RUN_ID = os.getenv("FAULT_RUN_ID", "")
+FAULT_SEQUENCE = os.getenv("FAULT_SEQUENCE", "0")
+
+
+def validate_fault_config():
+
+    if FAULT_MODE not in (
+        "none",
+        "before_commit",
+        "after_commit"
+    ):
+        raise ValueError("Invalid FAULT_MODE")
+
+    if FAULT_MODE == "none":
+        return
+
+    if (
+        INPUT_TOPIC != "offset_test_seismic_raw"
+        or OUTPUT_TOPIC != "offset_test_archive_events"
+        or CONSUMER_GROUP != "offset_test_archiver_group"
+        or os.getenv("STORAGE_DIR") != "/data/seismic"
+        or os.getenv("ENABLE_OFFSET_TEST_FAULTS") != "1"
+    ):
+        raise ValueError(
+            "Fault injection is restricted to offset tests"
+        )
+
+    if (
+        len(FAULT_RUN_ID) != 8
+        or any(
+            c not in "0123456789ABCDEF"
+            for c in FAULT_RUN_ID
+        )
+    ):
+        raise ValueError("Invalid FAULT_RUN_ID")
+
+    if (
+        not FAULT_SEQUENCE.isascii()
+        or not FAULT_SEQUENCE.isdigit()
+        or not 1 <= int(FAULT_SEQUENCE) <= 999999
+    ):
+        raise ValueError("Invalid FAULT_SEQUENCE")
+
+
+def inject_fault(stage, message):
+
+    if FAULT_MODE != stage:
+        return
+
+    if message.get("run_id") != FAULT_RUN_ID:
+        return
+
+    if message.get("sequence") != int(FAULT_SEQUENCE):
+        return
+
+    print(
+        f"FAULT_INJECTED | "
+        f"Stage: {stage} | "
+        f"Run ID: {FAULT_RUN_ID} | "
+        f"Event ID: {message.get('event_id')} | "
+        f"Exit code: 99",
+        flush=True
+    )
+
+    os._exit(99)
+
+# ==========================================
 # VALIDATE CONFIGURATION
 # ==========================================
 
@@ -73,6 +144,9 @@ def validate_config():
 def main():
 
     validate_config()
+    validate_fault_config()
+
+    print("Fault mode:", FAULT_MODE)
 
     print("Dang khoi tao Archiver...")
     print("Bootstrap servers:", BOOTSTRAP_SERVERS)
@@ -125,7 +199,11 @@ def main():
                     value=confirmation
                 ).get(timeout=10)
 
+                inject_fault("before_commit", message)
+
                 consumer.commit()
+
+                inject_fault("after_commit", message)
 
                 print(
                     f"Archived: {result['event_id']} | "
