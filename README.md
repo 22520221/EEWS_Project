@@ -1106,3 +1106,95 @@ Multi-container scaling was successfully implemented and functionally validated.
 - experiments/results/resource_monitor_20261215_173050.csv
 - experiments/results/resource_monitor_20261215_175941.csv
 - experiments/results/resource_monitor_20261215_181126.csv
+
+## Multiprocessing Performance Evaluation
+
+### Experimental Configuration
+
+The P-wave Detector supports sequential processing and multiprocessing with configurable worker counts.
+
+The evaluation reuses the existing benchmark and pipeline experiments conducted during the implementation phase.
+
+The benchmark uses 1,000 waveform events per repetition, three repetitions per configuration, and a batch size of 32.
+
+### Algorithm Benchmark Results
+
+| Metric | Sequential | 2 Workers | 4 Workers |
+|---|---:|---:|---:|
+| Startup and Warmup (ms) | 2.094 | 579.187 | 309.587 |
+| Mean Duration (ms) | 68.129 | 266.106 | 225.826 |
+| Standard Deviation (ms) | 18.892 | 63.085 | 19.709 |
+| Throughput (msg/s) | 14678.11 | 3757.90 | 4428.18 |
+| Speedup | 1.000 | 0.256 | 0.3017 |
+| Throughput Change (%) | 0.00 | -74.40 | -69.83 |
+| Identical Result Runs | 3/3 | 3/3 | 3/3 |
+| Validation Status | PASS | PASS | PASS |
+
+Sequential processing achieved the highest benchmark throughput. Multiprocessing with four workers performed better than multiprocessing with two workers, but neither configuration exceeded the sequential baseline.
+
+### Pipeline Evaluation
+
+Each pipeline configuration processes 30 input events, including 15 positive P-wave signals and 15 negative signals.
+
+| Metric | Sequential | 2 Workers | 4 Workers |
+|---|---:|---:|---:|
+| Run ID | MPSEQ01 | MPWORKER02 | MPWORKER04 |
+| Input Records | 30 | 30 | 30 |
+| Detector Results | 30 | 30 | 30 |
+| Archived Records | 30 | 30 | 30 |
+| Archive Confirmations | 30 | 30 | 30 |
+| Alert Records | 15 | 15 | 15 |
+| First Batch Duration (ms) | 104.158 | 1642.622 | 1300.494 |
+| Remaining Batch Duration (ms) | 108.833 | 41.525 | 81.926 |
+| Total Batch Duration (ms) | 212.991 | 1684.147 | 1382.420 |
+| First Batch Time Share (%) | 48.90 | 97.53 | 94.07 |
+| Missing Records | 0 | 0 | 0 |
+| Duplicate Records | 0 | 0 | 0 |
+| Unexpected Records | 0 | 0 | 0 |
+| Invalid Records | 0 | 0 | 0 |
+| Validation Status | PASS | PASS | PASS |
+
+All 12 topic validation cases passed, covering 315 Kafka records across the three configurations.
+
+The first batch accounted for more than 94% of the total measured batch processing time in both multiprocessing configurations. This observation is consistent with substantial initialization overhead.
+
+After the first batch, processing the remaining 29 events required less time in both multiprocessing configurations than in sequential mode. However, differences in batch distribution and the small workload prevent a definitive conclusion about sustained processing performance.
+
+### Resource Utilization
+
+| Metric | 2 Workers | 4 Workers |
+|---|---:|---:|
+| Memory Before Processing (MiB) | 51.23 | 43.62 |
+| Memory After Processing (MiB) | 110.10 | 157.50 |
+| Memory Increase (MiB) | 58.87 | 113.88 |
+| PIDs Before Processing | 19 | 19 |
+| PIDs After Processing | 53 | 85 |
+
+Multiprocessing increased memory consumption and the number of operating system tasks.
+
+The resource measurements are snapshots rather than continuous measurements. They do not represent average or peak resource utilization during processing.
+
+### Discussion and Limitations
+
+- Multiprocessing was successfully implemented and integrated into the asynchronous Kafka pipeline.
+- All evaluated configurations preserved the expected detection results and passed the available pipeline validation checks.
+- Process initialization, inter-process communication, serialization, and synchronization may outweigh parallel processing benefits for small workloads.
+- The pipeline experiment uses only 30 input events per configuration.
+- Batch processing durations do not represent end-to-end alert latency.
+- Resource snapshots cannot establish average CPU utilization or peak memory consumption.
+- The experiments do not establish multiprocessing performance under larger sustained workloads.
+
+### Conclusion
+
+Multiprocessing is functionally correct under the tested conditions but does not improve overall performance compared with sequential processing.
+
+Sequential processing remains the default configuration because it provides the highest observed benchmark throughput and lowest total batch processing duration.
+
+Multiprocessing remains available as an optional processing mode for future experiments involving larger workloads and more computationally intensive signal processing.
+
+### Result Files
+
+- experiments/scaling_results/multiprocessing_benchmark_summary.csv
+- experiments/scaling_results/multiprocessing_pipeline_summary.csv
+- experiments/scaling_results/multiprocessing_pipeline_validation.csv
+- experiments/scaling_results/multiprocessing_resource_summary.csv
