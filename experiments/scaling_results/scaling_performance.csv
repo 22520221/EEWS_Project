@@ -1,0 +1,7 @@
+﻿scenario,workload,run_id,topic,expected,received_unique,missing,duplicates,unexpected,duration_seconds,throughput_msg_per_sec,latency_avg_ms,latency_p95_ms,latency_max_ms,loss_percent
+S1,W3S,11432458,p_wave_results,6000,6000,0,0,0,104.245,57.56,42416.42,79533.39,84673.06,0.0
+S1,W3S,11432458,archive_events,6000,6000,0,0,0,104.498,57.42,42428.47,79536.93,84754.89,0.0
+S2,W3S,9E49594D,p_wave_results,6000,5994,6,0,0,118.538,50.57,53526.74,96701.53,103851.63,0.1
+S2,W3S,9E49594D,archive_events,6000,5994,6,0,0,120.392,49.79,55750.77,96746.87,105586.15,0.1
+S3,W3S,7FC1F0B8,p_wave_results,6000,6000,0,0,0,117.707,50.97,49071.09,93508.73,98005.79,0.0
+S3,W3S,7FC1F0B8,archive_events,6000,6000,0,0,0,117.839,50.92,49097.19,93508.73,98076.15,0.0

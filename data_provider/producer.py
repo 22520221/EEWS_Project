@@ -275,6 +275,7 @@ def send_messages(
 # 5. CHẠY WORKLOAD
 # ==========================================
 
+
 def run_workload(
     producer,
     workload_name,
@@ -288,17 +289,21 @@ def run_workload(
     print("\n====================================")
     print(f"WORKLOAD: {workload_name}")
     print(f"Ten kich ban: {workload['name']}")
+    print(f"Run ID: {run_id}")
     print(f"Data mode: {mode}")
     print(f"Seed: {seed}")
     print("====================================")
 
     total_success = 0
     total_failed = 0
+
     experiment_start = time.perf_counter()
 
     if "stages" in workload:
-        # Workload W4: tải thay đổi theo từng giai đoạn
-        for index, stage in enumerate(workload["stages"], start=1):
+
+        for index, stage in enumerate(
+            workload["stages"], start=1
+        ):
             print(f"\nGIAI DOAN {index}")
 
             success, failed, sequence = send_messages(
@@ -306,26 +311,34 @@ def run_workload(
                 stage["duration_seconds"],
                 stage["message_rate"],
                 run_id,
-                sequence
+                sequence,
+                mode=mode,
+                seed=seed
             )
 
             total_success += success
             total_failed += failed
+
     else:
-        # Workload W1, W2, W3
+
         total_success, total_failed, sequence = send_messages(
             producer,
             workload["duration_seconds"],
             workload["message_rate"],
             run_id,
-            sequence
+            sequence,
+            mode=mode,
+            seed=seed
         )
 
-    experiment_elapsed = time.perf_counter() - experiment_start
+    experiment_elapsed = (
+        time.perf_counter() - experiment_start
+    )
 
     print("\n====================================")
     print("TONG KET WORKLOAD")
     print("====================================")
+    print(f"Run ID: {run_id}")
     print(f"Workload: {workload_name}")
     print(f"Du kien: {workload['total_messages']}")
     print(f"Thanh cong: {total_success}")
@@ -340,7 +353,6 @@ def run_workload(
 
     return run_id, total_success, total_failed, experiment_elapsed
 
-
 # ==========================================
 # 6. CHƯƠNG TRÌNH CHÍNH
 # ==========================================
@@ -352,7 +364,7 @@ def main():
 
     parser.add_argument(
         "--workload",
-        choices=["W1", "W2", "W3", "W4"],
+        choices=["W1", "W2", "W3", "W4", "W3S"],
         required=True,
         help="Chon kich ban workload"
     )

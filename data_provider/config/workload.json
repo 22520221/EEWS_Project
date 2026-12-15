@@ -18,6 +18,12 @@
       "message_rate": 300,
       "total_messages": 18000
     },
+    "W3S": {
+    "name": "Short High Load",
+    "duration_seconds": 20,
+    "message_rate": 300,
+    "total_messages": 6000
+    },
     "W4": {
       "name": "Dynamic Load",
       "duration_seconds": 90,

@@ -1026,3 +1026,83 @@ historical verification baseline.
 
 These results do not establish exactly-once
 processing, crash recovery, or storage durability.
+
+## Multi-container Scaling Evaluation
+
+### Experimental Configuration
+
+The experiment evaluates horizontal scaling of the P-wave Detector and Archiver services using Apache Kafka consumer groups.
+
+All scenarios use workload W3S with 6,000 waveform events, a target input rate of 300 messages per second, random seed 42, and sequential processing mode.
+
+| Scenario | Detector Replicas | Archiver Replicas | DSS Replicas | Total Containers |
+|---|---:|---:|---:|---:|
+| S1 | 1 | 1 | 1 | 4 |
+| S2 | 2 | 2 | 1 | 6 |
+| S3 | 3 | 3 | 1 | 8 |
+
+### Performance Results
+
+| Metric | S1 | S2 | S3 |
+|---|---:|---:|---:|
+| Run ID | 11432458 | 9E49594D | 7FC1F0B8 |
+| Expected Messages | 6000 | 6000 | 6000 |
+| Successful Messages | 6000 | 5994 | 6000 |
+| Producer Throughput (msg/s) | 57.45 | 48.30 | 50.87 |
+| Detector Throughput (msg/s) | 57.56 | 50.57 | 50.97 |
+| Archiver Throughput (msg/s) | 57.42 | 49.79 | 50.92 |
+| Detector Average Latency (ms) | 42416.42 | 53526.74 | 49071.09 |
+| Archiver Average Latency (ms) | 42428.47 | 55750.77 | 49097.19 |
+| Detector P95 Latency (ms) | 79533.39 | 96701.53 | 93508.73 |
+| Archiver P95 Latency (ms) | 79536.93 | 96746.87 | 93508.73 |
+| Missing Rate (%) | 0.0 | 0.1 | 0.0 |
+| Duplicate Records per Output Topic | 0 | 0 | 0 |
+| Final Consumer Lag | 0 | 0 | 0 |
+
+### Resource Utilization
+
+Resource measurements include the Kafka broker and application containers during the producer execution interval.
+
+| Metric | S1 | S2 | S3 |
+|---|---:|---:|---:|
+| Valid Samples | 52 | 53 | 56 |
+| Average CPU (%) | 125.91 | 251.67 | 169.25 |
+| Maximum Observed CPU (%) | 184.09 | 1172.18 | 390.92 |
+| Average Memory (MiB) | 1303.13 | 1395.15 | 1478.90 |
+| Maximum Observed Memory (MiB) | 1304.00 | 1408.00 | 1484.25 |
+
+CPU utilization represents the sum of container CPU percentages across multiple logical processors.
+
+### Discussion
+
+The experiments demonstrate successful horizontal scaling and partition distribution across multiple Detector and Archiver replicas. All consumer groups reached zero lag after processing.
+
+However, increasing the number of replicas did not improve observed throughput or latency under the tested conditions. S1 achieved the highest throughput and lowest average latency while consuming fewer resources.
+
+S2 encountered six producer failures caused by NotLeaderForPartitionError. Both measured output topics received 5,994 unique events, matching the number of successfully acknowledged input messages. The measurement was manually interrupted after the producer completed.
+
+The results suggest that producer throughput, shared Kafka infrastructure, resource contention, and communication overhead may limit the benefits of horizontal scaling.
+
+### Limitations
+
+- Each configuration was evaluated using one official run.
+- The actual producer throughput was significantly below the target rate of 300 messages per second.
+- S2 encountered producer errors, limiting direct performance comparability.
+- Measured latency represents the interval between the source event timestamp and observation of the output message, rather than isolated processing time or final DSS alert latency.
+- Resource measurements exclude the producer running on the Windows host and processing outside the producer execution interval.
+- Detector and Archiver replicas were scaled simultaneously, preventing isolation of individual scaling effects.
+- Output completeness was evaluated using event identities, not full storage payload validation.
+- The experiment does not establish maximum processing capacity or statistically significant performance improvements.
+
+### Conclusion
+
+Multi-container scaling was successfully implemented and functionally validated. Nevertheless, performance improvements were not demonstrated under the current experimental conditions. Further optimization of the producer and shared Kafka infrastructure would be necessary to evaluate scaling under sustained high input rates.
+
+### Result Files
+
+- experiments/scaling_results/scaling_performance.csv
+- experiments/scaling_results/scaling_resource_summary.csv
+- experiments/scaling_results/workload_timing.csv
+- experiments/results/resource_monitor_20261215_173050.csv
+- experiments/results/resource_monitor_20261215_175941.csv
+- experiments/results/resource_monitor_20261215_181126.csv
