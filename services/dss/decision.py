@@ -136,20 +136,54 @@ def classify_alert_level(amplitude):
 # MAIN DECISION SUPPORT SYSTEM
 # ==========================================
 
+
 def make_decision(message):
 
     amplitude, detected, method = (
         validate_detection_result(message)
     )
 
-    # Khong tao canh bao neu khong phat hien song
     if not detected:
         return None
 
-    alert_level = classify_alert_level(
-        amplitude
-    )
+    # Identify data source
+    data_source = str(
+        message.get("data_source") or "unknown"
+    ).strip().lower() or "unknown"
 
+    amplitude_unit = str(
+        message.get("amplitude_unit") or ""
+    ).strip().lower()
+
+    if data_source == "simulation":
+
+        is_simulation = True
+        verification_status = "SIMULATED"
+
+        if amplitude_unit in (
+            "",
+            "normalized",
+            "normalized_amplitude"
+        ):
+            alert_level = classify_alert_level(
+                amplitude
+            )
+        else:
+            alert_level = "UNVERIFIED"
+
+    elif data_source == "geofon":
+
+        is_simulation = False
+        verification_status = "UNVERIFIED"
+        alert_level = "UNVERIFIED"
+
+    else:
+
+        is_simulation = None
+        verification_status = "UNVERIFIED"
+        alert_level = "UNVERIFIED"
+
+    # Create alert for all data sources
     alert = {
         "schema_version": "1.0",
         "event_type": "earthquake.alert",
@@ -180,14 +214,21 @@ def make_decision(message):
         ),
 
         "decision_method": "rule_based",
-        "is_simulation": True,
+
+        "data_source": data_source,
+        "amplitude_unit": message.get("amplitude_unit"),
+        "ingestion_mode": message.get("ingestion_mode"),
+
+        "is_simulation": is_simulation,
+        "verification_status": verification_status,
+        "is_official_warning": False,
 
         "alert_created_at": datetime.now(
             timezone.utc
         ).isoformat()
     }
 
-    # Bo sung thong tin phat hien STA/LTA
+    # Preserve STA/LTA detection information
     if method == "classic_sta_lta":
 
         alert.update({
@@ -223,5 +264,23 @@ def make_decision(message):
                 "window_seconds"
             )
         })
+
+    # Preserve additional source metadata
+    metadata_fields = (
+        "signal_type",
+        "network",
+        "station",
+        "location",
+        "channel",
+        "waveform_start_time",
+        "waveform_end_time",
+        "source_file",
+        "source_event_id",
+        "source_run_id"
+    )
+
+    for field in metadata_fields:
+        if field in message:
+            alert[field] = message[field]
 
     return alert

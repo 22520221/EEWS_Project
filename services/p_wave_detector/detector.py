@@ -91,6 +91,7 @@ def detect_waveform(message):
 # MAIN P-WAVE DETECTION
 # ==========================================
 
+
 def detect_p_wave(message):
 
     if not isinstance(message, dict):
@@ -100,7 +101,6 @@ def detect_p_wave(message):
 
     validate_amplitude(amplitude)
 
-    # Tu dong lua chon thuat toan
     if "waveform" in message:
 
         detection_result = detect_waveform(
@@ -113,7 +113,6 @@ def detect_p_wave(message):
             amplitude
         )
 
-    # Chuan hoa cau truc ket qua
     result = {
         "schema_version": "1.0",
         "event_type": "p_wave.result",
@@ -130,6 +129,27 @@ def detect_p_wave(message):
 
         "amplitude": amplitude
     }
+
+    # Preserve source metadata
+    metadata_fields = (
+        "data_source",
+        "amplitude_unit",
+        "ingestion_mode",
+        "signal_type",
+        "network",
+        "station",
+        "location",
+        "channel",
+        "waveform_start_time",
+        "waveform_end_time",
+        "source_file",
+        "source_event_id",
+        "source_run_id"
+    )
+
+    for field in metadata_fields:
+        if field in message:
+            result[field] = message[field]
 
     result.update(detection_result)
 
