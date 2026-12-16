@@ -1,0 +1,4 @@
+﻿workload,station_count,throughput_msg_s_s2,throughput_msg_s_s3,throughput_msg_s_change_percent,latency_avg_ms_s2,latency_avg_ms_s3,latency_avg_ms_change_percent,latency_p95_ms_s2,latency_p95_ms_s3,latency_p95_ms_change_percent,cpu_avg_percent_s2,cpu_avg_percent_s3,cpu_avg_percent_change_percent,ram_avg_mib_s2,ram_avg_mib_s3,ram_avg_mib_change_percent,throughput_speedup
+DS-W1,100,18.9608,18.9857,0.1313,2153.3659,2089.3066,-2.9748,3639.131,4370.28,20.0913,24.2516,29.2742,20.7104,6658.6613,6788.1404,1.9445,1.0013
+DS-W2,500,94.0329,90.9508,-3.2777,1675.764,1533.5647,-8.4856,3442.713,2943.498,-14.5006,23.4556,24.6354,5.0299,6660.4859,6676.3991,0.2389,0.9672
+DS-W3,1000,286.6888,288.9754,0.7976,1417.5214,1368.7886,-3.4379,2327.087,2271.005,-2.41,24.721,26.118,5.6511,6803.2416,6855.9883,0.7753,1.008
