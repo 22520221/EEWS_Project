@@ -43,6 +43,12 @@ parser.add_argument(
     default=2
 )
 
+parser.add_argument(
+    "--starting-offsets",
+    choices=["earliest", "latest"],
+    default="earliest"
+)
+
 args = parser.parse_args()
 
 
@@ -109,7 +115,7 @@ raw_stream = (
         args.bootstrap_servers
     )
     .option("subscribe", args.input_topic)
-    .option("startingOffsets", "earliest")
+    .option("startingOffsets", args.starting_offsets)
     .option("failOnDataLoss", "true")
     .load()
 )
