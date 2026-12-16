@@ -1,0 +1,696 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EEWS Monitoring Dashboard</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #0f172a;
+            color: #e2e8f0;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            max-width: 1400px;
+            margin: auto;
+            padding: 24px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        h1, h2, p {
+            margin-top: 0;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+            font-size: 28px;
+        }
+
+        h2 {
+            font-size: 20px;
+        }
+
+        .muted {
+            color: #94a3b8;
+        }
+
+        .notice {
+            background: #422006;
+            border: 1px solid #854d0e;
+            color: #fde68a;
+            padding: 16px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .card, .panel {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .card span {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .number {
+            font-size: 32px;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .panel {
+            margin-bottom: 20px;
+        }
+
+        .LOW {
+            color: #4ade80;
+        }
+
+        .MEDIUM {
+            color: #fbbf24;
+        }
+
+        .HIGH {
+            color: #f87171;
+        }
+
+        .UNVERIFIED {
+            color: #c4b5fd;
+        }
+
+        .connected {
+            color: #4ade80;
+        }
+
+        .disconnected {
+            color: #f87171;
+        }
+
+        .connecting {
+            color: #fbbf24;
+        }
+
+        #status {
+            background: #1e293b;
+            border-radius: 20px;
+            padding: 12px 20px;
+            font-weight: bold;
+        }
+
+        .details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+        }
+
+        .detail-label {
+            color: #94a3b8;
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        .detail-value {
+            font-size: 16px;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            white-space: nowrap;
+        }
+
+        th, td {
+            padding: 14px 12px;
+            border-bottom: 1px solid #334155;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        th {
+            color: #94a3b8;
+        }
+
+        button {
+            background: #334155;
+            color: white;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #475569;
+        }
+
+        .panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+        }
+
+        footer {
+            color: #94a3b8;
+            font-size: 13px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <div>
+            <h1>EEWS Monitoring Dashboard</h1>
+            <div class="muted">
+                Kafka-based Real-time Seismic Monitoring
+            </div>
+        </div>
+
+        <div id="status" class="connecting">
+            Connecting...
+        </div>
+    </header>
+
+    <div class="notice">
+        <strong>RESEARCH PROTOTYPE</strong>
+        <br>
+        This system displays experimental seismic detections.
+        It is not an official earthquake warning system.
+        Alert levels do not represent earthquake magnitude.
+    </div>
+
+    <section class="grid">
+
+        <div class="card">
+            <span>Total alerts</span>
+            <div class="number" id="total">0</div>
+        </div>
+
+        <div class="card">
+            <span>Simulation</span>
+            <div class="number" id="simulation">0</div>
+        </div>
+
+        <div class="card">
+            <span>GEOFON</span>
+            <div class="number" id="geofon">0</div>
+        </div>
+
+        <div class="card">
+            <span>Unknown source</span>
+            <div class="number" id="unknown">0</div>
+        </div>
+
+    </section>
+
+    <section class="grid">
+
+        <div class="card">
+            <span>LOW</span>
+            <div class="number LOW" id="low">0</div>
+        </div>
+
+        <div class="card">
+            <span>MEDIUM</span>
+            <div class="number MEDIUM" id="medium">0</div>
+        </div>
+
+        <div class="card">
+            <span>HIGH</span>
+            <div class="number HIGH" id="high">0</div>
+        </div>
+
+        <div class="card">
+            <span>UNVERIFIED</span>
+            <div class="number UNVERIFIED" id="unverified">0</div>
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <h2>Latest detection</h2>
+
+        <div class="details" id="latest">
+            <div class="muted">Waiting for seismic alerts...</div>
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="panel-header">
+            <h2>Recent alerts</h2>
+            <button id="clearButton">Clear dashboard</button>
+        </div>
+
+        <p class="muted">
+            Session history — latest 100 alerts
+        </p>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Received time</th>
+                        <th>Alert ID</th>
+                        <th>Station</th>
+                        <th>Source</th>
+                        <th>Level</th>
+                        <th>Amplitude</th>
+                        <th>Method</th>
+                        <th>STA/LTA</th>
+                    </tr>
+                </thead>
+
+                <tbody id="alertTable"></tbody>
+            </table>
+
+        </div>
+
+    </section>
+
+    <footer>
+        EEWS Big Data Research Project |
+        Apache Kafka · Python · WebSocket
+    </footer>
+
+</main>
+
+<script>
+
+    const WS_URL = "ws://127.0.0.1:8765";
+
+    const MAX_ROWS = 100;
+    const MAX_SEEN_IDS = 10000;
+
+    const LEVELS = [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "UNVERIFIED"
+    ];
+
+    const stats = {
+        total: 0,
+        simulation: 0,
+        geofon: 0,
+        unknown: 0,
+        LOW: 0,
+        MEDIUM: 0,
+        HIGH: 0,
+        UNVERIFIED: 0
+    };
+
+    const seenAlerts = new Set();
+
+    let socket = null;
+    let reconnectTimer = null;
+
+
+    function setStatus(message, className) {
+
+        const status = document.getElementById("status");
+
+        status.textContent = message;
+        status.className = className;
+    }
+
+
+    function formatTime(value) {
+
+        if (!value) return "N/A";
+
+        const date = new Date(value);
+
+        if (Number.isNaN(date.getTime())) {
+            return "N/A";
+        }
+
+        return date.toLocaleString("vi-VN");
+    }
+
+
+    function formatNumber(value) {
+
+        return typeof value === "number"
+            && Number.isFinite(value)
+            ? value.toFixed(2)
+            : "N/A";
+    }
+
+
+    function getSource(alert) {
+
+        if (alert.data_source === "simulation") {
+            return "Simulation";
+        }
+
+        if (alert.data_source === "geofon") {
+
+            if (alert.ingestion_mode === "live") {
+                return "GEOFON Live";
+            }
+
+            if (alert.ingestion_mode === "replay") {
+                return "GEOFON Replay";
+            }
+
+            return "GEOFON (mode unknown)";
+        }
+
+        return "Unknown";
+    }
+
+
+    function getLevel(alert) {
+
+        // Only explicitly simulated data may display
+        // the experimental LOW/MEDIUM/HIGH levels.
+
+        if (
+            alert.data_source === "simulation"
+            && alert.is_simulation === true
+            && alert.verification_status === "SIMULATED"
+            && alert.is_official_warning === false
+            && LEVELS.includes(alert.alert_level)
+        ) {
+            return alert.alert_level;
+        }
+
+        return "UNVERIFIED";
+    }
+
+
+    function getAmplitude(alert) {
+
+        const unit = alert.amplitude_unit
+            || (
+                alert.data_source === "simulation"
+                ? "simulated"
+                : "unit unknown"
+            );
+
+        return `${formatNumber(alert.amplitude)} ${unit}`;
+    }
+
+
+    function updateStats() {
+
+        document.getElementById("total").textContent =
+            stats.total;
+
+        document.getElementById("simulation").textContent =
+            stats.simulation;
+
+        document.getElementById("geofon").textContent =
+            stats.geofon;
+
+        document.getElementById("unknown").textContent =
+            stats.unknown;
+
+        for (const level of LEVELS) {
+
+            document.getElementById(
+                level.toLowerCase()
+            ).textContent = stats[level];
+        }
+    }
+
+
+    function addDetail(container, label, value, cssClass = "") {
+
+        const item = document.createElement("div");
+
+        const labelElement = document.createElement("div");
+        labelElement.className = "detail-label";
+        labelElement.textContent = label;
+
+        const valueElement = document.createElement("div");
+        valueElement.className = "detail-value " + cssClass;
+        valueElement.textContent = value ?? "N/A";
+
+        item.append(labelElement, valueElement);
+        container.appendChild(item);
+    }
+
+
+    function updateLatest(alert, level, receivedAt) {
+
+        const container = document.getElementById("latest");
+
+        container.replaceChildren();
+
+        addDetail(container, "Station", alert.station_id);
+        addDetail(container, "Source", getSource(alert));
+        addDetail(container, "Level", level, level);
+        addDetail(container, "Amplitude", getAmplitude(alert));
+
+        addDetail(
+            container,
+            "Detection method",
+            alert.detection_method
+        );
+
+        addDetail(
+            container,
+            "STA/LTA ratio",
+            formatNumber(alert.max_sta_lta_ratio)
+        );
+
+        addDetail(
+            container,
+            "Message timestamp",
+            formatTime(alert.timestamp)
+        );
+
+        addDetail(
+            container,
+            "Waveform start",
+            formatTime(alert.waveform_start_time)
+        );
+
+        addDetail(
+            container,
+            "Waveform end",
+            formatTime(alert.waveform_end_time)
+        );
+
+        addDetail(
+            container,
+            "Alert created",
+            formatTime(alert.alert_created_at)
+        );
+
+        addDetail(
+            container,
+            "Dashboard received",
+            formatTime(receivedAt)
+        );
+
+        addDetail(
+            container,
+            "Official warning",
+            "No"
+        );
+    }
+
+
+    function addTableRow(alert, level, receivedAt) {
+
+        const table = document.getElementById("alertTable");
+
+        const row = document.createElement("tr");
+
+        const values = [
+            formatTime(receivedAt),
+            alert.alert_id,
+            alert.station_id,
+            getSource(alert),
+            level,
+            getAmplitude(alert),
+            alert.detection_method || "N/A",
+            formatNumber(alert.max_sta_lta_ratio)
+        ];
+
+        values.forEach((value, index) => {
+
+            const cell = document.createElement("td");
+
+            cell.textContent = value ?? "N/A";
+
+            if (index === 4) {
+                cell.className = level;
+            }
+
+            row.appendChild(cell);
+        });
+
+        table.prepend(row);
+
+        while (table.rows.length > MAX_ROWS) {
+            table.deleteRow(table.rows.length - 1);
+        }
+    }
+
+
+    function processAlert(alert) {
+
+        if (
+            !alert
+            || alert.event_type !== "earthquake.alert"
+            || typeof alert.alert_id !== "string"
+            || !alert.alert_id.trim()
+        ) {
+            return;
+        }
+
+        if (seenAlerts.has(alert.alert_id)) {
+            return;
+        }
+
+        seenAlerts.add(alert.alert_id);
+
+        if (seenAlerts.size > MAX_SEEN_IDS) {
+            seenAlerts.delete(
+                seenAlerts.values().next().value
+            );
+        }
+
+        const level = getLevel(alert);
+        const receivedAt = new Date().toISOString();
+
+        stats.total += 1;
+        stats[level] += 1;
+
+        if (alert.data_source === "simulation") {
+            stats.simulation += 1;
+        } else if (alert.data_source === "geofon") {
+            stats.geofon += 1;
+        } else {
+            stats.unknown += 1;
+        }
+
+        updateStats();
+        updateLatest(alert, level, receivedAt);
+        addTableRow(alert, level, receivedAt);
+
+        console.log("Alert received:", alert);
+    }
+
+
+    function connectWebSocket() {
+
+        clearTimeout(reconnectTimer);
+
+        setStatus("Connecting...", "connecting");
+
+        socket = new WebSocket(WS_URL);
+
+        socket.onopen = () => {
+
+            setStatus("Connected", "connected");
+
+            console.log("WebSocket connected");
+        };
+
+        socket.onmessage = (event) => {
+
+            try {
+
+                const message = JSON.parse(event.data);
+
+                if (
+                    message.event_type === "connection.status"
+                ) {
+                    console.log(message);
+                    return;
+                }
+
+                processAlert(message);
+
+            } catch (error) {
+
+                console.error("Invalid message:", error);
+            }
+        };
+
+        socket.onerror = () => {
+
+            setStatus("Connection error", "disconnected");
+        };
+
+        socket.onclose = () => {
+
+            setStatus("Reconnecting...", "disconnected");
+
+            reconnectTimer = setTimeout(
+                connectWebSocket,
+                3000
+            );
+        };
+    }
+
+
+    document.getElementById("clearButton")
+        .addEventListener("click", () => {
+
+            for (const key of Object.keys(stats)) {
+                stats[key] = 0;
+            }
+
+            seenAlerts.clear();
+
+            document.getElementById("alertTable")
+                .replaceChildren();
+
+            document.getElementById("latest")
+                .textContent = "Waiting for seismic alerts...";
+
+            updateStats();
+        });
+
+
+    connectWebSocket();
+
+</script>
+
+</body>
+</html>
