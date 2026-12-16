@@ -1,0 +1,277 @@
+\# Real Seismic Data Experiments 2026
+
+
+
+\## 1. Objective
+
+
+
+This experiment group evaluates the EEWS Big Data pipeline using real seismic waveform data collected in 2026.
+
+
+
+The main objectives are to:
+
+
+
+\- Collect recent earthquake events and real seismic waveforms.
+
+\- Support multiple seismic data providers.
+
+\- Construct reproducible real-data workloads.
+
+\- Evaluate Kafka and Spark streaming performance.
+
+\- Evaluate end-to-end processing, storage and alert delivery.
+
+\- Investigate STA/LTA detection performance using suitable reference labels.
+
+
+
+\## 2. Data Sources
+
+
+
+| Provider | Service | Purpose |
+
+|---|---|---|
+
+| USGS | FDSN Event | Earthquake catalog |
+
+| GEOFON | FDSN Station | Station metadata |
+
+| GEOFON | FDSN Dataselect | Historical waveform data |
+
+| GEOFON | SeedLink | Live waveform data |
+
+| EarthScope | FDSN Station | Station metadata |
+
+| EarthScope | FDSN Dataselect | Historical waveform data |
+
+
+
+\## 3. Software Environment
+
+
+
+\- Operating system: Windows
+
+\- Python: 3.13.7
+
+\- ObsPy: 1.5.2
+
+\- Travel-time model: iasp91
+
+\- Waveform format: MiniSEED
+
+\- Event catalog format: QuakeML
+
+\- Station metadata format: StationXML
+
+
+
+\## 4. Earthquake Catalog Snapshot
+
+
+
+\- Source: USGS
+
+\- Start time: 2026-01-01T00:00:00Z
+
+\- End time: 2026-12-16T02:50:00Z
+
+\- Minimum magnitude: 5.0
+
+\- Total events: 1951
+
+
+
+Magnitude distribution:
+
+
+
+| Magnitude range | Events |
+
+|---|---:|
+
+| 5.0–5.9 | 1814 |
+
+| 6.0–6.9 | 123 |
+
+| 7.0–7.9 | 14 |
+
+| Total | 1951 |
+
+
+
+\## 5. Pilot Earthquake Event
+
+
+
+\- Event ID: us7000u6fx
+
+\- Origin time: 2026-12-16T01:00:48.563Z
+
+\- Latitude: 27.4159
+
+\- Longitude: 138.920
+
+\- Depth: 567.115 km
+
+\- Magnitude: 5.7 mww
+
+\- Evaluation mode: manual
+
+
+
+\## 6. Station Discovery
+
+
+
+| Provider | Networks | Station entries | Channels |
+
+|---|---:|---:|---:|
+
+| GEOFON | 1 | 13 | 15 |
+
+| EarthScope | 12 | 76 | 84 |
+
+| Total | 13 | 89 | 99 |
+
+
+
+The station queries used different angular search radii: 40 degrees for GEOFON and 20 degrees for EarthScope.
+
+
+
+Station entries represent candidate metadata records and do not necessarily correspond to unique physical stations or available waveform streams.
+
+
+
+\## 7. Pilot Waveform
+
+
+
+| Property | Value |
+
+|---|---|
+
+| Provider | EarthScope |
+
+| Stream ID | IU.MAJO.00.BHZ |
+
+| Start time | 2026-12-16T01:00:48.569538Z |
+
+| End time | 2026-12-16T01:30:48.544538Z |
+
+| Sampling rate | 40 Hz |
+
+| Samples | 72000 |
+
+| Sample coverage duration | 1800 seconds |
+
+| Encoding | STEIM2 |
+
+| File size | 93184 bytes |
+
+| Gaps | 0 |
+
+| Overlaps | 0 |
+
+| Potential non-overlapping 10-second windows | 180 |
+
+
+
+\## 8. Dataset Storage
+
+
+
+Raw seismic data is stored locally under:
+
+
+
+`data\_provider/data/real\_2026/`
+
+
+
+The directory is excluded from Git version control.
+
+
+
+The initial dataset contains four files with a total size of 5486761 bytes.
+
+
+
+File sizes and SHA-256 fingerprints are recorded in `dataset\_fingerprints.csv`.
+
+
+
+\## 9. Validation Results
+
+
+
+RD1 completed 15 out of 15 manual validation checks.
+
+
+
+Detailed observations are recorded in `source\_validation.csv`.
+
+
+
+\## 10. Planned Dataset Scale
+
+
+
+| Dataset | Events | Stations per event | Target windows |
+
+|---|---:|---:|---:|
+
+| PILOT | 5 | 5 | 1500 |
+
+| SMALL | 50 | 10 | 30000 |
+
+| MEDIUM | 200 | 10 | 120000 |
+
+| LARGE | 500 | 20 | 600000 |
+
+| FULL | 1951 | 20 | 2341200 |
+
+
+
+These values are collection targets, not completed measurements. Actual dataset sizes depend on waveform availability, station selection and quality validation.
+
+
+
+\## 11. Limitations
+
+
+
+\- Only one historical waveform stream has been downloaded and validated during RD1.
+
+\- GEOFON historical waveform downloading has not yet been validated in RD1.
+
+\- Station metadata availability does not guarantee waveform availability.
+
+\- Catalog parameters may be revised by data providers.
+
+\- TauP travel times are theoretical predictions, not verified P-wave arrival labels.
+
+\- The current pilot does not establish earthquake detection accuracy.
+
+\- Historical replay must be distinguished from live seismic streaming.
+
+\- Generated alerts are research outputs and are not official earthquake warnings.
+
+\- Storage estimates from one compressed waveform may not generalize to other stations.
+
+
+
+\## 12. Current Status
+
+
+
+RD1: Completed.
+
+
+
+Next stage: RD2 — automated event-based station selection and waveform collection planning.
