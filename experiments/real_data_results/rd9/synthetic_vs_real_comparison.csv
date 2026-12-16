@@ -1,0 +1,4 @@
+﻿configuration,throughput_msg_s_synthetic,latency_avg_ms_synthetic,latency_p95_ms_synthetic,cpu_avg_percent_synthetic,ram_avg_mib_synthetic,loss_rate_percent_synthetic,throughput_msg_s_real,latency_avg_ms_real,latency_p95_ms_real,cpu_avg_percent_real,ram_avg_mib_real,loss_rate_percent_real,throughput_reduction_percent,avg_latency_ratio
+Python,297.5292,41.7997,58.277,24.5783,6678.9788,0.0,186.9848,17326.2043,35192.192,17.6547,6585.0074,0.0,37.1541,414.5055
+Spark 1 Worker,286.6888,1417.5214,2327.087,24.721,6803.2416,0.0,270.9037,4956.2064,12340.454,42.2754,6797.9148,0.0,5.506,3.4964
+Spark 2 Workers,288.9754,1368.7886,2271.005,26.118,6855.9883,0.0,205.9696,10652.4516,21081.3,34.5024,6698.5985,0.0,28.7242,7.7824

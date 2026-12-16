@@ -1,0 +1,2 @@
+﻿dataset,input_waveforms,valid_waveforms,rejected_waveforms,input_samples,output_samples,candidate_windows,overlapping_windows,overlap_percent,output_windows,earthquake_events,unique_stations,cumulative_duration_hours,output_size_mib,sha256,status
+REAL-2026,266,266,0,5646000,5287500,15960,868,5.4386,15092,34,129,41.9222,45.7755,4b6ed372fec6e62cdd0c9f3750e853a23f6a59e0d43b18896f973c3807f3a854,PASS

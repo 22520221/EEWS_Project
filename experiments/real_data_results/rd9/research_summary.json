@@ -1,0 +1,72 @@
+{
+  "dataset": {
+    "dataset": "REAL-2026",
+    "input_waveforms": 266,
+    "valid_waveforms": 266,
+    "rejected_waveforms": 0,
+    "input_samples": 5646000,
+    "output_samples": 5287500,
+    "candidate_windows": 15960,
+    "overlapping_windows": 868,
+    "overlap_percent": 5.43859649122807,
+    "output_windows": 15092,
+    "earthquake_events": 34,
+    "unique_stations": 129,
+    "cumulative_duration_hours": 41.9222,
+    "output_size_mib": 45.7755,
+    "sha256": "4b6ed372fec6e62cdd0c9f3750e853a23f6a59e0d43b18896f973c3807f3a854",
+    "status": "PASS"
+  },
+  "pipeline": {
+    "run_id": "BDAD13AE0CBD",
+    "expected_messages": 6000,
+    "detected_windows": 1547,
+    "detection_trigger_percent": 25.7833,
+    "alerts_by_provider": {
+      "earthscope": 1378,
+      "geofon": 169
+    },
+    "latency": {
+      "producer_to_alert": {
+        "samples": 1547,
+        "avg_ms": 2390.6718,
+        "min_ms": 4.766,
+        "p95_ms": 9086.289,
+        "max_ms": 12972.338,
+        "negative_samples": 0
+      },
+      "producer_to_archive": {
+        "samples": 6000,
+        "avg_ms": 137550.5129,
+        "min_ms": 245.381,
+        "p95_ms": 329841.906,
+        "max_ms": 354672.473,
+        "negative_samples": 0
+      }
+    },
+    "storage_waveform_records": 0,
+    "status": "PASS"
+  },
+  "distributed_benchmark": {
+    "total_expected": 54000,
+    "total_received": 54000,
+    "best_observed_configuration": "Spark 1 Worker",
+    "best_throughput_msg_s": 270.9037,
+    "throughput_improvement_percent": 44.8801,
+    "avg_latency_reduction_percent": 71.3947,
+    "p95_latency_reduction_percent": 64.9341
+  },
+  "limitations": [
+    "One run per benchmark configuration.",
+    "Spark workers share one physical host.",
+    "Actual producer rates differ across configurations.",
+    "Synthetic and real workloads differ in payload and station count.",
+    "P95 calculation methods differ between DS and RD8.",
+    "Historical replay is not live earthquake warning.",
+    "Repeated windows are not independent observations.",
+    "Detection trigger rate is not detection accuracy.",
+    "Archive storage contains metadata, not full waveforms.",
+    "Resource contention is suspected but not proven."
+  ],
+  "status": "PASS"
+}

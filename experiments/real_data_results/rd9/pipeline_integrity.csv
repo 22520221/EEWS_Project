@@ -1,0 +1,6 @@
+﻿stage,expected,received,unique,missing,duplicates,unexpected,other_run_records,loss_percent,status
+raw,6000,6000,6000,0,0,0,0,0.0,PASS
+detector,6000,6000,6000,0,0,0,0,0.0,PASS
+archive,6000,6000,6000,0,0,0,0,0.0,PASS
+storage,6000,6000,6000,0,0,0,0,0.0,PASS
+alerts,1547,1547,1547,0,0,0,0,0.0,PASS

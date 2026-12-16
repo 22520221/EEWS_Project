@@ -1,0 +1,4 @@
+﻿configuration,spark_workers,producer_throughput_msg_s,throughput_msg_s,latency_avg_ms,latency_p95_ms,speedup_vs_python,throughput_improvement_percent,avg_latency_reduction_percent,p95_latency_reduction_percent,cpu_avg_percent,ram_avg_mib
+Python,0,299.6359,186.9848,17326.2043,35192.192,1.0,0.0,0.0,0.0,17.6547,6585.0074
+Spark 1 Worker,1,294.7573,270.9037,4956.2064,12340.454,1.4488,44.8801,71.3947,64.9341,42.2754,6797.9148
+Spark 2 Workers,2,218.9035,205.9696,10652.4516,21081.3,1.1015,10.1531,38.5183,40.0967,34.5024,6698.5985
