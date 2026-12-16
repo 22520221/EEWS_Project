@@ -16,7 +16,13 @@ STRING_FIELDS = (
     "amplitude_unit", "network", "station",
     "location", "ingestion_mode",
     "waveform_start_time", "waveform_end_time",
-    "source_file", "source_event_id", "source_run_id"
+    "source_file", "source_event_id", "source_run_id",
+
+    # REAL-2026 historical replay metadata
+    "dataset_name", "source_mode",
+    "earthquake_id", "source_request_id",
+    "window_id", "nslc", "source_sha256",
+    "metadata_file", "workload", "replay_mode"
 )
 
 NUMBER_FIELDS = (
@@ -55,7 +61,12 @@ def normalize_event(data):
         if finite_number(value):
             event[field] = float(value)
 
-    for field in ("sequence", "sample_count"):
+    for field in (
+        "sequence",
+        "sample_count",
+        "replay_cycle",
+        "replay_seed"
+    ):
 
         value = data.get(field)
 

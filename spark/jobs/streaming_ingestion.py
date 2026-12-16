@@ -102,6 +102,19 @@ schema = StructType([
     StructField("source_file", StringType(), True),
     StructField("source_event_id", StringType(), True),
     StructField("source_run_id", StringType(), True),
+    # REAL-2026 historical replay metadata
+    StructField("dataset_name", StringType(), True),
+    StructField("source_mode", StringType(), True),
+    StructField("earthquake_id", StringType(), True),
+    StructField("source_request_id", StringType(), True),
+    StructField("window_id", StringType(), True),
+    StructField("nslc", StringType(), True),
+    StructField("source_sha256", StringType(), True),
+    StructField("metadata_file", StringType(), True),
+    StructField("workload", StringType(), True),
+    StructField("replay_mode", StringType(), True),
+    StructField("replay_cycle", LongType(), True),
+    StructField("replay_seed", LongType(), True),
 ])
 
 

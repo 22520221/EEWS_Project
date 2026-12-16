@@ -1,0 +1,4 @@
+﻿measurement_time,scenario,spark_workers,workload,run_id,seed,target_duration_seconds,target_rate_msg_s,expected_messages,received_messages,missing_messages,duplicate_messages,unexpected_messages,input_integrity,payload_mismatches,duration_seconds,throughput_msg_s,latency_avg_ms,latency_p95_ms,latency_max_ms,loss_rate_percent,cpu_avg_percent,cpu_max_percent,ram_avg_mib,ram_max_mib,resource_samples,status
+2026-12-16T06:12:50.280796+00:00,PYTHON,0,RW3,D55AF690DA50,42,60,300,18000,18000,0,0,0,True,0,96.2645,186.9848,17326.2043,35192.192,38595.078,0.0,17.6547,60.2,6585.0074,6972.6836,95,PASS
+2026-12-16T06:22:50.846764+00:00,SPARK1,1,RW3,6D051BD38493,42,60,300,18000,18000,0,0,0,True,0,66.4443,270.9037,4956.2064,12340.454,15045.753,0.0,42.2754,89.2,6797.9148,7284.0625,65,PASS
+2026-12-16T06:28:14.709252+00:00,SPARK2,2,RW3,F4D40D2DB364,42,60,300,18000,18000,0,0,0,True,0,87.3915,205.9696,10652.4516,21081.3,25973.829,0.0,34.5024,78.8,6698.5985,7180.0391,85,PASS

@@ -1317,3 +1317,79 @@ Although horizontal scaling and multiprocessing were successfully integrated, th
 The findings highlight the importance of workload characteristics, producer capacity, process initialization overhead, communication costs, and resource availability when designing distributed real-time processing systems.
 
 Future work should focus on improving producer capacity, evaluating sustained high-load workloads, reducing multiprocessing overhead, optimizing storage deduplication, and validating end-to-end alert latency using real seismic data.
+
+## RD8 - Distributed Ingestion Benchmark with REAL-2026
+
+### Experimental Configuration
+
+- Dataset: REAL-2026 historical seismic waveforms.
+- Data providers: EarthScope and GEOFON.
+- Dataset size: 15,092 waveform windows.
+- Earthquake events: 34.
+- Seismic stations: 129.
+- Workload: RW3.
+- Target rate: 300 messages/second.
+- Target duration: 60 seconds.
+- Messages per experiment: 18,000.
+- Random seed: 42.
+- Kafka partitions: 3 per input/output topic.
+- Spark version: 3.5.5.
+- Spark micro-batch trigger: 2 seconds.
+- Configurations: Python, Spark 1 Worker, Spark 2 Workers.
+
+### Experimental Results
+
+| Metric | Python | Spark 1 Worker | Spark 2 Workers |
+|---|---:|---:|---:|
+| Producer throughput (msg/s) | 299.64 | 294.76 | 218.90 |
+| Pipeline throughput (msg/s) | 186.98 | 270.90 | 205.97 |
+| Average latency (ms) | 17326.20 | 4956.21 | 10652.45 |
+| P95 latency (ms) | 35192.19 | 12340.45 | 21081.30 |
+| Average host CPU (%) | 17.65 | 42.28 | 34.50 |
+| Average host RAM (MiB) | 6585.01 | 6797.91 | 6698.60 |
+| Throughput speedup | 1.0000 | 1.4488 | 1.1015 |
+| Received messages | 18000 | 18000 | 18000 |
+| Missing messages | 0 | 0 | 0 |
+| Duplicate messages | 0 | 0 | 0 |
+| Payload mismatches | 0 | 0 | 0 |
+| Message loss (%) | 0 | 0 | 0 |
+| Validation status | PASS | PASS | PASS |
+
+### Key Findings
+
+- All three configurations successfully processed 54,000 messages in total without missing, duplicate, unexpected, or mismatched validated payloads.
+- Spark with one worker achieved the highest observed pipeline throughput.
+- Compared with Python, Spark with one worker improved throughput by 44.88%, reduced average latency by 71.39%, and reduced P95 latency by 64.93%.
+- Spark with two workers improved throughput by 10.15% compared with Python but performed worse than the single-worker configuration.
+- Increasing the number of workers did not guarantee better performance under the available hardware constraints.
+- The reduced producer throughput in the two-worker configuration suggests possible resource contention, although the exact bottleneck was not established through profiling.
+
+### Experimental Limitations
+
+- Each configuration was evaluated once using RW3. Results are exploratory rather than statistically conclusive.
+- Spark workers were deployed in separate containers on the same physical machine.
+- CPU and memory measurements represent host-level resource usage.
+- Each experiment reused 2,908 source windows to generate 18,000 messages from the original 15,092 windows.
+- Replayed windows do not represent additional independent seismic observations.
+- The actual producer throughput differed between configurations, particularly for Spark with two workers.
+- Measured latency represents historical replay-to-ingestion-output delivery, not earthquake detection or official warning latency.
+- Validation covers message identifiers and selected waveform and metadata fields, not an unconditional exactly-once delivery guarantee.
+- Higher workloads and multi-machine deployment remain future work.
+
+### Output Files
+
+- `experiments/real_data_results/rd8/performance_results.csv`
+- `experiments/real_data_results/rd8/real_data_summary.csv`
+- `experiments/real_data_results/rd8/figures/`
+
+### Reproduction Scripts
+
+- `data_provider/historical_replay_producer.py`
+- `spark/jobs/python_ingestion.py`
+- `spark/jobs/streaming_ingestion.py`
+- `experiments/real_data_measure.py`
+- `experiments/summarize_real_data.py`
+
+Reproduction requires the locally prepared REAL-2026 dataset and corresponding historical replay result files. Raw seismic data and large generated datasets are excluded from Git.
+
+**RD8 validation status: PASS.**
