@@ -275,3 +275,41 @@ RD1: Completed.
 
 
 Next stage: RD2 — automated event-based station selection and waveform collection planning.
+
+## RD2 – Automated Historical Station Selection
+
+Validation date: 2026-12-16
+
+| Metric | Result |
+|---|---:|
+| Raw USGS catalog events | 1951 |
+| Eligible earthquake events | 1950 |
+| Excluded non-earthquake events | 1 |
+| PILOT events | 5 |
+| Event-provider pairs | 10 |
+| Positive cache files | 8 |
+| Negative cache files | 2 |
+| Station entries | 1498 |
+| Raw channel entries | 1595 |
+| Accepted candidates | 1552 |
+| Rejected candidates | 43 |
+| Valid predicted arrivals | 1552 |
+| Primary requests | 25 |
+| Backup requests | 50 |
+| Expected primary samples | 492000 |
+| Expected primary windows | 1500 |
+| Resume processing time (seconds) | 2.824 |
+| Resume API attempts | 0 |
+| Unit tests passed | 62/62 |
+| End-to-end validation | PASS |
+| Manifest reproducibility | PASS |
+
+Collection manifest SHA-256:
+
+`66d35c213179c25b76aae8f64d9ccd861355ae53774fff1e2e792536ce0c9858`
+
+The pipeline successfully generated a reproducible collection manifest using real seismic station metadata from GEOFON and EarthScope.
+
+Station selection prioritizes predicted P-wave arrival time. The collection window is 600 seconds, including 120 seconds before and 480 seconds after the predicted arrival.
+
+Limitations: predicted arrivals are not ground-truth phase labels. Expected samples and windows represent collection targets rather than downloaded waveform data. Full-scale collection and waveform quality validation remain pending.

@@ -1,0 +1,102 @@
+{
+    "dataset_name": "REAL-2026",
+    "dataset_root": "data_provider/data/real_2026",
+    "catalog": {
+    "provider": "USGS",
+    "file": "catalog/usgs_2026.xml",
+    "start_time": "2026-01-01T00:00:00Z",
+    "end_time": "2026-12-16T02:50:00Z",
+    "minimum_magnitude": 5.0,
+    "expected_events": 1951,
+    "expected_eligible_events": 1950,
+    "expected_excluded_events": 1
+    },
+    "providers": {
+        "geofon": {
+            "enabled": true,
+            "client": "GFZ",
+            "network": "GE",
+            "channel": "BHZ",
+            "max_radius_degrees": 40,
+            "priority": 1
+        },
+        "earthscope": {
+            "enabled": true,
+            "client": "EARTHSCOPE",
+            "network": "*",
+            "channel": "BHZ",
+            "max_radius_degrees": 40,
+            "priority": 2
+        }
+    },
+    "station_selection": {
+        "minimum_radius_degrees": 0,
+        "minimum_sampling_rate_hz": 20,
+        "maximum_sampling_rate_hz": 200,
+        "one_channel_per_station": true,
+        "colocation_distance_km": 1.0,
+        "candidate_multiplier": 3
+    },
+    "travel_time": {
+        "model": "iasp91",
+        "phases": [
+            "P",
+            "p",
+            "Pn",
+            "Pg",
+            "Pdiff"
+        ],
+        "pre_arrival_seconds": 120,
+        "post_arrival_seconds": 480
+    },
+    "waveform": {
+        "format": "MSEED",
+        "window_seconds": 10,
+        "allow_gaps": false,
+        "allow_overlaps": false,
+        "preserve_sampling_rate": true,
+        "preserve_raw_samples": true
+    },
+    "collection": {
+    "timeout_seconds": 120,
+    "max_retries": 3,
+    "retry_delay_seconds": 5,
+    "request_interval_seconds": 1,
+    "max_concurrent_downloads": 2,
+    "minimum_free_disk_gib": 10,
+    "resume_enabled": true,
+    "negative_cache_enabled": true,
+    "negative_cache_ttl_seconds": 86400
+    },
+    "selection": {
+        "prefer_recent_events": true,
+        "random_seed": 42
+    },
+    "profiles": {
+        "PILOT": {
+            "events": 5,
+            "stations_per_event": 5,
+            "selection_mode": "latest"
+        },
+        "SMALL": {
+            "events": 50,
+            "stations_per_event": 10,
+            "selection_mode": "stratified"
+        },
+        "MEDIUM": {
+            "events": 200,
+            "stations_per_event": 10,
+            "selection_mode": "stratified"
+        },
+        "LARGE": {
+            "events": 500,
+            "stations_per_event": 20,
+            "selection_mode": "stratified"
+        },
+        "FULL": {
+            "events": 1950,
+            "stations_per_event": 20,
+            "selection_mode": "all"
+        }
+    }
+}
