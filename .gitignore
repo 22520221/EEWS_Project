@@ -95,3 +95,5 @@ __pycache__/
 *.pyc
 
 experiments/distributed_results/storage/
+# RD7 generated waveform storage
+/experiments/real_data_results/rd7/storage/

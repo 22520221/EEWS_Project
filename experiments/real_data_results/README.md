@@ -483,3 +483,93 @@ Observed ACK latency is not end-to-end processing latency. The functional test v
 ### Final Status
 
 RD6 functional replay test: PASS.
+
+## RD7 – End-to-End Evaluation with Real Seismic Data
+
+### Experimental Configuration
+
+- Dataset: REAL-2026
+- Run ID: BDAD13AE0CBD
+- Workload: RW2
+- Random seed: 42
+- Target throughput: 100 messages/s
+- Target duration: 60 seconds
+- Expected messages: 6,000
+- Unique source windows: 6,000
+- Unique seismic stations: 129
+- EarthScope messages: 5,320
+- GEOFON messages: 680
+- Detector processing mode: Sequential
+- Detector replicas: 1
+- Archiver replicas: 1
+- DSS replicas: 1
+- WebSocket replicas: 1
+- Archiver deduplication: Enabled
+
+### Throughput and Data Integrity
+
+| Metric | Result |
+|---|---:|
+| Acknowledged messages | 6,000 |
+| Failed messages | 0 |
+| Elapsed time (s) | 60.0101 |
+| Throughput (msg/s) | 99.9832 |
+| Detector results | 6,000 |
+| Archive events | 6,000 |
+| Stored event records | 6,000 |
+| DSS alerts | 1,547 |
+| Missing messages | 0 |
+| Duplicate messages | 0 |
+| Unexpected messages | 0 |
+| Message loss | 0% |
+| Final consumer lag | 0 |
+
+### End-to-End Latency
+
+All latency values are measured in milliseconds.
+
+| Metric | Producer to Alert | Producer to Archive |
+|---|---:|---:|
+| Samples | 1,547 | 6,000 |
+| Average | 2390.6718 | 137550.5129 |
+| Minimum | 4.766 | 245.381 |
+| P95 | 9086.289 | 329841.906 |
+| Maximum | 12972.338 | 354672.473 |
+| Negative samples | 0 | 0 |
+
+### Detection and Alert Verification
+
+- Detection method: Classic STA/LTA
+- Detection threshold: 3.5
+- Triggered windows: 1,547
+- Trigger rate: 25.7833%
+- EarthScope alerts: 1,378
+- GEOFON alerts: 169
+- All alerts classified as UNVERIFIED.
+- No alerts classified as official earthquake warnings.
+- Alert event IDs matched the triggered detector event IDs.
+
+### Findings
+
+The asynchronous Kafka-based architecture successfully processed 6,000 historical seismic waveform windows without missing or duplicate event IDs in the evaluated stages.
+
+The producer maintained approximately 100 messages per second. The archiver accumulated a substantial backlog, while the detection and alert branches continued processing independently.
+
+The average producer-to-archive latency was approximately 57.54 times higher than the average producer-to-alert latency, indicating a storage bottleneck under the tested configuration.
+
+### Limitations
+
+- The evaluation used a single RW2 execution.
+- Historical replay does not reproduce natural earthquake arrival timing.
+- Latency is measured from replay timestamps rather than actual earthquake occurrence times.
+- Producer-to-alert latency excludes WebSocket transmission and browser rendering.
+- The archiver stores event metadata rather than complete waveform samples.
+- STA/LTA trigger rate does not represent earthquake detection accuracy.
+- The dashboard WebSocket connection was confirmed, but browser-side alert delivery was not independently verified during this run.
+- The root cause of the storage bottleneck requires further investigation.
+
+### Verification Result
+
+- Verification script: experiments/verify_rd7.py
+- Result file: experiments/real_data_results/rd7/verification_RW2.json
+- All automated verification checks: PASS

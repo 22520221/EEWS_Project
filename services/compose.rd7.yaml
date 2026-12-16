@@ -1,0 +1,45 @@
+
+name: eews-rd7
+
+services:
+
+  detector:
+    environment:
+      INPUT_TOPIC: "seismic_raw_rd7"
+      OUTPUT_TOPIC: "p_wave_results_rd7"
+      CONSUMER_GROUP: "detector_rd7_group"
+      AUTO_OFFSET_RESET: "earliest"
+
+      PROCESSING_MODE: "sequential"
+      PROCESS_WORKERS: "2"
+      BATCH_SIZE: "32"
+      POLL_TIMEOUT_MS: "100"
+
+  archiver:
+    environment:
+      INPUT_TOPIC: "p_wave_results_rd7"
+      OUTPUT_TOPIC: "archive_events_rd7"
+      CONSUMER_GROUP: "archiver_rd7_group"
+      AUTO_OFFSET_RESET: "earliest"
+
+      STORAGE_DIR: "/data/seismic"
+      ENABLE_DEDUPLICATION: "1"
+      FAULT_MODE: "none"
+
+    volumes:
+      - type: bind
+        source: ../experiments/real_data_results/rd7/storage
+        target: /data/seismic
+
+  dss:
+    environment:
+      INPUT_TOPIC: "p_wave_results_rd7"
+      OUTPUT_TOPIC: "alerts_rd7"
+      CONSUMER_GROUP: "dss_rd7_group"
+      AUTO_OFFSET_RESET: "earliest"
+
+  websocket:
+    environment:
+      INPUT_TOPIC: "alerts_rd7"
+      CONSUMER_GROUP: "websocket_rd7_group"
+      AUTO_OFFSET_RESET: "earliest"

@@ -1,0 +1,98 @@
+{
+  "run_id": "BDAD13AE0CBD",
+  "workload": "RW2",
+  "expected_messages": 6000,
+  "stages": {
+    "raw": {
+      "expected": 6000,
+      "received": 6000,
+      "unique": 6000,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0,
+      "other_run_records": 0,
+      "loss_percent": 0.0,
+      "status": "PASS"
+    },
+    "detector": {
+      "expected": 6000,
+      "received": 6000,
+      "unique": 6000,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0,
+      "other_run_records": 0,
+      "loss_percent": 0.0,
+      "status": "PASS"
+    },
+    "archive": {
+      "expected": 6000,
+      "received": 6000,
+      "unique": 6000,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0,
+      "other_run_records": 0,
+      "loss_percent": 0.0,
+      "status": "PASS"
+    },
+    "storage": {
+      "expected": 6000,
+      "received": 6000,
+      "unique": 6000,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0,
+      "other_run_records": 0,
+      "loss_percent": 0.0,
+      "status": "PASS"
+    },
+    "alerts": {
+      "expected": 1547,
+      "received": 1547,
+      "unique": 1547,
+      "missing": 0,
+      "duplicates": 0,
+      "unexpected": 0,
+      "other_run_records": 0,
+      "loss_percent": 0.0,
+      "status": "PASS"
+    }
+  },
+  "detected_windows": 1547,
+  "detection_trigger_percent": 25.7833,
+  "alerts_by_provider": {
+    "earthscope": 1378,
+    "geofon": 169
+  },
+  "latency": {
+    "producer_to_alert": {
+      "samples": 1547,
+      "avg_ms": 2390.6718,
+      "min_ms": 4.766,
+      "p95_ms": 9086.289,
+      "max_ms": 12972.338,
+      "negative_samples": 0
+    },
+    "producer_to_archive": {
+      "samples": 6000,
+      "avg_ms": 137550.5129,
+      "min_ms": 245.381,
+      "p95_ms": 329841.906,
+      "max_ms": 354672.473,
+      "negative_samples": 0
+    }
+  },
+  "storage_waveform_records": 0,
+  "checks": {
+    "raw": true,
+    "detector": true,
+    "archive": true,
+    "storage": true,
+    "alerts": true,
+    "alert_safety": true,
+    "producer_to_alert": true,
+    "producer_to_archive": true
+  },
+  "status": "PASS"
+}
