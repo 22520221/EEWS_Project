@@ -358,3 +358,62 @@ The dataset statistics represent collected waveform records before cross-event t
 ### Final Status
 
 RD4 completed under the reduced experimental scope. The collected dataset will be used for preprocessing, Kafka replay, end-to-end integration, and distributed processing experiments.
+
+## RD5 – Historical Waveform Preprocessing
+
+### Preprocessing Results
+
+| Metric | Result |
+|---|---:|
+| Input waveforms | 266 |
+| Valid waveforms | 266 |
+| Rejected waveforms | 0 |
+| Input samples | 5,646,000 |
+| Candidate windows | 15,960 |
+| Overlapping windows removed | 868 |
+| Samples in removed windows | 358,500 |
+| Output windows | 15,092 |
+| Output samples | 5,287,500 |
+| Earthquake events | 34 |
+| Unique stations | 129 |
+| Unique channels | 129 |
+| Cumulative duration | 41.9222 hours |
+| JSONL size | 45.7755 MiB |
+| Data accounting | PASS |
+| Preprocessing status | PASS |
+
+### Output Distribution
+
+- EarthScope: 13,472 windows.
+- GEOFON: 1,620 windows.
+- 20 Hz: 5,153 windows.
+- 40 Hz: 7,126 windows.
+- 50 Hz: 2,813 windows.
+
+### Preprocessing Method
+
+- MiniSEED integrity verification using SHA-256.
+- Waveform continuity, sampling rate, and sample-count validation.
+- Station coordinate extraction from StationXML.
+- Fixed 10-second window segmentation.
+- Temporal overlap removal for identical NSLC identifiers.
+- Preservation of raw seismic counts and original sampling rates.
+- JSON schema standardization and provenance tracking.
+
+### Output Dataset
+
+`data_provider/data/real_2026/processed/real_2026_windows.jsonl`
+
+SHA-256:
+
+`4b6ed372fec6e62cdd0c9f3750e853a23f6a59e0d43b18896f973c3807f3a854`
+
+### Limitations
+
+Entire overlapping windows are discarded, which may also remove some non-overlapping samples. No physical amplitude calibration or resampling was performed. Ground-truth P-wave labels remain unavailable.
+
+Compatibility with the downstream Kafka and Spark pipelines will be evaluated in subsequent experiments.
+
+### Final Status
+
+RD5 preprocessing: PASS.
