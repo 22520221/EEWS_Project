@@ -417,3 +417,69 @@ Compatibility with the downstream Kafka and Spark pipelines will be evaluated in
 ### Final Status
 
 RD5 preprocessing: PASS.
+
+## RD6 – Historical Seismic Replay Workloads
+
+### Workload Configuration
+
+| Workload | Target Rate (msg/s) | Duration (s) | Expected Messages |
+|---|---:|---:|---:|
+| RW1 | 20 | 60 | 1,200 |
+| RW2 | 100 | 60 | 6,000 |
+| RW3 | 300 | 60 | 18,000 |
+| RW4 | 500 | 60 | 30,000 |
+| RW5 | 1,000 | 60 | 60,000 |
+
+### Functional Replay Test
+
+| Metric | Result |
+|---|---:|
+| Run ID | E67999B07373 |
+| Dataset windows | 15,092 |
+| Workload | RW1 |
+| Target duration | 10 seconds |
+| Expected messages | 200 |
+| Acknowledged messages | 200 |
+| Failed messages | 0 |
+| Unique source windows | 200 |
+| Repeated source windows | 0 |
+| Unique stations | 91 |
+| Actual duration | 10.0037 seconds |
+| Throughput | 19.9925 msg/s |
+| Observed average ACK latency | 51.7352 ms |
+| Observed maximum ACK latency | 200.7967 ms |
+| EarthScope messages | 172 |
+| GEOFON messages | 28 |
+| Kafka end offset total | 200 |
+| Status | PASS |
+
+### Kafka Partition Distribution
+
+| Partition | Producer ACK | Kafka End Offset |
+|---|---:|---:|
+| 0 | 58 | 58 |
+| 1 | 63 | 63 |
+| 2 | 79 | 79 |
+| Total | 200 | 200 |
+
+### Implemented Features
+
+- Configurable historical seismic replay workloads.
+- Dataset SHA-256 and unique window ID verification.
+- Deterministic replay ordering using seed 42.
+- Unique message IDs and run IDs.
+- Configurable Kafka destination topic.
+- Asynchronous Kafka publishing and idempotence.
+- Station-based partitioning.
+- Original waveform and provenance preservation.
+- Replay performance statistics.
+
+### Limitations
+
+Replay rates represent controlled experimental workloads rather than natural seismic data generation rates. Repeated source windows are not additional unique seismic observations.
+
+Observed ACK latency is not end-to-end processing latency. The functional test validated RW1 for 10 seconds. Higher workload rates and downstream processing remain to be evaluated.
+
+### Final Status
+
+RD6 functional replay test: PASS.
