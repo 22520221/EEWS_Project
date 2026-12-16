@@ -313,3 +313,48 @@ The pipeline successfully generated a reproducible collection manifest using rea
 Station selection prioritizes predicted P-wave arrival time. The collection window is 600 seconds, including 120 seconds before and 480 seconds after the predicted arrival.
 
 Limitations: predicted arrivals are not ground-truth phase labels. Expected samples and windows represent collection targets rather than downloaded waveform data. Full-scale collection and waveform quality validation remain pending.
+
+## RD4 – Historical Waveform Collection
+
+### Final Dataset: REAL-2026
+
+| Metric | Result |
+|---|---:|
+| Earthquake events | 34 |
+| Waveform files | 266 |
+| EarthScope waveforms | 239 |
+| GEOFON waveforms | 27 |
+| Raw seismic samples | 5,646,000 |
+| Expected 10-second windows | 15,960 |
+| Cumulative waveform duration | 44.33 hours |
+| MiniSEED storage | 12.2842 MiB |
+| SHA-256 integrity verification | PASS |
+
+### Sampling Rate Distribution
+
+- 20 Hz: 88 waveforms.
+- 40 Hz: 125 waveforms.
+- 50 Hz: 53 waveforms.
+
+### Implemented Features
+
+- Automated historical waveform collection using FDSN services.
+- MiniSEED storage with original sampling rates.
+- Waveform validation and SHA-256 verification.
+- Primary and backup station selection.
+- Provider fallback.
+- Positive and negative caching.
+- Resume support and disk-space protection.
+- Metadata and waveform provenance tracking.
+
+### Limitations
+
+The PILOT profile was completed successfully. The SMALL collection was manually stopped due to time constraints. MEDIUM, LARGE, and FULL profiles remain supported by configuration but were not executed.
+
+Some waveform requests returned HTTP 204 or HTTP 403. Waveforms failing sampling-rate or sample-count validation were excluded.
+
+The dataset statistics represent collected waveform records before cross-event temporal deduplication. Predicted P-wave arrivals are theoretical estimates rather than independently verified ground-truth labels.
+
+### Final Status
+
+RD4 completed under the reduced experimental scope. The collected dataset will be used for preprocessing, Kafka replay, end-to-end integration, and distributed processing experiments.
