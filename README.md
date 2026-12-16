@@ -1473,3 +1473,43 @@ Output directory: `experiments/real_data_results/rd9/`
 Reproduction requires the REAL-2026 preprocessing summary and the previously generated RD7, RD8, and distributed benchmark results.
 
 **RD9 validation status: PASS.**
+
+## RD10 - Final Research Documentation
+
+The REAL-2026 historical seismic data research has been completed within the reduced experimental scope.
+
+### Final Research Report
+
+[REAL-2026 Research Report](docs/REAL_2026_RESEARCH_REPORT.md)
+
+The report consolidates the system architecture, dataset preparation, experimental methodology, performance results, reproduction guidance, research contributions, limitations, and future work.
+
+### Final Achievements
+
+- 266 valid historical seismic waveforms.
+- 34 earthquake events and 129 seismic stations.
+- 15,092 preprocessed waveform windows.
+- 5,287,500 seismic samples.
+- 41.9222 cumulative hours of seismic signals.
+- 60,000 verified replay messages across RD7 and RD8.
+- Zero observed message loss in the evaluated experiments.
+- Spark 1 Worker throughput improvement: 44.8801%.
+- Spark 1 Worker average latency reduction: 71.3947%.
+- Spark 1 Worker P95 latency reduction: 64.9341%.
+
+### Final Validation
+
+- Main Python scripts passed syntax compilation.
+- Experimental result files are tracked in Git.
+- Research documentation has been created.
+- Raw waveform datasets, Kafka data, and environment files are excluded from the tracked files checked during final validation.
+
+### Scope Completion
+
+RD1, RD2, and RD4 through RD10 constitute the reduced historical seismic data research scope.
+
+RD3, simultaneous multi-station live seismic streaming, is deferred to future work and is not claimed as completed.
+
+The completed system is a research prototype for seismic stream processing and performance evaluation, not a production-ready earthquake early warning system.
+
+**Reduced REAL-2026 research scope: COMPLETE.**
