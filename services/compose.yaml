@@ -64,6 +64,30 @@ services:
     networks:
       - kafka_network
 
+
+  websocket:
+    build:
+      context: ./websocket_server
+      dockerfile: Dockerfile
+
+    image: eews-websocket:1.0
+
+    restart: unless-stopped
+
+    environment:
+      BOOTSTRAP_SERVERS: "broker:19092"
+      INPUT_TOPIC: "${WS_INPUT_TOPIC:-alerts}"
+      CONSUMER_GROUP: "${WS_CONSUMER_GROUP:-websocket_group}"
+      AUTO_OFFSET_RESET: "latest"
+      WS_HOST: "0.0.0.0"
+      WS_PORT: "8765"
+
+    ports:
+      - "127.0.0.1:8765:8765"
+
+    networks:
+      - kafka_network
+
 networks:
   kafka_network:
     external: true
